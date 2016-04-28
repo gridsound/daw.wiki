@@ -13,7 +13,7 @@ Here is our **todolist**, if you think something is missing, you are welcome to 
 - [ ] **BPM** settings
 
 **Grid**
-- [ ] Composition playback **Progress indicator**
+- [ ] Composition playback **progress indicator**
 
 **Buffers** list (audio files dropped)
 - [ ] **Different display/indicator** if the **composition** use this buffer 
