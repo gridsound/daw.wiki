@@ -2,8 +2,9 @@
 
 ### :information_source: What is *GridSound* ?
 
-__*GridSound*__ is an open source **web** digital audio sequencer, see below for a complete list of the technologies used.  
-**Drag'n drop** your **samples**, mix it and make **compositions** directly in your browser!
+__*GridSound*__ is an open source **HTML5** digital audio sequencer, see below for a complete list of the technologies used. Drag and drop your *samples*, mix them and make *compositions* directly in your browser at [**gridsound.github.io**](https://gridsound.github.io) !
+
+This project is currently in an active rush development and is sadly not usable at all for the moment.
 
 ### :computer: The technologies used
 This project use **a lot of different technologies** :
