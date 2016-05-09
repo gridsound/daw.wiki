@@ -1,3 +1,39 @@
+### Todolist :
+
+* __Samples__
+- [ ] Cut a sample in two.
+- [ ] Resize a sample from the start (modify of `wsample.when` and `wsample.duration`).
+- [ ] Crop a sample from the end (modify of `wsample.duration`).
+- [x] Change the sample's track (move the sample vertically on the `#tracklist`).
+- [x] Move a sample horizontally in its `#track` (modify of `wsample.when`).
+- [x] Slip a sample, skip its beginning (modify of `wsample.offset`).
+- [x] Create a new `Sample` by drag and drop a file from `#files` to the `#grid`.
+* __Tracks__
+- [x] Mute all the tracks except one by right clicking the toggle button.
+- [x] Mute/unmute track by clicking the toggle button.
+- [x] Edit the name by double clicking on it.
+* __Grid__
+- [x] Create a time cursor to visualize the current time.
+- [x] Toggle the grid magnetism (unity: `1/4 measure` or `1 pixel`).
+- [x] Draw the gridlines in the background.
+- [x] Zoom with `ctrl+leftClick`, unzoom with `ctrl+alt+leftClick`.
+- [x] Zoom with the mouse wheel, the zoom follows the mouse position.
+- [x] Move inside the grid (with `space`).
+* __Structure__
+- [ ] Create and bind a pause button behind the play.
+- [x] Create and bind all the tools buttons (selection, create/move, delete, mute, slip, etc.).
+- [x] Create and bind the buttons play and stop to start or stop the composition.
+- [x] Possibility to resize `#files` and `#tracknames`.
+- [x] Create all the differente sections HTML (`#grid`, `#files`, `#menu`, etc.).
+
+----------
+
+
+
+
+
+
+
 Here is our **todolist**, if you think something is missing, you are welcome to [open an **issue**](https://github.com/GridSound/gridsound.github.io/issues).  
 
 ###### To do :
