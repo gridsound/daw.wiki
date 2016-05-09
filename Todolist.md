@@ -2,6 +2,7 @@
 
 * __Samples__
 - [ ] Cut a sample in two.
+- [ ] Mute/unmute a sample.
 - [ ] Resize a sample from the start (modify of `wsample.when` and `wsample.duration`).
 - [ ] Crop a sample from the end (modify of `wsample.duration`).
 - [x] Change the sample's track (move the sample vertically on the `#tracklist`).
@@ -12,17 +13,21 @@
 - [x] Mute all the tracks except one by right clicking the toggle button.
 - [x] Mute/unmute track by clicking the toggle button.
 - [x] Edit the name by double clicking on it.
-* __Grid__
+* __Controls__
+- [ ] Click on the timeline on top to set a specific current time.
+- [ ] Create and bind a pause button behind the play.
+- [x] Write a timeline to see the measures on top of the `#tracklist`.
 - [x] Create a time cursor to visualize the current time.
+- [x] Set a specific precise BPM (e.g: 120.92) by scrolling on the numbers.
+- [x] Create and bind all the tools buttons (selection, create/move, delete, mute, slip, etc.).
+- [x] Create and bind the buttons play and stop to start or stop the composition.
+* __Grid__
 - [x] Toggle the grid magnetism (unity: `1/4 measure` or `1 pixel`).
 - [x] Draw the gridlines in the background.
 - [x] Zoom with `ctrl+leftClick`, unzoom with `ctrl+alt+leftClick`.
 - [x] Zoom with the mouse wheel, the zoom follows the mouse position.
 - [x] Move inside the grid (with `space`).
 * __Structure__
-- [ ] Create and bind a pause button behind the play.
-- [x] Create and bind all the tools buttons (selection, create/move, delete, mute, slip, etc.).
-- [x] Create and bind the buttons play and stop to start or stop the composition.
 - [x] Possibility to resize `#files` and `#tracknames`.
 - [x] Create all the differente sections HTML (`#grid`, `#files`, `#menu`, etc.).
 
