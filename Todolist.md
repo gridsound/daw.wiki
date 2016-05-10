@@ -1,4 +1,4 @@
-### Todolist :
+### Todo related to the *User Interface* :
 
 * __Samples__
 - [ ] Cut a sample in two.
