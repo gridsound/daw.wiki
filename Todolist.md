@@ -20,7 +20,7 @@ These done tasks below may not be functionnal because they are related to the UI
 * __Controls__
 - [ ] Save a composition (and reopen it after).
 - [ ] Click on the timeline on top to set a specific current time.
-- [ ] Create and bind a pause button behind the play.
+- [x] Create and bind a pause button behind the play.
 - [x] Write a timeline to see the measures on top of the `#tracklist`.
 - [x] Create a time cursor to visualize the current time.
 - [x] Set a specific precise BPM (e.g: 120.92) by scrolling on the numbers.
