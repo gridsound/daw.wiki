@@ -19,6 +19,7 @@ These done tasks below may not be functionnal because they are related to the UI
 - [x] Mute/unmute track by clicking the toggle button.
 - [x] Edit the name by double clicking on it.
 * __Controls__
+- [ ] Undo/redo, stack all the actions to have the possibility to going back.
 - [ ] Save a composition (and reopen it after).
 - [ ] Click on the timeline on top to set a specific current time.
 - [x] Create and bind a pause button behind the play.
