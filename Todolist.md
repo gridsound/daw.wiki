@@ -8,6 +8,7 @@ These done tasks below may not be functionnal because they are related to the UI
 - [ ] Mute/unmute a sample.
 - [ ] Resize a sample from the start (modify of `wsample.when` and `wsample.duration`).
 - [ ] Crop a sample from the end (modify of `wsample.duration`).
+- [ ] Delete all the selected samples by pressing `Del`.
 - [x] Delete a sample by moving the mouse with the right click.
 - [x] Change the sample's track (move the sample vertically on the `#tracklist`).
 - [x] Move a sample horizontally in its `#track` (modify of `wsample.when`).
@@ -27,6 +28,8 @@ These done tasks below may not be functionnal because they are related to the UI
 - [x] Create and bind all the tools buttons (selection, create/move, delete, mute, slip, etc.).
 - [x] Create and bind the buttons play and stop to start or stop the composition.
 * __Grid__
+- [ ] Select samples by left click and making a translucide rect to select many samples at once.
+- [ ] Zoom by left click and making a translucide rect to see what will be zommed.
 - [x] Toggle the grid magnetism (unity: `1/4 measure` or `1 pixel`).
 - [x] Draw the gridlines in the background.
 - [x] Zoom with `ctrl+leftClick`, unzoom with `ctrl+alt+leftClick`.
