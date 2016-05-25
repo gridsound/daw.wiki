@@ -6,9 +6,10 @@ These done tasks below may not be functionnal because they are related to the UI
 * __Samples__
 - [ ] Cut a sample in two.
 - [ ] Mute/unmute a sample.
-- [ ] Resize a sample from the start (modify of `wsample.when` and `wsample.duration`).
-- [ ] Crop a sample from the end (modify of `wsample.duration`).
-- [ ] Delete all the selected samples by pressing `Del`.
+- [ ] Duplicate the selected samples by doing `ctrl+D`.
+- [ ] Delete the selected samples by pressing `Del`.
+- [x] Crop a sample from the start (modify of `wsample.when/offset/duration`).
+- [x] Crop a sample from the end (modify of `wsample.duration`).
 - [x] Delete a sample by moving the mouse with the right click.
 - [x] Change the sample's track (move the sample vertically on the `#tracklist`).
 - [x] Move a sample horizontally in its `#track` (modify of `wsample.when`).
