@@ -6,8 +6,8 @@ These done tasks below may not be functionnal because they are related to the UI
 * __Samples__
 - [ ] Cut a sample in two.
 - [ ] Mute/unmute a sample.
-- [ ] Duplicate the selected samples by doing `ctrl+D`.
-- [ ] Delete the selected samples by pressing `Del`.
+- [x] Duplicate the selected samples by doing `ctrl+C+V`.
+- [x] Delete the selected samples by pressing `Del`.
 - [x] Crop a sample from the start (modify of `wsample.when/offset/duration`).
 - [x] Crop a sample from the end (modify of `wsample.duration`).
 - [x] Delete a sample by moving the mouse with the right click.
@@ -31,8 +31,8 @@ These done tasks below may not be functionnal because they are related to the UI
 - [x] Create and bind all the tools buttons (selection, create/move, delete, mute, slip, etc.).
 - [x] Create and bind the buttons play and stop to start or stop the composition.
 * __Grid__
-- [ ] Select samples by left click and making a translucide rect to select many samples at once.
-- [ ] Zoom by left click and making a translucide rect to see what will be zommed.
+- [ ] Square selection to select many samples at once.
+- [ ] Square zoom to zoom a specific area.
 - [x] Toggle the grid magnetism (unity: `1/4 measure` or `1 pixel`).
 - [x] Draw the gridlines in the background.
 - [x] Zoom with `ctrl+leftClick`, unzoom with `ctrl+alt+leftClick`.
