@@ -31,8 +31,8 @@ These done tasks below may not be functionnal because they are related to the UI
 - [x] Create and bind all the tools buttons (selection, create/move, delete, mute, slip, etc.).
 - [x] Create and bind the buttons play and stop to start or stop the composition.
 * __Grid__
-- [ ] Square selection to select many samples at once.
 - [ ] Square zoom to zoom a specific area.
+- [x] Square selection to select many samples at once.
 - [x] Toggle the grid magnetism (unity: `1/4 measure` or `1 pixel`).
 - [x] Draw the gridlines in the background.
 - [x] Zoom with `ctrl+leftClick`, unzoom with `ctrl+alt+leftClick`.
