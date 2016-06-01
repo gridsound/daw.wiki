@@ -1,7 +1,6 @@
 Here is our **todolist** if you think something is missing you are welcome to [open an **issue**](https://github.com/GridSound/gridsound.github.io/issues).  
 
-### Todo of the *User Interface* :
-These done tasks below may not be functionnal because they are related to the UI only.
+### Todo :
 
 * __Samples__
 - [ ] Cut a sample in two.
