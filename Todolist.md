@@ -18,10 +18,14 @@ Here is our **todolist** if you think something is missing you are welcome to [o
 - [x] Mute all the tracks except one by right clicking the toggle button.
 - [x] Mute/unmute track by clicking the toggle button.
 - [x] Edit the name by double clicking on it.
+* __Composition__
+- [ ] The save file have to use the already dropped files IF there is no sample.
+- [ ] Prevent closing (or pressing Back) with an unsaved composition.
+- [x] Load a composition by drag and dropping the txt file.
+- [x] Save a composition in a txt file to download.
 * __Controls__
 - [ ] Loop a specific part of the composition.
 - [ ] Undo/redo, stack all the actions to have the possibility to going back.
-- [x] Save a composition (and reopen it after).
 - [x] Click on the timeline on top to set a specific current time.
 - [x] Create and bind a pause button behind the play.
 - [x] Write a timeline to see the measures on top of the `#tracklist`.
@@ -30,8 +34,8 @@ Here is our **todolist** if you think something is missing you are welcome to [o
 - [x] Create and bind all the tools buttons (selection, create/move, delete, mute, slip, etc.).
 - [x] Create and bind the buttons play and stop to start or stop the composition.
 * __Grid__
-- [ ] Square zoom to zoom a specific area.
-- [x] Square selection to select many samples at once.
+- [ ] SquareZoom to zoom a specific area.
+- [x] SquareSelection to select many samples at once.
 - [x] Toggle the grid magnetism (unity: `1/4 measure` or `1 pixel`).
 - [x] Draw the gridlines in the background.
 - [x] Zoom with `ctrl+leftClick`, unzoom with `ctrl+alt+leftClick`.
