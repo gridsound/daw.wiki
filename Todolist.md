@@ -5,6 +5,7 @@ Here is our **todolist** if you think something is missing you are welcome to [o
 * __Samples__
 - [ ] Cut a sample in two.
 - [ ] Mute/unmute a sample.
+- [ ] Play a sample by double clicking on it.
 - [x] Duplicate the selected samples by doing `ctrl+C+V`.
 - [x] Delete the selected samples by pressing `Del`.
 - [x] Crop a sample from the start (modify of `wsample.when/offset/duration`).
