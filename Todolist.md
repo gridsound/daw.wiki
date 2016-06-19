@@ -21,7 +21,7 @@ Here is our **todolist** if you think something is missing you are welcome to [o
 * __Controls__
 - [ ] Loop a specific part of the composition.
 - [ ] Undo/redo, stack all the actions to have the possibility to going back.
-- [ ] Save a composition (and reopen it after).
+- [x] Save a composition (and reopen it after).
 - [x] Click on the timeline on top to set a specific current time.
 - [x] Create and bind a pause button behind the play.
 - [x] Write a timeline to see the measures on top of the `#tracklist`.
