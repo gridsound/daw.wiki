@@ -15,4 +15,4 @@ This project use **a lot of different technologies** :
 * [**HTML5**](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5)
     * [**`<canvas>`**](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/canvas)
 * [**JavaScript**](https://developer.mozilla.org/en-US/docs/Web/JavaScript) (with [**_UglifyJS_**](https://github.com/mishoo/UglifyJS2))
-* [**WebAudio**](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)
+* [**WebAudio**](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) (with [**_webaudio-library_**](https://github.com/GridSound/webaudio-library))
