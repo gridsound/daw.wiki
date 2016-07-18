@@ -1,9 +1,9 @@
 Here is our **features-todolist** if you think a good feature is missing you are welcome to [open an **issue**](https://github.com/GridSound/gridsound.github.io/issues) :smile:  
 
 * __Samples__
-- [ ] Cut a sample in two.
 - [ ] Mute/unmute a sample.
 - [ ] Play a sample by double clicking on it.
+- [x] Cut a sample in two.
 - [x] Duplicate the selected samples by doing `ctrl+C+V`.
 - [x] Delete the selected samples by pressing `Del`.
 - [x] Crop a sample from the start (modify of `wsample.when/offset/duration`).
