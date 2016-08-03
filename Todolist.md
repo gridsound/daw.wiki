@@ -24,7 +24,7 @@ Here is our **features-todolist** if you think a good feature is missing you are
 - [x] Save a composition in a txt file to download.
 * __Controls__
 - [ ] Loop a specific part of the composition.
-- [ ] Undo/redo, stack all the actions to have the possibility to going back.
+- [ ] **WIP** undo/redo, stack all the actions to have the possibility to going back.
 - [x] Click on the timeline on top to set a specific current time.
 - [x] Create and bind a pause button behind the play.
 - [x] Write a timeline to see the measures on top of the `#tracklist`.
@@ -42,6 +42,7 @@ Here is our **features-todolist** if you think a good feature is missing you are
 - [x] Create an infinite grid (infinite on the X axe).
 - [x] Move inside the grid (with `space`).
 * __Files (buffers)__
+- [ ] Possibility to remove files by clicking a cross.
 - [x] Play the files by left clicking on it, and stop it with right click (or press stop).
 - [x] Draw a waveform in the background of the file in `#files` and move a time cursor on it.
 - [x] Load an audio file by left clicking on it, after that it will be ready to be duplicate into samples.
