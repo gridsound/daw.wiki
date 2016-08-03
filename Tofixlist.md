@@ -1,4 +1,4 @@
-Here is the list of known bugs to fix :
+Here is the list of known bugs to fix, if you found another one please tell us by [opening an **issue**](https://github.com/GridSound/gridsound.github.io/issues) :smile:
 
 ### Todo :
 
