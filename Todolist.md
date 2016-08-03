@@ -1,8 +1,20 @@
 Here is our **features-todolist** if you think a good feature is missing you are welcome to [open an **issue**](https://github.com/GridSound/gridsound.github.io/issues) :smile:  
 
+### Todo :
+
+- [ ] `#Samples` Mute/unmute a sample.
+- [ ] `#Samples` Play a sample by double clicking on it.
+- [ ] `#Composition` The save file have to use the already dropped files IF there is no sample.
+- [ ] `#Composition` Prevent closing (or pressing Back) with an unsaved composition.
+- [ ] `#Controls` Loop a specific part of the composition.
+- [ ] `#Controls` **WIP** undo/redo, stack all the actions to have the possibility to going back.
+- [ ] `#Grid` SquareZoom to zoom a specific area.
+- [ ] `#Files` Possibility to remove files by clicking a cross.
+
+---
+### Done :
+
 * __Samples__
-- [ ] Mute/unmute a sample.
-- [ ] Play a sample by double clicking on it.
 - [x] Cut a sample in two.
 - [x] Duplicate the selected samples by doing `ctrl+C+V`.
 - [x] Delete the selected samples by pressing `Del`.
@@ -18,13 +30,9 @@ Here is our **features-todolist** if you think a good feature is missing you are
 - [x] Mute/unmute track by clicking the toggle button.
 - [x] Edit the name by double clicking on it.
 * __Composition__
-- [ ] The save file have to use the already dropped files IF there is no sample.
-- [ ] Prevent closing (or pressing Back) with an unsaved composition.
 - [x] Load a composition by drag and dropping the txt file.
 - [x] Save a composition in a txt file to download.
 * __Controls__
-- [ ] Loop a specific part of the composition.
-- [ ] **WIP** undo/redo, stack all the actions to have the possibility to going back.
 - [x] Click on the timeline on top to set a specific current time.
 - [x] Create and bind a pause button behind the play.
 - [x] Write a timeline to see the measures on top of the `#tracklist`.
@@ -33,7 +41,6 @@ Here is our **features-todolist** if you think a good feature is missing you are
 - [x] Create and bind all the tools buttons (selection, create/move, delete, mute, slip, etc.).
 - [x] Create and bind the buttons play and stop to start or stop the composition.
 * __Grid__
-- [ ] SquareZoom to zoom a specific area.
 - [x] SquareSelection to select many samples at once.
 - [x] Toggle the grid magnetism (unity: `1/4 measure` or `1 pixel`).
 - [x] Draw the gridlines in the background.
@@ -42,7 +49,6 @@ Here is our **features-todolist** if you think a good feature is missing you are
 - [x] Create an infinite grid (infinite on the X axe).
 - [x] Move inside the grid (with `space`).
 * __Files (buffers)__
-- [ ] Possibility to remove files by clicking a cross.
 - [x] Play the files by left clicking on it, and stop it with right click (or press stop).
 - [x] Draw a waveform in the background of the file in `#files` and move a time cursor on it.
 - [x] Load an audio file by left clicking on it, after that it will be ready to be duplicate into samples.
