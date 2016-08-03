@@ -4,7 +4,7 @@ Here is the list of known bugs to fix :
 
 - [ ] When we *cropStart* a sample with a `when` at `0`, the sample will be enlarged by the end.
 
-===
+---
 ### Done :
 
 - [x] Severals tools (eg: cut) do not update the composition.
