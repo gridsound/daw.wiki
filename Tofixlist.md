@@ -2,6 +2,8 @@ Here is the list of known bugs to fix, if you found another one please tell us b
 
 ### Todo :
 
+- [ ] Create a favicon.
+- [ ] The *timeline* and several other elements have lost their `cursor:` property.
 - [ ] When we *cropStart* a sample with a `when` at `0`, the sample will be enlarged by the end.
 
 ---
