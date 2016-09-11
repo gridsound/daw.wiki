@@ -1,4 +1,4 @@
-Here is our **features-todolist** if you think a good feature is missing you are welcome to [open an **issue**](https://github.com/GridSound/gridsound.github.io/issues) :smile:  
+Here is our **features-list** if you think a good feature is missing you are welcome to [open an **issue**](https://github.com/GridSound/gridsound.github.io/issues) :smile:  
 
 ### Todo :
 
