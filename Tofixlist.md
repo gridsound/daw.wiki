@@ -2,9 +2,9 @@ Here is the list of known bugs to fix, if you found another one please tell us b
 
 ### To fix :
 
-- [ ] Don't re-render the whole composition after **each** BPM adjustment.
 - [ ] Create a favicon.
 - [ ] When we *cropStart* a sample with a `when` at `0`, the sample will be enlarged by the end.
+- [x] ~~Don't re-render the whole composition after **each** BPM adjustment.~~
 - [x] ~~The *timeline* and several other elements have lost their `cursor:` property.~~
 - [x] ~~Several tools (eg: cut) do not update the composition in live.~~
 - [x] ~~When several files are dropped at the same time, check if one of them is a save file.~~
