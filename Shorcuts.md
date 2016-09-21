@@ -18,6 +18,7 @@ Shortcut                | Action
 `V` or hold `Shift`     | **selection** tool
 `H` or hold `Alt`       | **hand** tool
 `Z` or hold `Ctrl`      | **zoom** tool
+`G`                     | toggle the **magnetization**
 `Delete`                | **delete** the selected sample
 `Space`                 | **play**/**stop** the composition
 `Ctrl` + `Space`        | **play**/**pause** the composition
