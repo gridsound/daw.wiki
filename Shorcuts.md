@@ -9,16 +9,17 @@ Shortcut                      | Action
 
 ## Keyboard
 
-:information_source: On **Mac**, the keys `ctrl` and `cmd` make the same action.
-
 Shortcut                | Action
 ----------------------- | -----------------------
-`B`                     | **Paint tool** : Move or crop samples
-`D`                     | **Delete tool** : Delete samples
-`S`                     | **Slip tool** : Change the beginning of the selected samples
-`C`                     | **Cut tool** : Divide the selected samples
-`V` or hold `Shift`     | **Select tool** : Select one or more samples
-`H` or hold `Alt`       | **Hand tool** : Move inside the grid
-`Z` or hold `Ctrl`      | **Zoom tool** : Grid Zoom
-`Space`                 | **Play/Stop** composition
-
+`B`                     | **paint** tool
+`D`                     | **delete** tool
+`S`                     | **slip** tool
+`C`                     | **cut** tool
+`V` or hold `Shift`     | **selection** tool
+`H` or hold `Alt`       | **hand** tool
+`Z` or hold `Ctrl`      | **zoom** tool
+`Delete`                | **delete** the selected sample
+`Space`                 | **play**/**stop** the composition
+`Ctrl` + `Space`        | **play**/**pause** the composition
+`Ctrl` + `Z`            | **undo**
+`Ctrl` + `Shift` + `Z`  | **redo**
