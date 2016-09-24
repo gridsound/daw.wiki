@@ -2,8 +2,8 @@ Here is the list of known bugs to fix, if you found another one please tell us b
 
 ### To fix :
 
-- [ ] Create a favicon.
 - [ ] When we *cropStart* a sample with a `when` at `0`, the sample will be enlarged by the end.
+- [x] ~~Create a favicon.~~
 - [x] ~~Don't re-render the whole composition after **each** BPM adjustment.~~
 - [x] ~~The *timeline* and several other elements have lost their `cursor:` property.~~
 - [x] ~~Several tools (eg: cut) do not update the composition in live.~~
