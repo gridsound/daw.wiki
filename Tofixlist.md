@@ -2,7 +2,7 @@ Here is the list of known bugs to fix, if you found another one please tell us b
 
 ### To fix :
 
-- [ ] Avoid Firefox to alert the user after each `dropend` (like dropping an HTML element inside the view).
+- [ ] Avoid Firefox to alert the user after each `dropend` (eg dropping an HTML element inside the view).
 - [ ] When we *cropStart* a sample with a `when` at `0`, the sample will be enlarged by the end.
 - [x] ~~Create a favicon.~~
 - [x] ~~Don't re-render the whole composition after **each** BPM adjustment.~~
@@ -10,3 +10,4 @@ Here is the list of known bugs to fix, if you found another one please tell us b
 - [x] ~~Several tools (eg: cut) do not update the composition in live.~~
 - [x] ~~When several files are dropped at the same time, check if one of them is a save file.~~
 - [x] ~~Simplify code to use samples without taking account of their state (empty or filled with buffer).~~
+e
