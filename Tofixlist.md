@@ -2,6 +2,7 @@ Here is the list of known bugs to fix, if you found another one please tell us b
 
 ### To fix :
 
+- [ ] Avoid Firefox to alert the user after each `dropend` (like dropping an HTML element inside the view).
 - [ ] When we *cropStart* a sample with a `when` at `0`, the sample will be enlarged by the end.
 - [x] ~~Create a favicon.~~
 - [x] ~~Don't re-render the whole composition after **each** BPM adjustment.~~
