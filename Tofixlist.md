@@ -4,8 +4,8 @@ Here is the list of known bugs to fix, if you found another one please tell us b
 
 - [ ] If we drop a gsFile into the filesarea when the grid is scrolled behind, this will create a sample.
 - [ ] The resize doesn't work to enlarge the grid's background.
-- [ ] Avoid Firefox to `alert()` after each `dropend` (eg dropping an HTML element inside the view).
 - [ ] When we *cropStart* a sample with a `when` at `0`, the sample will be enlarged by the end.
+- [x] Avoid Firefox to `alert()` after each `dropend` (eg dropping an HTML element inside the view).
 - [x] ~~Create a favicon.~~
 - [x] ~~Don't re-render the whole composition after **each** BPM adjustment.~~
 - [x] ~~The *timeline* and several other elements have lost their `cursor:` property.~~
