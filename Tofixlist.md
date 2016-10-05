@@ -2,7 +2,7 @@ Here is the list of known bugs to fix, if you found another one please tell us b
 
 ### To fix :
 
-- [ ] On **Edge**, it's impossible to drag buffer into the grid.
+- [ ] On **Edge**, it's impossible to drop buffer into the grid.
 - [ ] If we drop a gsFile into the filesarea when the grid is scrolled behind, this will create a sample.
 - [ ] The resize doesn't work to enlarge the grid's background.
 - [ ] When we *cropStart* a sample with a `when` at `0`, the sample will be enlarged by the end.
