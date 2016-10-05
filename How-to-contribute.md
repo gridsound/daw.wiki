@@ -12,3 +12,5 @@ $> git clone git@github.com:you/daw.git
 $> cd daw
 $> make
 ```
+
+The Makefile will call [`uglifyjs`](https://www.npmjs.com/package/uglify-js), [`Sass`](http://sass-lang.com/install) and [`Handlebars`](http://handlebarsjs.com/installation.html).
