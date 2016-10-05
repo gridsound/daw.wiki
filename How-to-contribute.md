@@ -13,4 +13,4 @@ $> cd daw
 $> make
 ```
 
-The Makefile will call [_**uglifyjs**_](https://www.npmjs.com/package/uglify-js), [_**Sass**_](http://sass-lang.com/install) and [_**Handlebars**_](http://handlebarsjs.com/installation.html). If you need any help, please feel free to describe your problem in the issue linked above, see ya :)
+The Makefile will call [_**UglifyJS**_](https://www.npmjs.com/package/uglify-js), [_**Sass**_](http://sass-lang.com/install) and [_**Handlebars**_](http://handlebarsjs.com/installation.html). If you need any help, please feel free to describe your problem in the issue linked above, see ya :)
