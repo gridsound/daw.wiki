@@ -7,7 +7,6 @@ Here is our **features-list** if you think a good feature is missing you are wel
 - [ ] `#Composition` The save file have to use the already dropped files IF there is no sample.
 - [ ] `#Composition` Prevent closing (or pressing Back) with an unsaved composition.
 - [ ] `#Controls` Loop a specific part of the composition.
-- [ ] `#Controls` **WIP** undo/redo, stack all the actions to have the possibility to going back.
 - [ ] `#Grid` SquareZoom to zoom a specific area.
 - [ ] `#Files` Possibility to remove files by clicking a cross.
 
@@ -33,6 +32,7 @@ Here is our **features-list** if you think a good feature is missing you are wel
 - [x] Load a composition by drag and dropping the txt file.
 - [x] Save a composition in a txt file to download.
 * __Controls__
+- [x] Undo/redo, stack all the actions to have the possibility to going back.
 - [x] Click on the timeline on top to set a specific current time.
 - [x] Create and bind a pause button behind the play.
 - [x] Write a timeline to see the measures on top of the `#tracklist`.
