@@ -5,7 +5,7 @@ Here is the list of known bugs to fix, if you found another one please tell us b
 - [ ] On **Edge**, it's impossible to drop buffer into the grid.
 - [ ] The resize doesn't work to enlarge the grid's background.
 - [ ] When we *cropStart* a sample with a `when` at `0`, the sample will be enlarged by the end.
-- [x] If we drop a gsFile into the filesarea when the grid is scrolled behind, this will create a sample.
+- [x] ~~If we drop a gsFile into the filesarea when the grid is scrolled behind, this will create a sample.~~
 - [x] ~~Avoid Firefox to `alert()` after each `dropend` (eg dropping an HTML element inside the view).~~
 - [x] ~~Create a favicon.~~
 - [x] ~~Don't re-render the whole composition after **each** BPM adjustment.~~
