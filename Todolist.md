@@ -2,13 +2,14 @@ Here is our **features-list** if you think a good feature is missing you are wel
 
 ### Todo :
 
+- [ ] `#Structure` Perform a features-test at the launch of the app.
 - [ ] `#Samples` Mute/unmute a sample.
 - [ ] `#Samples` Play a sample by double clicking on it.
 - [ ] `#Composition` The save file have to use the already dropped files IF there is no sample.
 - [ ] `#Composition` Prevent closing (or pressing Back) with an unsaved composition.
-- [ ] `#Controls` Loop a specific part of the composition.
 - [ ] `#Grid` SquareZoom to zoom a specific area.
 - [ ] `#Files` Possibility to remove files by clicking a cross.
+- [ ] `#Controls` **WIP** Loop a specific part of the composition.
 
 ---
 ### Done :
