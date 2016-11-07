@@ -32,7 +32,7 @@ Here is our **features-list** if you think a good feature is missing you are wel
 - [x] Load a composition by drag and dropping the txt file.
 - [x] Save a composition in a txt file to download.
 * __Controls__
-- [x] `#Controls` Loop a specific part of the composition.
+- [x] Loop a specific part of the composition.
 - [x] Undo/redo, stack all the actions to have the possibility to going back `ctrl+z`, `ctrl+shift+z`.
 - [x] Click on the timeline on top to set a specific current time.
 - [x] Create and bind a pause button behind the play.
