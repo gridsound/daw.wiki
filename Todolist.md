@@ -1,6 +1,6 @@
-Here is our **features-list** if you think a good feature is missing you are welcome to [open an **issue**](https://github.com/GridSound/gridsound.github.io/issues) :smile:  
+Here is our features and bug lists if you think something is missing you are welcome to [open an **issue**](https://github.com/GridSound/gridsound.github.io/issues) :smile:  
 
-### Todo :
+### Features to do :
 
 - [ ] `#Structure` Perform a features-test at the launch of the app.
 - [ ] `#Samples` Mute/unmute a sample.
@@ -11,7 +11,14 @@ Here is our **features-list** if you think a good feature is missing you are wel
 - [ ] `#Files` Possibility to remove files by clicking a cross.
 
 ---
-### Done :
+### Bugs to fix :
+
+- [ ] On **Edge**, it's impossible to drop buffer into the grid.
+- [ ] The resize doesn't work to enlarge the grid's background.
+- [ ] When we *cropStart* a sample with a `when` at `0`, the sample will be enlarged by the end.
+
+---
+### Features done :
 
 * __Samples__
 - [x] Cut a sample in two.
@@ -57,3 +64,15 @@ Here is our **features-list** if you think a good feature is missing you are wel
 * __Structure__
 - [x] Possibility to resize `#files` and `#tracknames`.
 - [x] Create all the differente sections HTML (`#grid`, `#files`, `#menu`, etc.).
+
+---
+### Bugs fixed :
+
+- [x] ~~If we drop a gsFile into the filesarea when the grid is scrolled behind, this will create a sample.~~
+- [x] ~~Avoid Firefox to `alert()` after each `dropend` (eg dropping an HTML element inside the view).~~
+- [x] ~~Create a favicon.~~
+- [x] ~~Don't re-render the whole composition after **each** BPM adjustment.~~
+- [x] ~~The *timeline* and several other elements have lost their `cursor:` property.~~
+- [x] ~~Several tools (eg: cut) do not update the composition in live.~~
+- [x] ~~When several files are dropped at the same time, check if one of them is a save file.~~
+- [x] ~~Simplify code to use samples without taking account of their state (empty or filled with buffer).~~
