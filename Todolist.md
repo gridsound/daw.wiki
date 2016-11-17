@@ -13,6 +13,7 @@ Here is our features and bug lists if you think something is missing you are wel
 ---
 ### Bugs to fix :
 
+- [ ] `webaudio-library`, try to prevent stopping each sample after calling `composition.loop(when, duration)`.
 - [ ] On **Edge**, it's impossible to drop buffer into the grid.
 - [ ] The resize doesn't work to enlarge the grid's background.
 - [ ] When we *cropStart* a sample with a `when` at `0`, the sample will be enlarged by the end.
