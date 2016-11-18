@@ -13,7 +13,6 @@ Here is our features and bug lists if you think something is missing you are wel
 ---
 ### Bugs to fix :
 
-- [ ] The creation of a new sample isn't undoable.
 - [ ] `webaudio-library`, avoid stopping each sample after calling `composition.loop(when, dur)`.
 - [ ] On **Edge**, it's impossible to drop buffer into the grid.
 - [ ] The resize doesn't work to enlarge the grid's background.
@@ -70,6 +69,7 @@ Here is our features and bug lists if you think something is missing you are wel
 ---
 ### Bugs fixed :
 
+- [x] ~~The creation of a new sample isn't undoable.~~
 - [x] ~~The *cut* action isn't undoable.~~
 - [x] ~~A copy/paste isn't undoable.~~
 - [x] ~~The composition loop isn't synchronised with the samples array~~
