@@ -15,7 +15,7 @@ Here is our features and bug lists if you think something is missing you are wel
 
 - [ ] The *cut* action isn't undoable.
 - [ ] The creation of a new sample isn't undoable.
-- [ ] `webaudio-library`, avoid stopping each sample after calling `composition.loop(when, duration)`.
+- [ ] `webaudio-library`, avoid stopping each sample after calling `composition.loop(when, dur)`.
 - [ ] On **Edge**, it's impossible to drop buffer into the grid.
 - [ ] The resize doesn't work to enlarge the grid's background.
 - [ ] When we *cropStart* a sample with a `when` at `0`, the sample will be enlarged by the end.
@@ -72,6 +72,7 @@ Here is our features and bug lists if you think something is missing you are wel
 ### Bugs fixed :
 
 - [x] ~~A copy/paste isn't undoable.~~
+- [x] ~~The composition loop isn't synchronised with the samples array~~
 - [x] ~~If we drop a gsFile into the filesarea when the grid is scrolled behind, this will create a sample.~~
 - [x] ~~Avoid Firefox to `alert()` after each `dropend` (eg dropping an HTML element inside the view).~~
 - [x] ~~Create a favicon.~~
