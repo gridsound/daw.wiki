@@ -9,4 +9,4 @@ If you want to test _**GridSound**_, please follow these several instructions :
 - Extract each WAV files into the folder too.
 - Go on the [DAW](https://gridsound.github.io/daw/).
 - Drop all the `.wav` files and the `.gs` one into the browser.
-- Thanks you for your time, press ⏯ (play) and enjoy maybe 😄
+- Thanks you for your time, hit the play button ⏯ and enjoy, maybe 😄
