@@ -1,1 +1,8 @@
-In wrinting...
+- On your computer create an empty new folder somewhere.
+- Download this [composition file](https://github.com/GridSound/samples/raw/master/little-drum-test.gs).
+- Put this file into the fresh new folder.
+- Download this tiny [pack](https://github.com/GridSound/samples/raw/master/tiny-starter-pack.zip) of WAV files.
+- Extract each WAV files into the folder too.
+- Go on the [DAW](https://gridsound.github.io/daw/).
+- Drop all the .wav and the .gs file into the browser.
+- Press play and enjoy maybe 😄 
