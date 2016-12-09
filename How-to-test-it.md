@@ -1,3 +1,7 @@
+Hi :)
+
+If you want to test _**GridSound**_, please follow these several instructions :
+
 - On your computer create an empty new folder somewhere.
 - Download this [composition file](https://github.com/GridSound/samples/raw/master/little-drum-test.gs).
 - Put this file into the fresh new folder.
@@ -5,4 +9,4 @@
 - Extract each WAV files into the folder too.
 - Go on the [DAW](https://gridsound.github.io/daw/).
 - Drop all the .wav and the .gs file into the browser.
-- Press play and enjoy maybe 😄 
+- Thanks you for your time, press play and enjoy maybe 😄
