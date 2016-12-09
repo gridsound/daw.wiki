@@ -8,5 +8,5 @@ If you want to test _**GridSound**_, please follow these several instructions :
 - Download this tiny [pack](https://github.com/GridSound/samples/raw/master/tiny-starter-pack.zip) of WAV files.
 - Extract each WAV files into the folder too.
 - Go on the [DAW](https://gridsound.github.io/daw/).
-- Drop all the .wav and the .gs file into the browser.
+- Drop all the `.wav` files and the `.gs` one into the browser.
 - Thanks you for your time, press play and enjoy maybe 😄
