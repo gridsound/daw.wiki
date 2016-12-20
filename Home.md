@@ -22,5 +22,8 @@ See a demo at [gridsound.github.io/gs-ui-components](https://gridsound.github.io
 [gridsound.github.io](https://gridsound.github.io) is the landing page for the whole *GridSound* project.  
 Its code is here [github.com/GridSound/gridsound.github.io](https://github.com/GridSound/gridsound.github.io).
 
+* __assets__  
+The repository [github.com/GridSound/assets](https://github.com/GridSound/assets) contains the *GridSound*'s logo (at different sizes and colors), screenshots, etc.
+
 * __gridsound.com__  
 And finally, [gridsound.com](http://gridsound.com) is just an alias for [gridsound.github.io](https://gridsound.github.io) (the landing page).
