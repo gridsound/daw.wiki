@@ -10,7 +10,7 @@ If you don't know how to test it, you can follow these [few steps](https://githu
 
 * __gs-webaudio-library__  
 The *gs-webaudio-library* is all the Web Audio reusable code used by *GridSound*.  
-See the code at [github.com/GridSound/webaudio-library](https://github.com/GridSound/webaudio-library).
+See the code at [github.com/GridSound/gs-webaudio-library](https://github.com/GridSound/gs-webaudio-library).
 
 * __gs-ui-components__  
 *gs-ui-components* is a compilation of useful UI components written in vanilla JS dependency-free.  
