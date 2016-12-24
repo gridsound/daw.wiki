@@ -32,4 +32,4 @@ And finally, [gridsound.com](http://gridsound.com) is just an alias for [gridsou
 Thanks a lot for your interest :)  
 
 Click here to know [how to build *GridSound* on your computer](https://github.com/GridSound/daw/wiki/How-to-build-it). If you want to contribute in any way (code, design, art, whatever) but you don't know how to do it, just say *hello* at this [random issue](https://github.com/GridSound/daw/issues/9) and feel free to ask anything :)  
-If you've found a bug, you are very welcome to [open an issue](https://github.com/GridSound/daw/issues/new) but before that, please verify that the bug is unknown by checking this [page](https://github.com/GridSound/daw/projects/7).
+If you've found a bug, you are very welcome to [open an issue](https://github.com/GridSound/daw/issues/new) but before that, please verify that the bug is unknown by checking this [page](https://github.com/orgs/GridSound/projects/1).
