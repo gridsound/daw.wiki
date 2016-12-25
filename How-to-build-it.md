@@ -7,8 +7,7 @@ To use the repo at your localhost you just have to do :
 ``` bash
 $> mkdir gridsound
 $> cd gridsound
-$> git clone https://github.com/GridSound/webaudio-library.git
-$> git clone git@github.com:you/daw.git
+$> git clone git@github.com:[you]/daw.git
 $> cd daw
 $> make
 ```
