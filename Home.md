@@ -8,9 +8,14 @@ First of all, the *DAW* (Digital Audio Workstation) is the app itself.
 Start to use it at [**gridsound.github.io/daw**](https://gridsound.github.io/daw) and read its code at [github.com/GridSound/daw](https://github.com/GridSound/daw).  
 If you don't know how to test it, you can follow these [few steps](https://github.com/GridSound/daw/wiki/How-to-test-it).
 
+* __gs-webaudio-framework__  
+This framework is just an idea for the moment, but it will contains all the sound logic for the entire DAW.  
+See the repo at [github.com/GridSound/gs-webaudio-framework](https://github.com/GridSound/gs-webaudio-framework).
+
 * __gs-webaudio-library__  
-The *gs-webaudio-library* is all the Web Audio reusable code used by *GridSound*.  
-See the code at [github.com/GridSound/gs-webaudio-library](https://github.com/GridSound/gs-webaudio-library).
+The *gs-webaudio-library* is all the Web Audio reusable code used by the *GridSound's __daw__*.  
+See the code at [github.com/GridSound/gs-webaudio-library](https://github.com/GridSound/gs-webaudio-library).  
+Please note that in the future, *gs-webaudio-library* will not still be used by the **daw** but by the future **gs-webaudio-framework**.
 
 * __gs-ui-components__  
 *gs-ui-components* is a compilation of useful UI components written in vanilla JS dependency-free.  
