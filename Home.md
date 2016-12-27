@@ -31,6 +31,8 @@ The repository [github.com/GridSound/assets](https://github.com/GridSound/assets
 * __gridsound.com__  
 And finally, [gridsound.com](http://gridsound.com) is just an alias for [gridsound.github.io](https://gridsound.github.io) (the landing page).
 
+* __trello.com/gridsound__  
+All the todolists and bugs report are stored at [trello.com/gridsound](https://trello.com/gridsound).
 
 ## ❤️ How to contribute ?
 
