@@ -22,14 +22,11 @@ This is a compilation of useful UI components written in separated files coded i
 See a demo at [gridsound.github.io/gs-ui-components](https://gridsound.github.io/gs-ui-components) and the code at [github.com/GridSound/gs-ui-components](https://github.com/GridSound/gs-ui-components).  
 
 * __gridsound.github.io__  
-[gridsound.github.io](https://gridsound.github.io) is the landing page for the whole *GridSound* project.  
-Its code is here [github.com/GridSound/gridsound.github.io](https://github.com/GridSound/gridsound.github.io).
+[gridsound.github.io](https://gridsound.github.io) is the landing page for the whole *GridSound* project (and [gridsound.com](http://gridsound.com) is an alias for it).  
+Its code is here [github.com/GridSound/gridsound.github.io](https://github.com/GridSound/gridsound.github.io).  
 
 * __assets__  
 The repository [github.com/GridSound/assets](https://github.com/GridSound/assets) contains the *GridSound*'s logo (at different sizes and colors), screenshots, etc.
-
-* __gridsound.com__  
-And finally, [gridsound.com](http://gridsound.com) is just an alias for [gridsound.github.io](https://gridsound.github.io) (the landing page).
 
 * __gridsound.slack.com__  
 It's the best way to ask for help, contributing, ask for what are we doing currently for the project, share your songs, etc. Feel free to send an email [here](mailto:thomastortorini@gmail.com) to ask an invitation (we don't have yet an online form for that).
