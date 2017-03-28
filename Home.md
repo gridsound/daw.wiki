@@ -9,7 +9,7 @@ Start to use it at [**gridsound.github.io/daw**](https://gridsound.github.io/daw
 If you don't know how to test it, you can follow these [few steps](https://github.com/GridSound/daw/wiki/How-to-test-it).
 
 * __gs-webaudio-framework__  
-This framework is just an idea for the moment, but it will contains all the sound logic for the entire DAW.  
+This framework contains all the sound conception for the entire DAW. The `daw/` repository will (because it's not ready yet) become just a compilation of UI callbacks, and a huge initialization of this framework.  
 See the repo at [github.com/GridSound/gs-webaudio-framework](https://github.com/GridSound/gs-webaudio-framework).
 
 * __gs-webaudio-library__  
