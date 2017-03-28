@@ -31,9 +31,6 @@ The repository [github.com/GridSound/assets](https://github.com/GridSound/assets
 * __gridsound.slack.com__  
 It's the best way to ask for help, contributing, ask for what are we doing currently for the project, share your songs, etc. Feel free to send an email [here](mailto:thomastortorini@gmail.com) to ask an invitation (we don't have yet an online form for that).
 
-* __trello.com/gridsound__  
-All the todolists and bugs report are stored at [trello.com/gridsound](https://trello.com/gridsound).
-
 ## ❤️ How to contribute ?
 
 Thanks a lot for your interest :)  
