@@ -19,7 +19,7 @@ Please note that in the future, *gs-webaudio-library* will not still be used by 
 
 * __gs-ui-components__  
 This is a compilation of useful UI components written in separated files coded in modern vanilla JavaScript.  
-See a demo at [gridsound.github.io/gs-ui-components](https://gridsound.github.io/gs-ui-components) and the code at [github.com/GridSound/gs-ui-components](https://github.com/GridSound/gs-ui-components).  
+See every details and demos at [github.com/GridSound/gs-ui-components/wiki](https://github.com/GridSound/gs-ui-components/wiki).
 
 * __gridsound.github.io__  
 [gridsound.github.io](https://gridsound.github.io) is the landing page for the whole *GridSound* project (and [gridsound.com](http://gridsound.com) is an alias for it).  
