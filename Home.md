@@ -14,8 +14,7 @@ See the repo at [github.com/GridSound/gs-webaudio-framework](https://github.com/
 
 * __gs-webaudio-library__  
 This is some low-level Web Audio reusable code used by the *GridSound's __framework__* (not the `daw/` directly).  
-See a demo at [gridsound.github.io/gs-webaudio-library](https://gridsound.github.io/gs-webaudio-library) and the code at [github.com/GridSound/gs-webaudio-library](https://github.com/GridSound/gs-webaudio-library).  
-Please note that in the future, *gs-webaudio-library* will not still be used by the **daw** but by the future **gs-webaudio-framework**.
+See the wiki to have more infos at [github.com/GridSound/gs-webaudio-library/wiki](https://github.com/GridSound/gs-webaudio-library/wiki).
 
 * __gs-ui-components__  
 This is a compilation of useful UI components written in separated files coded in modern vanilla JavaScript.  
