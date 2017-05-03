@@ -17,8 +17,8 @@ This is some low-level Web Audio reusable code used by the *GridSound's __framew
 See the wiki to have more infos at [github.com/GridSound/gs-webaudio-library/wiki](https://github.com/GridSound/gs-webaudio-library/wiki).
 
 * __gs-ui-components__  
-This is a compilation of useful UI components written in separated files coded in modern vanilla JavaScript.  
-See every details and demos at [github.com/GridSound/gs-ui-components/wiki](https://github.com/GridSound/gs-ui-components/wiki).
+This is a compilation of useful UI components written in separated folder coded in modern vanilla JavaScript.  
+The main README list every components, [github.com/gridsound/gs-ui-components](https://github.com/gridsound/gs-ui-components).
 
 * __gridsound.github.io__  
 [gridsound.github.io](https://gridsound.github.io) is the landing page for the whole *GridSound* project (and [gridsound.com](http://gridsound.com) is an alias for it).  
