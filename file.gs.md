@@ -6,28 +6,41 @@
 	bpm: 120,
 	stepsPerBeat: 4,
 	beatsPerMeasure: 4,
-	data: {
-		"5sdf5swf": { type: "buffer", name: "Drumloop", duration: 4, filename: "drumloop.wav" },
-		"54630546": { type: "buffer", name: "Vocal", duration: 4, filename: "vocal.wav" },
-		"547df021": { type: "synth", name: "Piano", params: { ... } },
-		"ergt5314": { type: "keys", name: "Melody", duration: 12, synthId: "547df021", keys: [
-			{ when: 0, duration: 4, key: "c5" },
-			{ when: 4, duration: 4, key: "c#5" },
-			{ when: 8, duration: 4, key: "d5" },
-		] },
+	assets: {
+		"as75sdf5swf": { type: "buffer", name: "Drumloop", duration: 4, filename: "drumloop.wav" },
+		"as546v30546": { type: "buffer", name: "Vocal", duration: 4, filename: "vocal.wav" },
+		"as7547df021": { type: "synth", name: "Piano", params: "pa720weygyw" },
+		"as15ergt534": { type: "keys", name: "Melody", duration: 12, synth: "as7547df021", keys: "ky8774a81sw" },
+	},
+	params: {
+		"pa720weygyw": {
+			"pa7asd7asda": { tag: "osc-0-curve", value: "triangle" },
+			"pa321sdasji": { tag: "osc-0-pitch", value: 0.788 },
+			"pa23d7a8asr": { tag: "osc-0-pan", value: 0.2 },
+			"pa80a74s84a": { tag: "osc-1-curve", value: "square" },
+			"pa2345f4fq4": { tag: "osc-1-pitch", value: 0.912 },
+			"pa10y5ty4rt": { tag: "osc-1-pan", value: -0.2 },
+		}
+	},
+	keys: {
+		"ky8774a81sw": {
+			"ky045dfs56s": { when: 0, duration: 4, key: "c5" },
+			"ky8210q7wd4": { when: 4, duration: 4, key: "c#5" },
+			"ky789asd5ds": { when: 8, duration: 4, key: "d5" }
+		}
 	},
 	tracks: {
-		"fqofojafdf4": { order: 0, name: "drum",  toggle: false },
-		"dqw2e44fqw9": { order: 1, name: "vocal", toggle: true },
-		"2r43r53as5f": { order: 2, name: "keys",  toggle: true },
+		"tr54dfafdf4": { order: 0, name: "drum",  toggle: false },
+		"tr22e44fqw9": { order: 1, name: "vocal", toggle: true },
+		"tr43r53as5f": { order: 2, name: "keys",  toggle: true },
 	},
 	blocks: {
-		"ada4s5da": { when: 0, offset: 0, duration:  4, dataId: "5sdf5swf", trackId: "fqofojafdf4" },
-		"ac1as15s": { when: 4, offset: 0, duration:  4, dataId: "5sdf5swf", trackId: "fqofojafdf4" },
-		"d4w8qd8w": { when: 8, offset: 0, duration:  4, dataId: "5sdf5swf", trackId: "fqofojafdf4" },
-		"842384r2": { when: 4, offset: 0, duration:  4, dataId: "54630546", trackId: "dqw2e44fqw9" },
-		"5f01e1fw": { when: 8, offset: 0, duration:  4, dataId: "54630546", trackId: "dqw2e44fqw9" },
-		"0s5df4as": { when: 0, offset: 0, duration: 12, dataId: "ergt5314", trackId: "2r43r53as5f" },
+		"bl87a4s5da": { asset: "as75sdf5swf", track: "tr54dfafdf4", when: 0, offset: 0, duration:  4 },
+		"bl121as15s": { asset: "as75sdf5swf", track: "tr54dfafdf4", when: 4, offset: 0, duration:  4 },
+		"bl04w8qd8w": { asset: "as75sdf5swf", track: "tr54dfafdf4", when: 8, offset: 0, duration:  4 },
+		"bl842384r2": { asset: "as546v30546", track: "tr22e44fqw9", when: 4, offset: 0, duration:  4 },
+		"bl5f01e1fw": { asset: "as546v30546", track: "tr22e44fqw9", when: 8, offset: 0, duration:  4 },
+		"bl000df4as": { asset: "as15ergt534", track: "tr43r53as5f", when: 0, offset: 0, duration: 12 },
 	}
 }
 ```
