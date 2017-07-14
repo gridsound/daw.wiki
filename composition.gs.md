@@ -9,10 +9,9 @@
 	assets: {
 		"as75sdf5swf": { type: "buffer", name: "Drumloop", duration: 4, filename: "drumloop.wav" },
 		"as546v30546": { type: "buffer", name: "Vocal", duration: 4, filename: "vocal.wav" },
-		"as7547df021": { type: "synth", name: "Piano", params: "pa720weygyw" },
-		"as15ergt534": { type: "keys", name: "Melody", duration: 12, synth: "as7547df021", keys: "ky8774a81sw" },
+		"as15ergt534": { type: "keys", name: "Melody", duration: 12, synth: "pa720weygyw", keys: "ky8774a81sw" },
 	},
-	params: {
+	synth: {
 		"pa720weygyw": {
 			"pa7asd7asda": { tag: "osc-0-curve", value: "triangle" },
 			"pa321sdasji": { tag: "osc-0-pitch", value: 0.788 },
