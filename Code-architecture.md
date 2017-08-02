@@ -17,4 +17,5 @@ gs-ui-components
 			* gsuiToggle
 			* gsuiSpanEditable
 	* gsuiAudioBlock
+		* gsuiRectMatrix
 		* gsuiWaveform
