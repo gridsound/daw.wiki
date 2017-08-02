@@ -6,7 +6,7 @@
 	bpm: 120,
 	stepsPerBeat: 4,
 	beatsPerMeasure: 4,
-	assets: {
+	patterns: {
 		"as75sdf5swf": { type: "buffer", name: "Drumloop", duration: 4, filename: "drumloop.wav" },
 		"as546v30546": { type: "buffer", name: "Vocal", duration: 4, filename: "vocal.wav" },
 		"as15ergt534": { type: "keys", name: "Melody", duration: 12, synth: "pa720weygyw", keys: "ky8774a81sw" },
