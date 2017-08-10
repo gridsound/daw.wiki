@@ -34,12 +34,12 @@
 		"tr43r53as5f": { order: 2, name: "keys",  toggle: true },
 	},
 	blocks: {
-		"bl87a4s5da": { asset: "as75sdf5swf", track: "tr54dfafdf4", when: 0, offset: 0, duration:  4 },
-		"bl121as15s": { asset: "as75sdf5swf", track: "tr54dfafdf4", when: 4, offset: 0, duration:  4 },
-		"bl04w8qd8w": { asset: "as75sdf5swf", track: "tr54dfafdf4", when: 8, offset: 0, duration:  4 },
-		"bl842384r2": { asset: "as546v30546", track: "tr22e44fqw9", when: 4, offset: 0, duration:  4 },
-		"bl5f01e1fw": { asset: "as546v30546", track: "tr22e44fqw9", when: 8, offset: 0, duration:  4 },
-		"bl000df4as": { asset: "as15ergt534", track: "tr43r53as5f", when: 0, offset: 0, duration: 12 },
+		"bl87a4s5da": { pattern: "as75sdf5swf", track: "tr54dfafdf4", when: 0, offset: 0, duration:  4 },
+		"bl121as15s": { pattern: "as75sdf5swf", track: "tr54dfafdf4", when: 4, offset: 0, duration:  4 },
+		"bl04w8qd8w": { pattern: "as75sdf5swf", track: "tr54dfafdf4", when: 8, offset: 0, duration:  4 },
+		"bl842384r2": { pattern: "as546v30546", track: "tr22e44fqw9", when: 4, offset: 0, duration:  4 },
+		"bl5f01e1fw": { pattern: "as546v30546", track: "tr22e44fqw9", when: 8, offset: 0, duration:  4 },
+		"bl000df4as": { pattern: "as15ergt534", track: "tr43r53as5f", when: 0, offset: 0, duration: 12 },
 	}
 }
 ```
