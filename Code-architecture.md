@@ -1,8 +1,8 @@
 gs-webaudio-library
 -------------------
 
-* gswaBufferSample
-* gswaSampleGroup
+* gswaBuffer
+* gswaGroup
 
 gs-ui-components
 ----------------
