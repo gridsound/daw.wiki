@@ -13,12 +13,10 @@
 	},
 	synth: {
 		"pa720weygyw": {
-			"pa7asd7asda": { tag: "osc-0-curve", value: "triangle" },
-			"pa321sdasji": { tag: "osc-0-pitch", value: 0.788 },
-			"pa23d7a8asr": { tag: "osc-0-pan", value: 0.2 },
-			"pa80a74s84a": { tag: "osc-1-curve", value: "square" },
-			"pa2345f4fq4": { tag: "osc-1-pitch", value: 0.912 },
-			"pa10y5ty4rt": { tag: "osc-1-pan", value: -0.2 },
+			osc: {
+				"osc045dfs56": { type: "triangle" },
+				"osc54165488": { type: "square" }
+			}
 		}
 	},
 	keys: {
