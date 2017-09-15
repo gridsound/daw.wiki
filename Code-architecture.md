@@ -2,6 +2,7 @@ gs-webaudio-library
 -------------------
 
 * gswaBuffer
+* gswaSynth
 * gswaGroup
 
 gs-ui-components
