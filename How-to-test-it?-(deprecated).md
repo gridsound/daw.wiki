@@ -9,4 +9,4 @@ If you want to test (the deprecated first version of) _**GridSound**_, please fo
 - Extract each WAV files into the folder too.
 - Go on [gridsound.github.io/v1-deprecated](https://gridsound.github.io/v1-deprecated/).
 - Drop all the `.wav` files and the `.gs` one into the browser.
-- Thanks you for your time, hit the play button ⏯ and enjoy, maybe 😄
+- Thanks you for your time, hit the play button ⏯ and enjoy 😄
