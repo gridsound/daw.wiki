@@ -19,6 +19,3 @@ Its code is here [github.com/gridsound/gridsound.github.io](https://github.com/g
 
 * __assets__  
 The repository [github.com/gridsound/assets](https://github.com/gridsound/assets) contains the *GridSound*'s logo (at different sizes and colors), screenshots, etc.
-
-* __gridsound.slack.com__  
-It's the best way to ask for help, contributing, ask for what are we doing currently for the project, share your songs, etc. Feel free to send an email [here](mailto:thomastortorini@gmail.com) to ask an invitation (we don't have yet an online form for that).
