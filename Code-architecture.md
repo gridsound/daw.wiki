@@ -1,12 +1,13 @@
 gs-webaudio-library
 -------------------
 
-* gswaBuffer
 * gswaSynth
-* gswaGroup
+* gswaScheduler
+* gswaEncodeWAV
 
 gs-ui-components
 ----------------
+
 * gsuiPopup
 * gsuiPanels
 * gsuiGridSamples
