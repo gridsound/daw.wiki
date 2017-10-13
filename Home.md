@@ -1,20 +1,14 @@
-# Welcome to the __*GridSound*__ 's wiki!
+## The GridSound's DAW
 
-* __daw__  
-First of all, the *DAW* (Digital Audio Workstation) is the app itself.  
-Start to use it at [**gridsound.github.io/daw**](https://gridsound.github.io/daw) and read its code at [github.com/gridsound/daw](https://github.com/gridsound/daw).
+The *DAW* (Digital Audio Workstation) is usable at [**gridsound.github.io/daw**](https://gridsound.github.io/daw) and its code at [github.com/gridsound/daw](https://github.com/gridsound/daw).
 
-* __gs-webaudio-library__  
-This is some low-level Web Audio reusable code used by the *GridSound*'s DAW.  
-See the wiki to have more infos at [github.com/gridsound/gs-webaudio-library/wiki](https://github.com/gridsound/gs-webaudio-library/wiki).
+## Reusable Audio/UI components
 
-* __gs-ui-components__  
-This is a compilation of useful UI components written in separated folder coded in modern vanilla JavaScript.  
-The main README list every components, [github.com/gridsound/gs-ui-components](https://github.com/gridsound/gs-ui-components).
+* [github.com/gridsound/**gs-webaudio-library**](https://github.com/gridsound/gs-webaudio-library)  
+This is some Web Audio reusable code used by the *GridSound*'s DAW. There are a generic callback scheduler. An encapsulation around AudioBuffer, etc.
 
-* __gridsound.github.io__  
-[gridsound.github.io](https://gridsound.github.io) is the landing page for the whole *GridSound* project (and [gridsound.com](http://gridsound.com) is an alias for it).  
-Its code is here [github.com/gridsound/gridsound.github.io](https://github.com/gridsound/gridsound.github.io).  
+* [github.com/gridsound/**gs-ui-components**](https://github.com/gridsound/gs-ui-components)  
+This is a compilation of useful UI components written in separated folders coded in modern vanilla JavaScript. Each folder has a README to describe its JS API.
 
-* __assets__  
-The repository [github.com/gridsound/assets](https://github.com/gridsound/assets) contains the *GridSound*'s logo (at different sizes and colors), screenshots, etc.
+
+You are obviously very welcome to contribute to any of these repo :)
