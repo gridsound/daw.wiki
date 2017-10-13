@@ -2,8 +2,7 @@
 
 * __daw__  
 First of all, the *DAW* (Digital Audio Workstation) is the app itself.  
-Start to use it at [**gridsound.github.io/daw**](https://gridsound.github.io/daw) and read its code at [github.com/gridsound/daw](https://github.com/gridsound/daw).  
-If you don't know how to test it, you can follow these [few steps](https://github.com/gridsound/daw/wiki/How-to-test-it).
+Start to use it at [**gridsound.github.io/daw**](https://gridsound.github.io/daw) and read its code at [github.com/gridsound/daw](https://github.com/gridsound/daw).
 
 * __gs-webaudio-library__  
 This is some low-level Web Audio reusable code used by the *GridSound*'s DAW.  
