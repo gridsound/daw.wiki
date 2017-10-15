@@ -1,2 +1,2 @@
-#### 0.6.4
+#### 0.7.0
 * Link the version number to this changelog.
