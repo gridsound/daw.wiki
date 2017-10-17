@@ -1,3 +1,7 @@
+#### next
+* Ctrl+A, select all the blocks of the selected grid.
+* Ctrl+D, deselect all the selected blocks of the selected grid.
+
 #### 0.7.1
 * Add two more octaves in the low frequencies (for the moment there are not so heardable).
 * Set the float format of the WAV exportation to `32` instead of `16`.
