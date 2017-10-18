@@ -1,4 +1,4 @@
-#### next
+#### 0.7.2
 * Ctrl+A, select all the blocks of the selected grid.
 * Ctrl+D, deselect all the selected blocks of the selected grid.
 * At the launch of GridSound, the *piano roll* is now showing the middle of the keyboard.
