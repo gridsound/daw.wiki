@@ -1,3 +1,6 @@
+#### 0.8.0
+* The feedback loop while playing is now finally ready :)
+
 #### 0.7.2
 * Ctrl+A, select all the blocks of the selected grid.
 * Ctrl+D, deselect all the selected blocks of the selected grid.
