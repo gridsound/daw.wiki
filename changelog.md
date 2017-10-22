@@ -4,7 +4,7 @@
 
 ---
 
-###  0.8.0
+###  0.8.0 ([current version](https://gridsound.github.io/daw/))
 * The feedback loop while playing is now finally ready :)
 
 #### 0.7.2
