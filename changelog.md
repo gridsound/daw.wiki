@@ -2,7 +2,9 @@
 * Fix a UI performance issue.
 * Fixes around play/stop/loop when we change the pattern or preview a pattern.
 
-#### 0.8.0
+---
+
+###  0.8.0
 * The feedback loop while playing is now finally ready :)
 
 #### 0.7.2
