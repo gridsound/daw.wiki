@@ -1,10 +1,13 @@
 #### next
 * Fix a UI performance issue.
-* Fixes around play/stop/loop when we change the pattern or preview a pattern.
 
 ---
 
-###  0.8.0 ([current version](https://gridsound.github.io/daw/))
+### 0.8.1 ([current version](https://gridsound.github.io/daw/))
+* Fixes around play/stop/loop when we change the pattern or preview a pattern.
+* When we stop the cursor will be at `loopA` if present instead of `0`.
+
+#### 0.8.0
 * The feedback loop while playing is now finally ready :)
 
 #### 0.7.2
