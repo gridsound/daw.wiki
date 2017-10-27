@@ -3,9 +3,13 @@
 
 ---
 
-### 0.8.1 ([current version](https://gridsound.github.io/daw/))
-* Fixes around play/stop/loop when we change the pattern or preview a pattern.
+#### 0.8.2 ([current version](https://gridsound.github.io/daw/))
+* `.json` and `.txt` files are now accepted as a `.gs` composition file.
+* Fix a bug when we drop a composition file into the main sample grid.
+
+#### 0.8.1
 * When we stop the cursor will be at `loopA` if present instead of `0`.
+* Fixes around play/stop/loop when we change the pattern or preview a pattern.
 
 #### 0.8.0
 * The feedback loop while playing is now finally ready :)
