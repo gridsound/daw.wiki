@@ -3,7 +3,7 @@
 
 ---
 
-#### 0.8.2 ([current version](https://gridsound.github.io/daw/))
+### 0.8.2 ([current version](https://gridsound.github.io/daw/))
 * `.json` and `.txt` files are now accepted as a `.gs` composition file.
 * Fix a bug when we drop a composition file into the main sample grid.
 
