@@ -1,5 +1,6 @@
 #### next
 * Fix a UI performance issue.
+* Buttons `New` and `Open` to respectively create a new composition or open another one.
 
 ---
 
