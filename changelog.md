@@ -1,10 +1,13 @@
 #### next
 * Fix a UI performance issue.
-* Buttons `New` and `Open` to respectively create a new composition or open another one.
 
 ---
 
-### 0.8.2 ([current version](https://gridsound.github.io/daw/))
+### 0.9.0 ([current version](https://gridsound.github.io/daw/))
+* An *New* button (`Alt`+`N`) to directly a new composition.
+* An *Open* button (`Ctrl`+`O`) to allow loading a composition by a local file or with an URL.
+
+#### 0.8.2
 * `.json` and `.txt` files are now accepted as a `.gs` composition file.
 * Fix a bug when we drop a composition file into the main sample grid.
 
@@ -16,8 +19,8 @@
 * The feedback loop while playing is now finally ready :)
 
 #### 0.7.2
-* Ctrl+A, select all the blocks of the selected grid.
-* Ctrl+D, deselect all the selected blocks of the selected grid.
+* `Ctrl` + `A`, select all the blocks of the selected grid.
+* `Ctrl` + `D`, deselect all the selected blocks of the selected grid.
 * At the launch of GridSound, the *piano roll* is now showing the middle of the keyboard.
 
 #### 0.7.1
