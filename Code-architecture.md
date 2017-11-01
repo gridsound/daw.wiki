@@ -1,23 +1,23 @@
 gs-webaudio-library
 -------------------
 
-* gswaSynth
-* gswaScheduler
-* gswaEncodeWAV
+* [gswaSynth](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaSynth)
+* [gswaScheduler](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaScheduler)
+* [gswaEncodeWAV](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaEncodeWAV)
 
 gs-ui-components
 ----------------
 
-* gsuiPopup
-* gsuiPanels
-* gsuiGridSamples
-	* gsuiTimeline
-	* gsuiBeatLines
-	* gsuiKeys
-	* gsuiTrackList
-		* gsuiTrack
-			* gsuiToggle
-			* gsuiSpanEditable
-	* gsuiAudioBlock
-		* gsuiRectMatrix
-		* gsuiWaveform
+* [gsuiPopup](https://github.com/gridsound/gs-ui-components/tree/master/gsuiPopup)
+* [gsuiPanels](https://github.com/gridsound/gs-ui-components/tree/master/gsuiPanels)
+* [gsuiGridSamples](https://github.com/gridsound/gs-ui-components/tree/master/gsuiGridSamples)
+	* [gsuiTimeLine](https://github.com/gridsound/gs-ui-components/tree/master/gsuiTimeLine)
+	* [gsuiBeatLines](https://github.com/gridsound/gs-ui-components/tree/master/gsuiBeatLines)
+	* [gsuiKeys](https://github.com/gridsound/gs-ui-components/tree/master/gsuiKeys)
+	* [gsuiTrackList](https://github.com/gridsound/gs-ui-components/tree/master/gsuiTrackList)
+		* [gsuiTrack](https://github.com/gridsound/gs-ui-components/tree/master/gsuiTrack)
+			* [gsuiToggle](https://github.com/gridsound/gs-ui-components/tree/master/gsuiToggle)
+			* [gsuiSpanEditable](https://github.com/gridsound/gs-ui-components/tree/master/gsuiSpanEditable)
+	* [gsuiAudioBlock](https://github.com/gridsound/gs-ui-components/tree/master/gsuiAudioBlock)
+		* [gsuiRectMatrix](https://github.com/gridsound/gs-ui-components/tree/master/gsuiRectMatrix)
+		* [gsuiWaveform](https://github.com/gridsound/gs-ui-components/tree/master/gsuiWaveform)
