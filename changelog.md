@@ -5,8 +5,8 @@
 ---
 
 ### 0.9.0 ([current version](https://gridsound.github.io/daw/))
-* An *New* button (`Alt`+`N`) to directly a new composition.
-* An *Open* button (`Ctrl`+`O`) to allow loading a composition by a local file or with an URL.
+* A *New* button (`Alt`+`N`) to start a new composition.
+* A *Open* button (`Ctrl`+`O`) to allow loading a composition by a local file or with an URL.
 
 #### 0.8.2
 * `.json` and `.txt` files are now accepted as a `.gs` composition file.
