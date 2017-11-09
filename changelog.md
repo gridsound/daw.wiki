@@ -1,5 +1,6 @@
 #### next
 * Add a master volume slider to control the output gain tab feedback without impacting the rendering.
+* Fix a rendering issue when the feedback loop is enabled.
 
 ---
 
