@@ -1,5 +1,5 @@
 #### next
-* Fix a UI performance issue.
+* Add a master volume slider to control the output gain tab feedback without impacting the rendering.
 
 ---
 
