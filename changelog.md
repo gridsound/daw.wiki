@@ -1,10 +1,14 @@
 #### next
-* Add a master volume slider to control the output gain tab feedback without impacting the rendering.
-* Fix a rendering issue when the feedback loop is enabled.
+* Add a way to have multiple editable synthesizers.
 
 ---
 
-### 0.9.0 ([current version](https://gridsound.github.io/daw/))
+### 0.10.0 ([current version](https://gridsound.github.io/daw/))
+* Add a master volume slider to control the output gain tab feedback without impacting the rendering.
+* Fix a rendering issue when the feedback loop is enabled.
+* Remove our Gratipay link (RIP) :(
+
+#### 0.9.0
 * A *New* button (`Alt`+`N`) to start a new composition.
 * A *Open* button (`Ctrl`+`O`) to allow loading a composition by a local file or with an URL.
 
