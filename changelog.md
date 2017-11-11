@@ -9,7 +9,7 @@
 #### 0.10.0
 * Add a master volume slider to control the output gain tab feedback without impacting the rendering.
 * Fix a rendering issue when the feedback loop is enabled.
-* Remove our [Gratipay link](https://gratipay.com/gridsound/) (RIP) :(
+* Remove our Gratipay link (RIP) :(
 
 #### 0.9.0
 * A *New* button (`Alt`+`N`) to start a new composition.
