@@ -3,10 +3,13 @@
 
 ---
 
-### 0.10.0 ([current version](https://gridsound.github.io/daw/))
+### 0.10.1 ([current version](https://gridsound.github.io/daw/))
+* Add a link to our [Patreon page](https://www.patreon.com/gridsound) :)
+
+#### 0.10.0
 * Add a master volume slider to control the output gain tab feedback without impacting the rendering.
 * Fix a rendering issue when the feedback loop is enabled.
-* Remove our Gratipay link (RIP) :(
+* Remove our [Gratipay link](https://gratipay.com/gridsound/) (RIP) :(
 
 #### 0.9.0
 * A *New* button (`Alt`+`N`) to start a new composition.
