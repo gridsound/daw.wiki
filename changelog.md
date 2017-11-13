@@ -12,6 +12,8 @@
 * Fix a rendering issue when the feedback loop is enabled.
 * Remove our Gratipay link (RIP) :(
 
+<i>Share on [/r/webdev](https://www.reddit.com/r/webdev/comments/7a24wg/a_workinprogress_digital_audio_workstation_in/)</i>
+
 #### 0.9.0
 * A *New* button (`Alt`+`N`) to start a new composition.
 * A *Open* button (`Ctrl`+`O`) to allow loading a composition by a local file or with an URL.
@@ -19,6 +21,8 @@
 #### 0.8.2
 * `.json` and `.txt` files are now accepted as a `.gs` composition file.
 * Fix a bug when we drop a composition file into the main sample grid.
+
+<i>Share on [/r/coolgithubprojects](https://www.reddit.com/r/coolgithubprojects/comments/78qx2b/gridsound_a_workinprogress_digital_audio/)</i>
 
 #### 0.8.1
 * When we stop the cursor will be at `loopA` if present instead of `0`.
