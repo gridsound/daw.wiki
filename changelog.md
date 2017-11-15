@@ -1,16 +1,17 @@
 #### next
 * Add a way to have multiple editable synthesizers.
-* Fix a problem after resizing the app.
 
 ---
 
-### 0.10.1 ([current version](https://gridsound.github.io/daw/))
-* Add a link to our [Patreon page](https://www.patreon.com/gridsound) :)
+### 0.10.3 ([current version](https://gridsound.github.io/daw/))
+* Add/fix some grid events for Mac users (scroll horizontal).
+* Fix a problem after resizing the app.
 
-#### 0.10.0
+#### 0.10.1
 * Add a master volume slider to control the output gain tab feedback without impacting the rendering.
 * Fix a rendering issue when the feedback loop is enabled.
 * Remove our Gratipay link (RIP) :(
+* Add a link to our [Patreon page](https://www.patreon.com/gridsound) :)
 
 <i>Share on [/r/webdev](https://www.reddit.com/r/webdev/comments/7a24wg/a_workinprogress_digital_audio_workstation_in/)</i>
 
