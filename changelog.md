@@ -4,6 +4,8 @@
 ---
 
 ### 0.10.3 ([current version](https://gridsound.github.io/daw/))
+* Add a popup to show all the keyboard/mouse shortcuts.
+* Change many keyboard shortcuts, Ctrl+Z become Alt+Z etc. to a better cross-compatibility.
 * Add/fix some grid events for Mac users (scroll horizontal).
 * Fix a problem after resizing the app.
 
