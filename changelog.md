@@ -1,5 +1,6 @@
 #### next
 * Add a way to have multiple editable synthesizers.
+* Keyboard shortcuts fix.
 
 ---
 
