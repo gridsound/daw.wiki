@@ -1,6 +1,6 @@
 #### next
-* Add a way to have multiple editable synthesizers.
-* Keyboard shortcuts fix.
+* Add a way to edit the default synthesizer.
+* Important fix with the keyboard shortcuts.
 
 ---
 
