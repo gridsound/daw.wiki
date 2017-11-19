@@ -16,7 +16,7 @@
 * Remove our Gratipay link (RIP) :(
 * Add a link to our [Patreon page](https://www.patreon.com/gridsound) :)
 
-<i>Share on [/r/webdev](https://www.reddit.com/r/webdev/comments/7a24wg/a_workinprogress_digital_audio_workstation_in/)</i>
+<i>Feedback on [/r/webdev](https://www.reddit.com/r/webdev/comments/7a24wg/a_workinprogress_digital_audio_workstation_in/)</i>
 
 #### 0.9.0
 * A *New* button (`Alt`+`N`) to start a new composition.
@@ -26,7 +26,7 @@
 * `.json` and `.txt` files are now accepted as a `.gs` composition file.
 * Fix a bug when we drop a composition file into the main sample grid.
 
-<i>Share on [/r/coolgithubprojects](https://www.reddit.com/r/coolgithubprojects/comments/78qx2b/gridsound_a_workinprogress_digital_audio/)</i>
+<i>Feedback on [/r/coolgithubprojects](https://www.reddit.com/r/coolgithubprojects/comments/78qx2b/gridsound_a_workinprogress_digital_audio/)</i>
 
 #### 0.8.1
 * When we stop the cursor will be at `loopA` if present instead of `0`.
