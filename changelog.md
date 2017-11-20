@@ -1,11 +1,13 @@
 #### next
 * Add a way to edit the default synthesizer.
-* Important fix with the keyboard shortcuts.
-* A *tap* button in the settings-popup to set a precise BPM.
 
 ---
 
-## 0.10.3 ([current version](https://gridsound.github.io/daw/))
+## 0.11.0 ([current version](https://gridsound.github.io/daw/))
+* Important fix with the keyboard shortcuts.
+* A *tap* button in the settings-popup to set a precise BPM.
+
+#### 0.10.3
 * Add a popup to show all the keyboard/mouse shortcuts.
 * Change many keyboard shortcuts, Ctrl+Z become Alt+Z etc. to a better cross-compatibility.
 * Add/fix some grid events for Mac users (scroll horizontal).
