@@ -11,7 +11,7 @@
 		"as546v30546": { type: "buffer", name: "Vocal", duration: 4, filename: "vocal.wav" },
 		"as15ergt534": { type: "keys", name: "Melody", duration: 12, synth: "pa720weygyw", keys: "ky8774a81sw" },
 	},
-	synth: {
+	synths: {
 		"pa720weygyw": {
 			oscillators: {
 				"osc045dfs56": { type: "triangle" },
