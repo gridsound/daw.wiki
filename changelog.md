@@ -1,6 +1,7 @@
 #### next
 * Add a way to edit the default synthesizer.
 * Important fix with the keyboard shortcuts.
+* A *tap* button in the settings-popup to set a precise BPM.
 
 ---
 
