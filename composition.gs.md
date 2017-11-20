@@ -13,6 +13,7 @@
 	},
 	synths: {
 		"pa720weygyw": {
+			name: "Synth",
 			oscillators: {
 				"osc045dfs56": { type: "triangle" },
 				"osc54165488": { type: "square" }
