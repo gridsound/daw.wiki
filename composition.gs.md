@@ -27,6 +27,14 @@
 			"ky789asd5ds": { when: 8, duration: 4, key: "d5" }
 		}
 	},
+	drums: { // data from the future step-sequencer
+		"dr581d499xs": {
+			"dr7687d3564": { order: 0, name: "Kick",  steps: "x---x---x---x---" },
+			"dr431571c81": { order: 1, name: "Clap",  steps: "-x----x----x--x-" },
+			"dr612bd7632": { order: 2, name: "Hihat", steps: "x-x-x-x-x-x-x-x-" },
+			"dr1d9d1d659": { order: 3, name: "Snare", steps: "x-------x-------" }
+		}
+	},
 	tracks: {
 		"tr54dfafdf4": { order: 0, name: "drum",  toggle: false },
 		"tr22e44fqw9": { order: 1, name: "vocal", toggle: true },
