@@ -15,8 +15,9 @@
 		"pa720weygyw": {
 			name: "Synth",
 			oscillators: {
-				"osc045dfs56": { type: "triangle" },
-				"osc54165488": { type: "square" }
+				"osc045dfs56": { type: "triangle", gain: 1, pan: 0, detune: 0 },
+				"osc54165488": { type: "square", gain: 1, pan: .3, detune: -50 },
+				"osc1ew8qe11": { type: "sine", gain: 1, pan: -.6, detune: 50 }
 			}
 		}
 	},
