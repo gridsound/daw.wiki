@@ -1,9 +1,7 @@
-#### next
-* Add a way to edit the default synthesizer.
+## 0.12.1 ([current version](https://gridsound.github.io/daw/))
+* A new panel which contains the synthesizer.
 
----
-
-## 0.11.0 ([current version](https://gridsound.github.io/daw/))
+#### 0.11.0
 * Important fix with the keyboard shortcuts.
 * A *tap* button in the settings-popup to set a precise BPM.
 
