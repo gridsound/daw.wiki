@@ -1,19 +1,24 @@
-## 0.12.1 ([current version](https://gridsound.github.io/daw/))
-* A new panel which contains the synthesizer.
+## 0.12.2 ([current version](https://gridsound.github.io/daw/))
+* Synthesizer: Keep the oscillators order while undo/redoing.
+* Help: Add explications in the shortcuts popup.
+* Fix: No more bug when we render a composition while playing it.
+
+#### 0.12.0
+* Synthesizer: A new panel which contains the synthesizer.
 
 #### 0.11.0
-* Important fix with the keyboard shortcuts.
-* A *tap* button in the settings-popup to set a precise BPM.
+* Fix: Keyboard shortcuts.
+* Settings: A *tap* button in the settings-popup to set a precise BPM.
 
 #### 0.10.3
-* Add a popup to show all the keyboard/mouse shortcuts.
-* Change many keyboard shortcuts, Ctrl+Z become Alt+Z etc. to a better cross-compatibility.
-* Add/fix some grid events for Mac users (scroll horizontal).
-* Fix a problem after resizing the app.
+* Help: Add a popup to show all the keyboard/mouse shortcuts.
+* Shortcuts: Change many keyboard shortcuts, Ctrl+Z become Alt+Z etc. to a better cross-compatibility.
+* Fix: Add/fix some grid events for Mac users (scroll horizontal).
+* Fix: No more problem after resizing the app.
 
 #### 0.10.1
-* Add a master volume slider to control the output gain tab feedback without impacting the rendering.
-* Fix a rendering issue when the feedback loop is enabled.
+* Controls: Add a master volume slider to control the output gain tab feedback without impacting the rendering.
+* Fix: No more problem when rendering with the feedback loop enabled.
 * Remove our Gratipay link (RIP) :(
 * Add a link to our [Patreon page](https://www.patreon.com/gridsound) :)
 
