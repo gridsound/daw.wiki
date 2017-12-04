@@ -1,3 +1,6 @@
+##### 0.13 (next version)
+* Synthesizer: possibility to create different synthesizers, with different patterns.
+
 ## 0.12.2 ([current version](https://gridsound.github.io/daw/))
 * Synthesizer: Keep the oscillators order while undo/redoing.
 * Help: Add explications in the shortcuts popup.
