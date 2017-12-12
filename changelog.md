@@ -1,8 +1,8 @@
-##### 0.13 (next version)
+## 0.13.0 ([current version](https://gridsound.github.io/daw/))
 * Synthesizer: possibility to create different synthesizers, with different patterns.
 * Pianoroll: fix [#30](https://github.com/gridsound/daw/issues/30).
 
-## 0.12.2 ([current version](https://gridsound.github.io/daw/))
+#### 0.12.2
 * Synthesizer: Keep the oscillators order while undo/redoing.
 * Help: Add explications in the shortcuts popup.
 * Fix: No more bug when we render a composition while playing it.
