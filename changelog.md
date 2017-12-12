@@ -1,6 +1,8 @@
-## 0.13.0 ([current version](https://gridsound.github.io/daw/))
+## 0.13.1 ([current version](https://gridsound.github.io/daw/))
 * Synthesizer: possibility to create different synthesizers, with different patterns.
 * Pianoroll: fix [#30](https://github.com/gridsound/daw/issues/30).
+* Shortcuts: the `Alt` or `Ctrl` keys can be used for all the shortcuts [#29](https://github.com/gridsound/daw/issues/29).
+* UX: add CSS cursor feedback while resizing the panels [#28](https://github.com/gridsound/daw/issues/28).
 
 #### 0.12.2
 * Synthesizer: Keep the oscillators order while undo/redoing.
