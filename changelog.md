@@ -1,4 +1,4 @@
-## 0.13.2 ([current version](https://gridsound.github.io/daw/))
+## 0.13.3 ([current version](https://gridsound.github.io/daw/))
 * Synthesizer: possibility to create different synthesizers, with different patterns.
 * Pianoroll: fix [#30](https://github.com/gridsound/daw/issues/30).
 * Shortcuts: the `Alt` or `Ctrl` keys can be used for all the shortcuts [#29](https://github.com/gridsound/daw/issues/29).
