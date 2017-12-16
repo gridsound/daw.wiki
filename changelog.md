@@ -1,3 +1,5 @@
+<i>Feedback on [/r/programming](https://www.reddit.com/r/programming/comments/7jei9p/we_are_writing_a_free_html5_daw_digital_audio/)</i>
+
 ## 0.13.2 ([current version](https://gridsound.github.io/daw/))
 * Synthesizer: possibility to create different synthesizers, with different patterns.
 * Pianoroll: fix [#30](https://github.com/gridsound/daw/issues/30).
