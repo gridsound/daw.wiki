@@ -1,6 +1,10 @@
+## 0.13.3 ([current version](https://gridsound.github.io/daw/))
+* A rewrite of one of synthesizer's subpart: gsuiOscillator.
+* Don't fail if we load a composition while playing another.
+
 <i>Feedback on [/r/programming](https://www.reddit.com/r/programming/comments/7jei9p/we_are_writing_a_free_html5_daw_digital_audio/)</i>
 
-## 0.13.2 ([current version](https://gridsound.github.io/daw/))
+#### 0.13.2
 * Synthesizer: possibility to create different synthesizers, with different patterns.
 * Pianoroll: fix [#30](https://github.com/gridsound/daw/issues/30).
 * Shortcuts: the `Alt` or `Ctrl` keys can be used for all the shortcuts [#29](https://github.com/gridsound/daw/issues/29).
