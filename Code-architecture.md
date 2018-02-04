@@ -10,6 +10,10 @@ gs-ui-components
 
 * [gsuiPopup](https://github.com/gridsound/gs-ui-components/tree/master/gsuiPopup)
 * [gsuiPanels](https://github.com/gridsound/gs-ui-components/tree/master/gsuiPanels)
+* [gsuiSynthesizer](https://github.com/gridsound/gs-ui-components/tree/master/gsuiSynthesizer)
+	* [gsuiOscillator](https://github.com/gridsound/gs-ui-components/tree/master/gsuiOscillator)
+		* [gsuiPeriodicWave](https://github.com/gridsound/gs-ui-components/tree/master/gsuiPeriodicWave)
+		* [gsuiSlider](https://github.com/gridsound/gs-ui-components/tree/master/gsuiSlider)
 * [gsuiGridSamples](https://github.com/gridsound/gs-ui-components/tree/master/gsuiGridSamples)
 	* [gsuiTimeLine](https://github.com/gridsound/gs-ui-components/tree/master/gsuiTimeLine)
 	* [gsuiBeatLines](https://github.com/gridsound/gs-ui-components/tree/master/gsuiBeatLines)
