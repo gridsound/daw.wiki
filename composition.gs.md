@@ -18,11 +18,11 @@
 				gain: {
 					attack: {
 						duration: 1,
-						value: "0 0, 1 1"
+						value: "0 0,1 1"
 					},
 					release: {
 						duration: 3,
-						value: "0 0, 1 1"
+						value: "0 0,1 1"
 					}
 				},
 				pan: {
