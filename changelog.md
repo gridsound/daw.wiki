@@ -1,4 +1,10 @@
-## 0.13.3 ([current version](https://gridsound.github.io/daw/))
+## 0.14.0 ([current version](https://gridsound.github.io/daw/))
+* Synthesizer: add 18 custom periodicWaves (via [lukehorvat/web-audio-oscillators](https://github.com/lukehorvat/web-audio-oscillators)).
+* Pianoroll: possibility to play keys directly with the keyboard (no record feature yet).
+* About: add a popup with all the GridSound's links (Twitter, Patreon, etc.).
+* UI: move the version number into the About's popup.
+
+#### 0.13.3
 * A rewrite of one of synthesizer's subpart: gsuiOscillator.
 * Don't fail if we load a composition while playing another.
 
