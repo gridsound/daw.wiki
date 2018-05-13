@@ -1,7 +1,7 @@
 [gridsound.com](http://gridsound.com),
 [gridsound.github.io](https://gridsound.github.io)
 
-[Gitter](https://gitter.im/gridsound) (the chat room)
+[Discord](https://discord.gg/NUYxHAg) (the chat room)
 
 [Facebook](https://www.facebook.com/gridsound),
 [Twitter](https://twitter.com/gridsound),
