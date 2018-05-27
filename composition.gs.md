@@ -45,9 +45,9 @@
 	},
 	keys: {
 		"ky8774a81sw": {
-			"ky045dfs56s": { when: 0, duration: 4, key: "c5" },
-			"ky8210q7wd4": { when: 4, duration: 4, key: "c#5" },
-			"ky789asd5ds": { when: 8, duration: 4, key: "d5" }
+			"ky045dfs56s": { when: 0, duration: 4, key: 48 },
+			"ky8210q7wd4": { when: 4, duration: 4, key: 49 },
+			"ky789asd5ds": { when: 8, duration: 4, key: 50 }
 		}
 	},
 	drums: { // data from the future step-sequencer
