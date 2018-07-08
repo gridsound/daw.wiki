@@ -1,6 +1,8 @@
 #### 0.15.0 (next)
 * Pianoroll + patternroll: full rewrite, native scroll, better rect-selection behaviour.
 * Audio scheduler: full rewrite, a full inner streaming increase the performance.
+* Patterns list: clicking a pattern doesn't preview it anymore.
+* Synthesizer: gain/pan envelopes
 
 ## 0.14.0 ([current version](https://gridsound.github.io/daw/))
 * Synthesizer: add 18 custom periodicWaves (via [lukehorvat/web-audio-oscillators](https://github.com/lukehorvat/web-audio-oscillators)).
