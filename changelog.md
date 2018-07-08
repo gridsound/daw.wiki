@@ -2,11 +2,11 @@
 * Pianoroll + patternroll: full rewrite, native scroll, better rect-selection behaviour.
 * Audio scheduler: full rewrite, a full inner streaming increase the performance.
 * Patterns list: clicking a pattern doesn't preview it anymore.
-* Synthesizer: gain/pan envelopes
+* **Synthesizer: introduce the gain/pan envelopes.**
 * About popup: the version-check is now done after clicking a specific link.
 
 ## 0.14.0 ([current version](https://gridsound.github.io/daw/))
-* Synthesizer: add 18 custom periodicWaves (via [lukehorvat/web-audio-oscillators](https://github.com/lukehorvat/web-audio-oscillators)).
+* **Synthesizer: add 18 custom periodicWaves** (via [lukehorvat/web-audio-oscillators](https://github.com/lukehorvat/web-audio-oscillators)).
 * Pianoroll: possibility to play keys directly with the keyboard (no record feature yet).
 * About: add a popup with all the GridSound's links (Twitter, Patreon, etc.).
 * UI: move the version number into the About's popup.
@@ -18,7 +18,7 @@
 <i>Feedback on [/r/programming](https://www.reddit.com/r/programming/comments/7jei9p/we_are_writing_a_free_html5_daw_digital_audio/)</i>
 
 #### 0.13.2
-* Synthesizer: possibility to create different synthesizers, with different patterns.
+* **Synthesizer: possibility to create different synthesizers, with different patterns.**
 * Pianoroll: fix [#30](https://github.com/gridsound/daw/issues/30).
 * Shortcuts: the `Alt` or `Ctrl` keys can be used for all the shortcuts [#29](https://github.com/gridsound/daw/issues/29).
 * UX: add CSS cursor feedback while resizing the panels [#28](https://github.com/gridsound/daw/issues/28).
@@ -30,11 +30,11 @@
 * Fix: No more bug when we render a composition while playing it.
 
 #### 0.12.0
-* Synthesizer: A new panel which contains the synthesizer.
+* **Synthesizer: A new panel which contains the synthesizer.**
 
 #### 0.11.0
 * Fix: Keyboard shortcuts.
-* Settings: A *tap* button in the settings-popup to set a precise BPM.
+* **Settings: A *tap* button in the settings-popup to set a precise BPM.**
 
 #### 0.10.3
 * Help: Add a popup to show all the keyboard/mouse shortcuts.
@@ -43,7 +43,7 @@
 * Fix: No more problem after resizing the app.
 
 #### 0.10.1
-* Controls: Add a master volume slider to control the output gain tab feedback without impacting the rendering.
+* **Controls: Add a master volume slider to control the output gain tab feedback without impacting the rendering.**
 * Fix: No more problem when rendering with the feedback loop enabled.
 * Remove our Gratipay link (RIP) :(
 * Add a link to our [Patreon page](https://www.patreon.com/gridsound) :)
@@ -65,7 +65,7 @@
 * Fixes around play/stop/loop when we change the pattern or preview a pattern.
 
 #### 0.8.0
-* The feedback loop while playing is now finally ready :)
+* **The feedback loop while playing is now finally ready :)**
 
 #### 0.7.2
 * `Ctrl` + `A`, select all the blocks of the selected grid.
@@ -73,7 +73,7 @@
 * At the launch of GridSound, the *piano roll* is now showing the middle of the keyboard.
 
 #### 0.7.1
-* Add two more octaves in the low frequencies (for the moment there are not so heardable).
+* **Add two more octaves in the low frequencies (for the moment there are not so heardable).**
 * Set the float format of the WAV exportation to `32` instead of `16`.
 
 #### 0.7.0
