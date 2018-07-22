@@ -1,6 +1,7 @@
 #### (future)
 * `Ctrl`+`B` to copy-paste the current selection.
 * **Pianoroll: able to set a gain/pan specific to each key.**
+* **Piano/patternroll: able to change the grid-magnetism.**
 
 ## 0.15.0 ([current version](https://gridsound.github.io/daw/))
 * Pianoroll + patternroll: full rewrite, native scroll, better rect-selection behaviour.
