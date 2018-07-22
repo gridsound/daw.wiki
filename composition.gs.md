@@ -14,28 +14,6 @@
 	synths: {
 		"pa720weygyw": {
 			name: "Synth",
-			envelopes: {
-				gain: {
-					attack: {
-						duration: 1,
-						value: "0 0,1 1"
-					},
-					release: {
-						duration: 3,
-						value: "0 0,1 1"
-					}
-				},
-				pan: {
-					attack: {
-						duration: 1,
-						value: ""
-					},
-					release: {
-						duration: 1,
-						value: ""
-					}
-				}
-			},
 			oscillators: {
 				"osc045dfs56": { type: "triangle", gain: 1, pan: 0, detune: 0 },
 				"osc54165488": { type: "square", gain: 1, pan: .3, detune: -50 },
