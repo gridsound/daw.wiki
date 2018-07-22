@@ -8,6 +8,7 @@
 * Patterns list: clicking a pattern doesn't preview it anymore.
 * __Synthesizer: add a tiny default gain envelope to avoid the \*clicking\*__
 * About popup: the version-check is now done after clicking a specific link.
+* Fix: a bug related to the pattern selection has been fixed.
 
 ## 0.14.0 ([current version](https://gridsound.github.io/daw/))
 * **Synthesizer: add 18 custom periodicWaves** (via [lukehorvat/web-audio-oscillators](https://github.com/lukehorvat/web-audio-oscillators)).
