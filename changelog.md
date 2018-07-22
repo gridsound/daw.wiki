@@ -2,7 +2,7 @@
 * `Ctrl`+`B` to copy-paste the current selection.
 * **Pianoroll: able to set a gain/pan specific to each key.**
 
-#### 0.15.0 (next)
+## 0.15.0 ([current version](https://gridsound.github.io/daw/))
 * Pianoroll + patternroll: full rewrite, native scroll, better rect-selection behaviour.
 * Audio scheduler: full rewrite, a full inner streaming increase the performance.
 * Patterns list: clicking a pattern doesn't preview it anymore.
@@ -10,7 +10,7 @@
 * About popup: the version-check is now done after clicking a specific link.
 * Fix: a bug related to the pattern selection has been fixed.
 
-## 0.14.0 ([current version](https://gridsound.github.io/daw/))
+#### 0.14.0
 * **Synthesizer: add 18 custom periodicWaves** (via [lukehorvat/web-audio-oscillators](https://github.com/lukehorvat/web-audio-oscillators)).
 * Pianoroll: possibility to play keys directly with the keyboard (no record feature yet).
 * About: add a popup with all the GridSound's links (Twitter, Patreon, etc.).
