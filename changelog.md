@@ -1,9 +1,11 @@
+#### (future)
+* `Ctrl`+`B` to copy-paste the current selection.
+
 #### 0.15.0 (next)
 * Pianoroll + patternroll: full rewrite, native scroll, better rect-selection behaviour.
 * Audio scheduler: full rewrite, a full inner streaming increase the performance.
 * Patterns list: clicking a pattern doesn't preview it anymore.
-* **Synthesizer: introduce the gain/pan envelopes.**
-* `Ctrl`+`B` to copy-paste the current selection.
+* __Synthesizer: add a tiny default gain envelope to avoid the \*clicking\*__
 * About popup: the version-check is now done after clicking a specific link.
 
 ## 0.14.0 ([current version](https://gridsound.github.io/daw/))
