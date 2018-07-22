@@ -1,5 +1,6 @@
 #### (future)
 * `Ctrl`+`B` to copy-paste the current selection.
+* Pianoroll: able to set a gain/pan specific to each key.
 
 #### 0.15.0 (next)
 * Pianoroll + patternroll: full rewrite, native scroll, better rect-selection behaviour.
