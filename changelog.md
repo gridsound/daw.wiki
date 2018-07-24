@@ -2,7 +2,7 @@
 * `Ctrl`+`B` to copy-paste the current selection.
 * **Pianoroll: able to set a gain/pan specific to each key.**
 
-## 0.15.1 ([current version](https://gridsound.github.io/daw/))
+## 0.15.2 ([current version](https://gridsound.github.io/daw/))
 * **Piano/patternroll: able to change the grid-magnetism precision.**
 * Pianoroll + patternroll: full rewrite, native scroll, better rect-selection behaviour.
 * Audio scheduler: full rewrite, a full inner streaming increase the performance.
