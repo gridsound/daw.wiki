@@ -23,12 +23,12 @@
 	},
 	keys: {
 		"ky8774a81sw": {
-			"ky045dfs56s": { when: 0, duration: 4, key: 48, selected: true },
-			"ky8210q7wd4": { when: 4, duration: 4, key: 49 },
-			"ky789asd5ds": { when: 8, duration: 4, key: 50 }
+			"ky045dfs56s": { when: 0, duration: .25, gain: 1, pan: 1, key: 48, selected: true },
+			"ky8210q7wd4": { when: 4, duration: 2, gain: .8, pan: -1, key: 49 },
+			"ky789asd5ds": { when: 8, duration: 4, gain: 0, pan: 0, key: 50 }
 		}
 	},
-	drums: { // data from the future step-sequencer
+	drums: { // data for the future step-sequencer
 		"dr581d499xs": {
 			"dr7687d3564": { order: 0, name: "Kick",  steps: "x---x---x---x---" },
 			"dr431571c81": { order: 1, name: "Clap",  steps: "-x----x----x--x-" },
