@@ -6,7 +6,7 @@
 * Patterns list: able to delete the last pattern.
 * Fix: handle old compositions.
 
-#### 0.15.2 ([current version](https://gridsound.github.io/daw/))
+#### 0.15.2
 * **Piano/patternroll: able to change the grid-magnetism precision.**
 * Pianoroll + patternroll: full rewrite, native scroll, better rect-selection behaviour.
 * Audio scheduler: full rewrite, a full inner streaming increase the performance.
