@@ -1,11 +1,12 @@
 #### (future)
 * `Ctrl`+`B` to copy-paste the current selection.
 
-#### 0.16.0
+## 0.16.0 ([current version](https://gridsound.github.io/daw/))
 * **Pianoroll: able to set a gain/pan specific to each key.**
+* Patterns list: able to delete the last pattern.
 * Fix: handle old compositions.
 
-## 0.15.2 ([current version](https://gridsound.github.io/daw/))
+#### 0.15.2 ([current version](https://gridsound.github.io/daw/))
 * **Piano/patternroll: able to change the grid-magnetism precision.**
 * Pianoroll + patternroll: full rewrite, native scroll, better rect-selection behaviour.
 * Audio scheduler: full rewrite, a full inner streaming increase the performance.
