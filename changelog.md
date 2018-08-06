@@ -1,7 +1,9 @@
-#### (future)
+## 0.17.0 ([current version](https://gridsound.github.io/daw/))
 * `Ctrl`+`B` to copy-paste the current selection.
+* Render popup: a popup to handle the rendering.
+* Fixed: several fix.
 
-## 0.16.0 ([current version](https://gridsound.github.io/daw/))
+#### 0.16.0
 * **Pianoroll: able to set a gain/pan specific to each key.**
 * Patterns list: able to delete the last pattern.
 * Fix: handle old compositions.
