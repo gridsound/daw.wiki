@@ -2,6 +2,7 @@
 * `Ctrl`+`B` to copy-paste the current selection.
 * Render popup: a popup to handle the rendering.
 * Fixed: several fix.
+* A sign-up Google form (before the future database).
 
 #### 0.16.0
 * **Pianoroll: able to set a gain/pan specific to each key.**
