@@ -1,4 +1,8 @@
-## 0.17.0 ([current version](https://gridsound.github.io/daw/))
+## 0.17.1 ([current version](https://gridsound.github.io/daw/))
+* CSS: adjust the min/max panels size.
+* **Fix: no more issue with offset while rendering.**
+
+#### 0.17.0
 * `Ctrl`+`B` to copy-paste the current selection.
 * Render popup: a popup to handle the rendering.
 * Fixed: several fix.
