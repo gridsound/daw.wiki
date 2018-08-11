@@ -1,9 +1,9 @@
-#### next
+## 0.17.2 ([current version](https://gridsound.github.io/daw/))
 * Possibility to load a composition via `.../daw/#cmp=https://.../file.gs>`.
 * **Patternroll: The loop selection is now savable and undo/redoable.**
 * Pianoroll: fix, gain/pan/duration default value are reset when a pattern is open.
 
-## 0.17.1 ([current version](https://gridsound.github.io/daw/))
+#### 0.17.1
 * CSS: adjust the min/max panels size.
 * **Fix: no more issue with offset while rendering.**
 
