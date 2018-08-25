@@ -23,9 +23,11 @@
 	},
 	keys: {
 		"ky8774a81sw": {
-			"ky045dfs56s": { when: 0, duration: .25, gain: 1, pan: 1, key: 48, selected: true },
-			"ky8210q7wd4": { when: 4, duration: 2, gain: .8, pan: -1, key: 49 },
-			"ky789asd5ds": { when: 8, duration: 4, gain: 0, pan: 0, key: 50 }
+			"0": { when: 0, duration: .25, gain: 1, pan: 1, key: 48, selected: true },
+			"1": { when: 4, duration: 2, gain: .8, pan: -1, key: 49 },
+			"2": { when: 8, duration: 4, gain: .2, pan: 0, key: 50, rightLink: "3" },
+			"3": { when: 12, duration: 1, gain: .8, pan: 0, key: 48, leftLink: "2", rightLink: "4" },
+			"4": { when: 13, duration: 3, gain: .8, pan: 0, key: 48, leftLink: "3" }
 		}
 	},
 	drums: { // data for the future step-sequencer
