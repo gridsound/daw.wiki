@@ -1,3 +1,7 @@
+daw-core
+-------------------
+[daw-core](https://github.com/gridsound/daw-core/tree/master/src)
+
 gs-webaudio-library
 -------------------
 
