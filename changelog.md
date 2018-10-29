@@ -1,3 +1,7 @@
+#### 0.18.0
+* **Pianoroll: Able to link keys together!**
+* Help: add a link to this [help/tutorial page](https://github.com/gridsound/daw/wiki/help).
+
 ## 0.17.2 ([current version](https://gridsound.github.io/daw/))
 * Possibility to load a composition via `.../daw/#cmp=https://.../file.gs>`.
 * **Patternroll: The loop selection is now savable and undo/redoable.**
@@ -10,7 +14,7 @@
 #### 0.17.0
 * `Ctrl`+`B` to copy-paste the current selection.
 * Render popup: a popup to handle the rendering.
-* Fixed: several fix.
+* Fix: several fix.
 * A sign-up Google form (before the future database).
 
 #### 0.16.0
