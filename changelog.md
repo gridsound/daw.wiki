@@ -1,5 +1,5 @@
 #### 0.18.0 (future)
-* **Pianoroll: Able to link keys together!**
+* **Pianoroll: Able to link keys together to perform a same noise with gain, pan and frequency variations!**
 * Help: add a link to this [help/tutorial page](https://github.com/gridsound/daw/wiki/help).
 
 ## 0.17.2 ([current version](https://gridsound.github.io/daw/))
