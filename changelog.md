@@ -3,7 +3,7 @@
 * Help: add a link to this [help/tutorial page](https://github.com/gridsound/daw/wiki/help).
 
 ## 0.17.2 ([current version](https://gridsound.github.io/daw/))
-* Possibility to load a composition via `.../daw/#cmp=https://.../file.gs>`.
+* Possibility to load a composition via `.../daw/#cmp=https://.../file.gs`.
 * **Patternroll: The loop selection is now savable and undo/redoable.**
 * Pianoroll: fix, gain/pan/duration default value are reset when a pattern is open.
 
