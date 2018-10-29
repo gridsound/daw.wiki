@@ -18,11 +18,11 @@ gs-ui-components
 * [gsuiBlocksManager](https://github.com/gridsound/gs-ui-components/tree/master/gsuiBlocksManager)
 	* [gsuiTimeline](https://github.com/gridsound/gs-ui-components/tree/master/gsuiTimeline)
 	* [gsuiBeatlines](https://github.com/gridsound/gs-ui-components/tree/master/gsuiBeatlines)
-* [gsuiPianoroll](https://github.com/gridsound/gs-ui-components/tree/master/gsuiPianoroll) extends **gsuiBlocksManager**
-	* [gsuiKeys](https://github.com/gridsound/gs-ui-components/tree/master/gsuiKeys)
-	* [gsuiDragline](https://github.com/gridsound/gs-ui-components/tree/master/gsuiDragline)
-	* [gsuiSliderGroup](https://github.com/gridsound/gs-ui-components/tree/master/gsuiSliderGroup)
 * [gsuiPatternroll](https://github.com/gridsound/gs-ui-components/tree/master/gsuiPatternroll) extends **gsuiBlocksManager**
 	* [gsuiTracklist](https://github.com/gridsound/gs-ui-components/tree/master/gsuiTracklist)
 		* [gsuiTrack](https://github.com/gridsound/gs-ui-components/tree/master/gsuiTrack)
 	* [gsuiRectMatrix](https://github.com/gridsound/gs-ui-components/tree/master/gsuiRectMatrix)
+* [gsuiPianoroll](https://github.com/gridsound/gs-ui-components/tree/master/gsuiPianoroll) extends **gsuiBlocksManager**
+	* [gsuiKeys](https://github.com/gridsound/gs-ui-components/tree/master/gsuiKeys)
+	* [gsuiDragline](https://github.com/gridsound/gs-ui-components/tree/master/gsuiDragline)
+	* [gsuiSliderGroup](https://github.com/gridsound/gs-ui-components/tree/master/gsuiSliderGroup)
