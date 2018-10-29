@@ -1,4 +1,4 @@
-#### 0.18.0
+#### 0.18.0 (future)
 * **Pianoroll: Able to link keys together!**
 * Help: add a link to this [help/tutorial page](https://github.com/gridsound/daw/wiki/help).
 
