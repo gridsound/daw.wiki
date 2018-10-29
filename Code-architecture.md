@@ -19,7 +19,7 @@ gs-ui-components
 	* [gsuiOscillator](https://github.com/gridsound/gs-ui-components/tree/master/gsuiOscillator)
 		* [gsuiPeriodicWave](https://github.com/gridsound/gs-ui-components/tree/master/gsuiPeriodicWave)
 		* [gsuiSlider](https://github.com/gridsound/gs-ui-components/tree/master/gsuiSlider)
-* [gsuiBlocksManager](https://github.com/gridsound/gs-ui-components/tree/master/gsuiBlocksManager)
+* [_gsuiBlocksManager_](https://github.com/gridsound/gs-ui-components/tree/master/gsuiBlocksManager)
 	* [gsuiTimeline](https://github.com/gridsound/gs-ui-components/tree/master/gsuiTimeline)
 	* [gsuiBeatlines](https://github.com/gridsound/gs-ui-components/tree/master/gsuiBeatlines)
 * [gsuiPatternroll](https://github.com/gridsound/gs-ui-components/tree/master/gsuiPatternroll) extends **gsuiBlocksManager**
