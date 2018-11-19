@@ -1,4 +1,5 @@
-## 0.18.1 ([current version](https://gridsound.github.io/daw/))
+## 0.18.2 ([current version](https://gridsound.github.io/daw/))
+* Design: remove borders.
 * Fix: key selection, the keys' gain/pan sliders were stay locked sometimes.
 * Fix: pattern change synth, when a pattern was moved to another synth, the sound was not following instantaneously.
 * Fix: cloning a pattern with the same name of another one is now ok.
