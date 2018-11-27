@@ -6,6 +6,18 @@
 	bpm: 120,
 	stepsPerBeat: 4,
 	beatsPerMeasure: 4,
+	effects: {
+		"0": {
+			toggle: true,
+			name: "echo",
+			gain: 1,
+			data: {
+			}
+		}
+	},
+	mixer: {
+		"0": { toggle: false, gain: .8, pan: 0, effects: { "0": true }, inputs: { "pa720weygyw": true } }
+	},
 	patterns: {
 		"as75sdf5swf": { type: "buffer", name: "Drumloop", duration: 4, filename: "drumloop.wav" },
 		"as546v30546": { type: "buffer", name: "Vocal", duration: 4, filename: "vocal.wav" },
@@ -28,14 +40,6 @@
 			"2": { when: 8, duration: 4, gain: .2, pan: 0, key: 50, rightLink: "3" },
 			"3": { when: 12, duration: 1, gain: .8, pan: 0, key: 48, leftLink: "2", rightLink: "4" },
 			"4": { when: 13, duration: 3, gain: .8, pan: 0, key: 48, leftLink: "3" }
-		}
-	},
-	drums: { // data for the future step-sequencer
-		"dr581d499xs": {
-			"dr7687d3564": { order: 0, name: "Kick",  steps: "x---x---x---x---" },
-			"dr431571c81": { order: 1, name: "Clap",  steps: "-x----x----x--x-" },
-			"dr612bd7632": { order: 2, name: "Hihat", steps: "x-x-x-x-x-x-x-x-" },
-			"dr1d9d1d659": { order: 3, name: "Snare", steps: "x-------x-------" }
 		}
 	},
 	tracks: {
