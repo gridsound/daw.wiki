@@ -1,3 +1,6 @@
+#### 0.19.0 (future)
+* **Cloud: possibility to create and update compositions in the cloud via [gridsound.github.io](https://gridsound.github.io)!**
+
 ## 0.18.3 ([current version](https://gridsound.github.io/daw/))
 * Design: reduce the borders everywhere and flatten controls items.
 * Design: the left panel can be more shrinked.
