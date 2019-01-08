@@ -26,7 +26,6 @@
 * `Ctrl`+`B` to copy-paste the current selection.
 * Render popup: a popup to handle the rendering.
 * Fix: several fix.
-* A sign-up Google form (before the future database).
 
 #### 0.16.0
 * **Pianoroll: able to set a gain/pan specific to each key.**
@@ -82,8 +81,6 @@
 #### 0.10.1
 * **Controls: Add a master volume slider to control the output gain tab feedback without impacting the rendering.**
 * Fix: No more problem when rendering with the feedback loop enabled.
-* Remove our Gratipay link (RIP) :(
-* Add a link to our [Patreon page](https://www.patreon.com/gridsound) :)
 
 <i>Feedback on [/r/webdev](https://www.reddit.com/r/webdev/comments/7a24wg/a_workinprogress_digital_audio_workstation_in/)</i>
 
@@ -110,7 +107,7 @@
 * At the launch of GridSound, the *piano roll* is now showing the middle of the keyboard.
 
 #### 0.7.1
-* **Add two more octaves in the low frequencies (for the moment there are not so heardable).**
+* **Add two more octaves in the low frequencies.**
 * Improve the switch/focus between the grids.
 * Fix a bug event in the settings popup.
 * Link the version number to this changelog.
