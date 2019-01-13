@@ -1,6 +1,6 @@
 #### 0.19.0 (future)
 * **Cloud: possibility to create and update compositions in the cloud via [gridsound.github.io](https://gridsound.github.io)!**
-* Splash screen: add a loading screen to force the user to click in order to allow the audioContext being constructed.
+* Splash screen: add a loading screen to force the user to click in order to allow the audioContext being constructed (cf. Autoplay Policy Changes).
 
 ## 0.18.3 ([current version](https://gridsound.github.io/daw/))
 * Design: reduce the borders everywhere and flatten controls items.
