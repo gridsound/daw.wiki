@@ -1,8 +1,8 @@
-#### 0.19.0 (future)
+## 0.19.0 ([current version](https://gridsound.github.io/daw/))
 * **Cloud: possibility to create and update compositions in the cloud via [gridsound.github.io](https://gridsound.github.io)!**
 * Splash screen: add a loading screen to force the user to click in order to allow the audioContext being constructed (cf. Autoplay Policy improvements).
 
-## 0.18.3 ([current version](https://gridsound.github.io/daw/))
+#### 0.18.3
 * Design: reduce the borders everywhere and flatten controls items.
 * Design: the left panel can be more shrinked.
 * Fix: delete an oscillator doesn't soundly fail anymore.
