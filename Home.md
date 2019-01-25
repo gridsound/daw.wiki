@@ -1,6 +1,6 @@
 ## The GridSound's DAW
 
-The *DAW* (Digital Audio Workstation) is usable at [**gridsound.github.io/daw**](https://gridsound.github.io/daw) and its code at [github.com/gridsound/daw](https://github.com/gridsound/daw).
+The *DAW* (Digital Audio Workstation) is usable at [**gridsound.com/daw**](https://gridsound.com/daw) and its code at [github.com/gridsound/daw](https://github.com/gridsound/daw).
 
 ## Audio/UI components
 
