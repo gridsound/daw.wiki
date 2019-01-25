@@ -2,7 +2,7 @@
 * Design: use fancy fonts (*Montserrat* and *Unica One* (for numbers)).
 
 #### 0.19.0
-* **Cloud: possibility to create and update compositions in the cloud via [gridsound.github.io](https://gridsound.github.io)!**
+* **Cloud: possibility to create and update compositions in the cloud via [gridsound.com](https://gridsound.com)!**
 * Splash screen: add a loading screen to force the user to click in order to allow the audioContext being constructed (cf. Autoplay Policy improvements).
 
 #### 0.18.3
