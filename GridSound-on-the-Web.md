@@ -1,5 +1,4 @@
-[gridsound.com](http://gridsound.com),
-[gridsound.github.io](https://gridsound.github.io)
+[gridsound.com](http://gridsound.com)
 
 [Discord](https://discord.gg/NUYxHAg) (the chat room)
 
