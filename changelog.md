@@ -1,5 +1,5 @@
-## 0.19.1 ([current version](https://gridsound.github.io/daw/))
-* Design: use fancy fonts (*Noto Sans* and *Unica One* (for numbers)).
+## 0.19.1 ([current version](https://gridsound.com/daw/))
+* Design: use fancy fonts (*Montserrat* and *Unica One* (for numbers)).
 
 #### 0.19.0
 * **Cloud: possibility to create and update compositions in the cloud via [gridsound.github.io](https://gridsound.github.io)!**
