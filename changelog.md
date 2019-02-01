@@ -1,4 +1,5 @@
-## 0.19.1 ([current version](https://gridsound.com/daw/))
+## 0.19.2 ([current version](https://gridsound.com/daw/))
+* **Cloud: possibility to drag n drop compositions from the cloud to the local and vice versa.**
 * Design: use fancy fonts (*Montserrat* and *Unica One* (for numbers)).
 
 #### 0.19.0
