@@ -1,3 +1,6 @@
+#### 0.20.0 (next version)
+* **Mixer: a basic mixer without any effects for the moment.**
+
 ## 0.19.2 ([current version](https://gridsound.com/daw/))
 * **Cloud: possibility to drag n drop compositions from the cloud to the local and vice versa.**
 * Design: use fancy fonts (*Montserrat* and *Unica One* (for numbers)).
