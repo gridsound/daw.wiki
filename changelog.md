@@ -1,4 +1,8 @@
-## [0.20.0 (current version)](https://gridsound.com/daw/)
+## [0.20.1 (current version)](https://gridsound.com/daw/)
+* Synthesizer: review its design.
+* Offline: the offline is fixed.
+
+#### 0.20.0
 * **Mixer: a basic mixer without any effects for the moment.**
 
 #### [0.19.2](https://gridsound.com/daw/0.19.2)
