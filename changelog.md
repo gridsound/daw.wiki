@@ -1,3 +1,6 @@
+#### 0.20.2 (next version)
+* Performance: review the analysers and the clock to increase the FPS.
+
 ## [0.20.1 (current version)](https://gridsound.com/daw/)
 * Synthesizer: review its design.
 * Offline: the offline is fixed.
