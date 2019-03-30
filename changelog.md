@@ -1,7 +1,8 @@
-#### 0.20.2 (next version)
+#### [0.20.2 (current version)](https://gridsound.com/daw/)
+* Clock: the clock has now a button to swap its display.
 * Performance: review the analysers and the clock to increase the FPS.
 
-## [0.20.1 (current version)](https://gridsound.com/daw/)
+#### [0.20.1](https://gridsound.com/daw/0.20.1)
 * Synthesizer: review its design.
 * Offline: the offline is fixed.
 
