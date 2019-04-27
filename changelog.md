@@ -1,3 +1,6 @@
+#### 0.21.0 (next version)
+* **All the panels are now splitted in multiple windows**, (with [gs-ui-windows](https://github.com/gridsound/gs-ui-windows)).
+
 ## [0.20.3 (current version)](https://gridsound.com/daw/)
 * Design: buttons and icons has been review.
 * Clock: the clock has now a button to swap its display.
