@@ -1,4 +1,8 @@
-## [0.21.0 (current version)](https://gridsound.com/daw/)
+## [0.22.0 (current version)](https://gridsound.com/daw/)
+* **Pianoroll: each key has a low/highpass values like gain and pan**.
+* Pianoroll: the multi-slider area has been improved.
+
+#### [0.21.0](https://gridsound.com/daw/0.21.0)
 * **All the panels are now splitted in multiple windows**, (with [gs-ui-windows](https://github.com/gridsound/gs-ui-windows)).
 
 #### [0.20.3](https://gridsound.com/daw/0.20.3)
