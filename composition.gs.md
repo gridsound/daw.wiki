@@ -25,10 +25,10 @@
   patterns: {
     "0": { type: "buffer", name: "Drumloop", duration: 4, filename: "drumloop.wav" },
     "1": { type: "buffer", name: "Vocal", duration: 4, filename: "vocal.wav" },
-    "2": { type: "keys", name: "Melody", duration: 12, synth: "pa720weygyw", keys: "ky8774a81sw" },
+    "2": { type: "keys", name: "Melody", duration: 12, synth: "0", keys: "0" },
   },
   synths: {
-    "pa720weygyw": {
+    "0": {
       name: "Synth",
       oscillators: {
         "0": { gain: 1, pan:  0, detune:   0, type: "sine" },
@@ -39,7 +39,7 @@
     },
   },
   keys: {
-    "ky8774a81sw": {
+    "0": {
       "0": { when: 0,  duration: .25, gain: 1,  pan: 1,  key: 48, selected: true },
       "1": { when: 4,  duration: 2,   gain: .8, pan: -1, key: 49 },
       "2": { when: 8,  duration: 4,   gain: .2, pan: 0,  key: 50, next: "3" },
