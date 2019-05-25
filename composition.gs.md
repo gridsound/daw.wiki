@@ -15,8 +15,12 @@
 			}
 		}
 	},
-	mixer: {
-		"0": { toggle: false, gain: .8, pan: 0, effects: { "0": true }, inputs: { "pa720weygyw": true } }
+	channels: {
+		"main": { order: 0, toggle: true, name: "main",   pan: 0, gain: 1 },
+		"1":    { order: 1, toggle: true, name: "chan#1", pan: 0, gain: 1, dest: "main" },
+		"2":    { order: 2, toggle: true, name: "chan#2", pan: 0, gain: 1, dest: "main" },
+		"3":    { order: 3, toggle: true, name: "chan#3", pan: 0, gain: 1, dest: "main" },
+		"4":    { order: 4, toggle: true, name: "chan#4", pan: 0, gain: 1, dest: "main" },
 	},
 	patterns: {
 		"as75sdf5swf": { type: "buffer", name: "Drumloop", duration: 4, filename: "drumloop.wav" },
