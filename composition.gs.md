@@ -33,18 +33,18 @@
 			oscillators: {
 				"osc045dfs56": { type: "triangle", gain: 1, pan: 0, detune: 0 },
 				"osc54165488": { type: "square", gain: 1, pan: .3, detune: -50 },
-				"osc1ew8qe11": { type: "sine", gain: 1, pan: -.6, detune: 50 }
-			}
-		}
+				"osc1ew8qe11": { type: "sine", gain: 1, pan: -.6, detune: 50 },
+			},
+		},
 	},
 	keys: {
 		"ky8774a81sw": {
-			"0": { when: 0, duration: .25, gain: 1, pan: 1, key: 48, selected: true },
-			"1": { when: 4, duration: 2, gain: .8, pan: -1, key: 49 },
-			"2": { when: 8, duration: 4, gain: .2, pan: 0, key: 50, rightLink: "3" },
-			"3": { when: 12, duration: 1, gain: .8, pan: 0, key: 48, leftLink: "2", rightLink: "4" },
-			"4": { when: 13, duration: 3, gain: .8, pan: 0, key: 48, leftLink: "3" }
-		}
+			"0": { when: 0,  duration: .25, gain: 1,  pan: 1,  key: 48, selected: true },
+			"1": { when: 4,  duration: 2,   gain: .8, pan: -1, key: 49 },
+			"2": { when: 8,  duration: 4,   gain: .2, pan: 0,  key: 50, next: "3" },
+			"3": { when: 12, duration: 1,   gain: .8, pan: 0,  key: 48, prev: "2", next: "4" },
+			"4": { when: 13, duration: 3,   gain: .8, pan: 0,  key: 48, prev: "3" },
+		},
 	},
 	tracks: {
 		"tr54dfafdf4": { order: 0, name: "drum",  toggle: false },
@@ -58,6 +58,6 @@
 		"bl842384r2": { pattern: "as546v30546", track: "tr22e44fqw9", when: 4, offset: 0, duration:  4 },
 		"bl5f01e1fw": { pattern: "as546v30546", track: "tr22e44fqw9", when: 8, offset: 0, duration:  4 },
 		"bl000df4as": { pattern: "as15ergt534", track: "tr43r53as5f", when: 0, offset: 0, duration: 12 },
-	}
+	},
 }
 ```
