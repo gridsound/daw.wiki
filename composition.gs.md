@@ -12,8 +12,8 @@
 			name: "echo",
 			gain: 1,
 			data: {
-			}
-		}
+			},
+		},
 	},
 	channels: {
 		"main": { order: 0, toggle: true, name: "main",   pan: 0, gain: 1 },
@@ -31,9 +31,10 @@
 		"pa720weygyw": {
 			name: "Synth",
 			oscillators: {
-				"osc045dfs56": { type: "triangle", gain: 1, pan: 0, detune: 0 },
-				"osc54165488": { type: "square", gain: 1, pan: .3, detune: -50 },
-				"osc1ew8qe11": { type: "sine", gain: 1, pan: -.6, detune: 50 },
+				"0": { gain: 1, pan:  0, detune:   0, type: "sine" },
+				"1": { gain: 1, pan:  1, detune: -50, type: "triangle" },
+				"2": { gain: 1, pan: -1, detune:  50, type: "sawtooth" },
+				"3": { gain: 1, pan:  0, detune:   0, type: "square" },
 			},
 		},
 	},
