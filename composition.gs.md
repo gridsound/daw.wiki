@@ -1,7 +1,7 @@
 ``` javascript
 {
 	id: "6313f4d6-1298-4ce2-a076-391b3dc12839",
-	savedAt: 11215454481, // (timestamp in seconds)
+	savedAt: 1558306516, // (timestamp in seconds)
 	name: "My first composition",
 	bpm: 120,
 	stepsPerBeat: 4,
