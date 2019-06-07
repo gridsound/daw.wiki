@@ -1,5 +1,8 @@
+#### [0.23.0](next)
+* **Pianoroll: an attack and a release can be set on each key.**
+
 ## [0.22.0 (current version)](https://gridsound.com/daw/)
-* **Pianoroll: each key has a low/highpass values like gain and pan**.
+* **Pianoroll: each key has a low/highpass values like gain and pan.**
 * Pianoroll: the multi-slider area has been improved.
 
 #### [0.21.0](https://gridsound.com/daw/0.21.0)
@@ -68,7 +71,7 @@
 #### 0.14.0
 * **Synthesizer: add 18 custom periodicWaves** (via [lukehorvat/web-audio-oscillators](https://github.com/lukehorvat/web-audio-oscillators)).
 * Pianoroll: possibility to play keys directly with the keyboard (no record feature yet).
-* About: add a popup with all the GridSound's links (Twitter, Patreon, etc.).
+* About: add a popup with all the GridSound's links (GitHub, Twitter, etc.).
 * UI: move the version number into the About's popup.
 
 #### 0.13.3
