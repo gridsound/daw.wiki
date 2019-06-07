@@ -1,4 +1,4 @@
-#### [0.23.0](next)
+#### 0.23.0 (next)
 * **Pianoroll: an attack and a release can be set on each key.**
 
 ## [0.22.0 (current version)](https://gridsound.com/daw/)
