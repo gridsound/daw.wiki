@@ -1,7 +1,7 @@
-#### 0.23.0 (next)
+## [0.23.0 (current version)](https://gridsound.com/daw/)
 * **Pianoroll: an attack and a release can be set on each key.**
 
-## [0.22.0 (current version)](https://gridsound.com/daw/)
+#### [0.22.0 (current version)](https://gridsound.com/daw/0.22.0)
 * **Pianoroll: each key has a low/highpass values like gain and pan.**
 * Pianoroll: the multi-slider area has been improved.
 
