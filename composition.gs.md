@@ -22,9 +22,13 @@
     "3":    { order: 3, toggle: true, name: "chan#3", pan: 0, gain: 1, dest: "main" },
     "4":    { order: 4, toggle: true, name: "chan#4", pan: 0, gain: 1, dest: "main" },
   },
+  buffers: {
+    "0": { size: 16772, duration: 1.811, name: "drumloop.wav" },
+    "1": { size: 45021, duration: 4.012, name: "vocal.wav" },
+  },
   patterns: {
-    "0": { type: "buffer", name: "Drumloop", duration: 4, filename: "drumloop.wav" },
-    "1": { type: "buffer", name: "Vocal", duration: 4, filename: "vocal.wav" },
+    "0": { type: "buffer", name: "Drumloop", duration: 4, buffer: "0" },
+    "1": { type: "buffer", name: "Vocal", duration: 4, buffer: "1" },
     "2": { type: "keys", name: "Melody", duration: 12, synth: "0", keys: "0" },
   },
   synths: {
