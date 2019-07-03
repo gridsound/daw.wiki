@@ -12,6 +12,14 @@
       name: "echo",
       gain: 1,
       data: {
+            echoes: {
+                  "0": { beat: .25,  gain: .8,  pan: -.5 },
+                  "1": { beat: .50,  gain: .6,  pan: +.4 },
+                  "2": { beat: .75,  gain: .4,  pan: -.3 },
+                  "3": { beat: 1,    gain: .2,  pan: +.2 },
+                  "4": { beat: 1.25, gain: .1,  pan: -.1 },
+                  "5": { beat: 1.5,  gain: .05, pan: 0 },
+            },
       },
     },
   },
