@@ -6,6 +6,10 @@
   bpm: 120,
   stepsPerBeat: 4,
   beatsPerMeasure: 4,
+  buffers: {
+    "0": { type: "audio/wav", length: 16772, duration: 1.8111, name: "drumloop.wav" },
+    "1": { type: "audio/mp3", length: 45021, duration: 4.0128, name: "vocal.wav" },
+  },
   effects: {
     "0": {
       toggle: true,
@@ -29,10 +33,6 @@
     "2":    { order: 2, toggle: true, name: "chan#2", pan: 0, gain: 1, dest: "main" },
     "3":    { order: 3, toggle: true, name: "chan#3", pan: 0, gain: 1, dest: "main" },
     "4":    { order: 4, toggle: true, name: "chan#4", pan: 0, gain: 1, dest: "main" },
-  },
-  buffers: {
-    "0": { type: "audio/wav", length: 16772, duration: 1.8111, name: "drumloop.wav" },
-    "1": { type: "audio/mp3", length: 45021, duration: 4.0128, name: "vocal.wav" },
   },
   patterns: {
     "0": { type: "buffer", name: "Drumloop", duration: 4, buffer: "0" },
