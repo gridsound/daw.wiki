@@ -31,8 +31,8 @@
     "4":    { order: 4, toggle: true, name: "chan#4", pan: 0, gain: 1, dest: "main" },
   },
   buffers: {
-    "0": { size: 16772, duration: 1.811, name: "drumloop.wav" },
-    "1": { size: 45021, duration: 4.012, name: "vocal.wav" },
+    "0": { type: "audio/wav", length: 16772, duration: 1.8111, name: "drumloop.wav" },
+    "1": { type: "audio/mp3", length: 45021, duration: 4.0128, name: "vocal.wav" },
   },
   patterns: {
     "0": { type: "buffer", name: "Drumloop", duration: 4, buffer: "0" },
