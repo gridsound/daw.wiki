@@ -1,3 +1,6 @@
+#### next version
+* **Samples: ability to drop and use WAV files directly in the main grid.**
+
 ## [0.23.1 (current version)](https://gridsound.com/daw/)
 * **Pianoroll: an attack and a release can be set on each key.**
 
