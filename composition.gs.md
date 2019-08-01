@@ -7,8 +7,8 @@
   stepsPerBeat: 4,
   beatsPerMeasure: 4,
   buffers: {
-    "0": { type: "audio/wav", length: 16772, duration: 1.8111, name: "drumloop.wav" },
-    "1": { type: "audio/mp3", length: 45021, duration: 4.0128, name: "vocal.wav" },
+    "0": { type: "audio/wav", duration: 1.8111, hash: "V-00000SIZE-HAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAASH" },
+    "1": { type: "audio/mp3", duration: 4.0128, hash: "1-000644840-c3000494dcd794c26b60438edf7f41ecc81a70" },
   },
   effects: {
     "0": {
