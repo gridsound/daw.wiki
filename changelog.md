@@ -1,4 +1,4 @@
-##### future versions
+#### future versions
 * **Step sequencer: a drum loop editor.**
 * Pianoroll: a visual help to write nice Major/minor chords.
 * UX: each list will be reorderable, synths/patterns/oscillators/tracks/chans.
