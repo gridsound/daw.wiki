@@ -1,3 +1,8 @@
+##### future versions
+* **Step sequencer: a drum loop editor.**
+* Pianoroll: a visual help to write nice Major/minor chords.
+* UX: each list will be reorderable, synths/patterns/oscillators/tracks/chans.
+
 ## [0.24.0 (current version)](https://gridsound.com/daw/)
 * **Samples: ability to drop and use WAV files directly in the main grid.**
 
