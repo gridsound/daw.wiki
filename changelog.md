@@ -1,9 +1,14 @@
 #### future versions
 * **Step sequencer: a drum loop editor.**
+* Tracks: tracks reorderable.
 * Pianoroll: a visual help to write nice Major/minor chords.
-* UX: each list will be reorderable, synths/patterns/oscillators/tracks/chans.
 
-## [0.24.0 (current version)](https://gridsound.com/daw/)
+## [0.24.1 (current version)](https://gridsound.com/daw/)
+* Mixer: the channels are now reorderable.
+* Patterns: the patterns are now reorderable.
+* Synthesizer: the oscillators are now reorderable.
+
+#### [0.24.0](https://gridsound.com/daw/0.24.0)
 * **Samples: ability to drop and use WAV files directly in the main grid.**
 
 #### [0.23.1](https://gridsound.com/daw/0.23.1)
