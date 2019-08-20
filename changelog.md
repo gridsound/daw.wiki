@@ -1,4 +1,5 @@
 #### future versions
+* **Automation: create a new pattern type.**
 * **Step sequencer: a drum loop editor.**
 * **Effects: add our first Echo Fx.**
 * **Mixer: add a Fx list somewhere.**
@@ -121,7 +122,7 @@
 * Fix: No more problem after resizing the app.
 
 #### 0.10.1
-* **Controls: Add a master volume slider to control the output gain tab feedback without impacting the rendering.**
+* **Controls: Add a main volume slider to control the output gain tab feedback without impacting the rendering.**
 * Fix: No more problem when rendering with the feedback loop enabled.
 
 <i>Feedback on [/r/webdev](https://www.reddit.com/r/webdev/comments/7a24wg/a_workinprogress_digital_audio_workstation_in/)</i>
