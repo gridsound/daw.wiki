@@ -1,5 +1,7 @@
 #### future versions
 * **Step sequencer: a drum loop editor.**
+* **Effects: add our first Echo Fx.**
+* **Mixer: add a Fx list somewhere.**
 * Tracks: tracks reorderable.
 * Pianoroll: a visual help to write nice Major/minor chords.
 
