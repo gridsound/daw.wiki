@@ -38,6 +38,4 @@ gs-ui-components
 	* [gsuiKeys](https://github.com/gridsound/gs-ui-components/tree/master/gsuiKeys)
 	* [gsuiDragline](https://github.com/gridsound/gs-ui-components/tree/master/gsuiDragline)
 	* [gsuiSliderGroup](https://github.com/gridsound/gs-ui-components/tree/master/gsuiSliderGroup)
-
-
 * [gsuiPanels](https://github.com/gridsound/gs-ui-components/tree/master/gsuiPanels)
