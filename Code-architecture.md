@@ -36,6 +36,7 @@ gs-ui-components
 * [_gsuiBlocksManager_](https://github.com/gridsound/gs-ui-components/tree/master/gsuiBlocksManager)
 	* [gsuiTimeline](https://github.com/gridsound/gs-ui-components/tree/master/gsuiTimeline)
 	* [gsuiBeatlines](https://github.com/gridsound/gs-ui-components/tree/master/gsuiBeatlines)
+	* [gsuiPanels](https://github.com/gridsound/gs-ui-components/tree/master/gsuiPanels)
 * [gsuiPatternroll](https://github.com/gridsound/gs-ui-components/tree/master/gsuiPatternroll) extends _gsuiBlocksManager_
 	* [gsuiTracklist](https://github.com/gridsound/gs-ui-components/tree/master/gsuiTracklist)
 		* [gsuiTrack](https://github.com/gridsound/gs-ui-components/tree/master/gsuiTrack)
@@ -44,4 +45,3 @@ gs-ui-components
 	* [gsuiKeys](https://github.com/gridsound/gs-ui-components/tree/master/gsuiKeys)
 	* [gsuiDragline](https://github.com/gridsound/gs-ui-components/tree/master/gsuiDragline)
 	* [gsuiSliderGroup](https://github.com/gridsound/gs-ui-components/tree/master/gsuiSliderGroup)
-* [gsuiPanels](https://github.com/gridsound/gs-ui-components/tree/master/gsuiPanels)
