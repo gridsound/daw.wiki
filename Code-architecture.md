@@ -7,6 +7,7 @@ gs-webaudio-library
 
 * [gswaSynth](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaSynth)
 * [gswaMixer](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaMixer)
+	* ::[gsdataMixer](https://github.com/gridsound/gs-data/tree/master/gsdataMixer)
 * [gswaScheduler](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaScheduler)
 * [gswaEncodeWAV](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaEncodeWAV)
 * [gswaPeriodicWaves](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaPeriodicWaves)
@@ -20,6 +21,7 @@ gs-ui-components
 * [gsuiPopup](https://github.com/gridsound/gs-ui-components/tree/master/gsuiPopup)
 * [gsuiClock](https://github.com/gridsound/gs-ui-components/tree/master/gsuiClock)
 * [gsuiMixer](https://github.com/gridsound/gs-ui-components/tree/master/gsuiMixer)
+	* ::[gsdataMixer](https://github.com/gridsound/gs-data/tree/master/gsdataMixer)
 	* [gsuiSlider](https://github.com/gridsound/gs-ui-components/tree/master/gsuiSlider)
 	* [gsuiAnalyser](https://github.com/gridsound/gs-ui-components/tree/master/gsuiAnalyser)
 		* [gsuiSpectrum](https://github.com/gridsound/gs-ui-components/tree/master/gsuiSpectrum)
