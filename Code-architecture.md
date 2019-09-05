@@ -2,6 +2,10 @@ daw-core
 -------------------
 [**daw-core**](https://github.com/gridsound/daw-core/tree/master/src)
 
+gs-data
+-------
+* [gsdataMixer](https://github.com/gridsound/gs-data/tree/master/gsdataMixer)
+
 gs-webaudio-library
 -------------------
 
@@ -32,11 +36,11 @@ gs-ui-components
 * [_gsuiBlocksManager_](https://github.com/gridsound/gs-ui-components/tree/master/gsuiBlocksManager)
 	* [gsuiTimeline](https://github.com/gridsound/gs-ui-components/tree/master/gsuiTimeline)
 	* [gsuiBeatlines](https://github.com/gridsound/gs-ui-components/tree/master/gsuiBeatlines)
-* [gsuiPatternroll](https://github.com/gridsound/gs-ui-components/tree/master/gsuiPatternroll) extends **gsuiBlocksManager**
+* [gsuiPatternroll](https://github.com/gridsound/gs-ui-components/tree/master/gsuiPatternroll) extends _gsuiBlocksManager_
 	* [gsuiTracklist](https://github.com/gridsound/gs-ui-components/tree/master/gsuiTracklist)
 		* [gsuiTrack](https://github.com/gridsound/gs-ui-components/tree/master/gsuiTrack)
 	* [gsuiRectMatrix](https://github.com/gridsound/gs-ui-components/tree/master/gsuiRectMatrix)
-* [gsuiPianoroll](https://github.com/gridsound/gs-ui-components/tree/master/gsuiPianoroll) extends **gsuiBlocksManager**
+* [gsuiPianoroll](https://github.com/gridsound/gs-ui-components/tree/master/gsuiPianoroll) extends _gsuiBlocksManager_
 	* [gsuiKeys](https://github.com/gridsound/gs-ui-components/tree/master/gsuiKeys)
 	* [gsuiDragline](https://github.com/gridsound/gs-ui-components/tree/master/gsuiDragline)
 	* [gsuiSliderGroup](https://github.com/gridsound/gs-ui-components/tree/master/gsuiSliderGroup)
