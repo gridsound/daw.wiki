@@ -16,8 +16,13 @@ gs-webaudio-library
 gs-ui-components
 ----------------
 
+* [gsuiWindows](https://github.com/gridsound/gs-ui-components/tree/master/gsuiWindows)
 * [gsuiPopup](https://github.com/gridsound/gs-ui-components/tree/master/gsuiPopup)
-* [gsuiPanels](https://github.com/gridsound/gs-ui-components/tree/master/gsuiPanels)
+* [gsuiClock](https://github.com/gridsound/gs-ui-components/tree/master/gsuiClock)
+* [gsuiMixer](https://github.com/gridsound/gs-ui-components/tree/master/gsuiMixer)
+	* [gsuiSlider](https://github.com/gridsound/gs-ui-components/tree/master/gsuiSlider)
+	* [gsuiAnalyser](https://github.com/gridsound/gs-ui-components/tree/master/gsuiAnalyser)
+		* [gsuiSpectrum](https://github.com/gridsound/gs-ui-components/tree/master/gsuiSpectrum)
 * [gsuiSynthesizer](https://github.com/gridsound/gs-ui-components/tree/master/gsuiSynthesizer)
 	* [gsuiOscillator](https://github.com/gridsound/gs-ui-components/tree/master/gsuiOscillator)
 		* [gsuiPeriodicWave](https://github.com/gridsound/gs-ui-components/tree/master/gsuiPeriodicWave)
@@ -33,3 +38,6 @@ gs-ui-components
 	* [gsuiKeys](https://github.com/gridsound/gs-ui-components/tree/master/gsuiKeys)
 	* [gsuiDragline](https://github.com/gridsound/gs-ui-components/tree/master/gsuiDragline)
 	* [gsuiSliderGroup](https://github.com/gridsound/gs-ui-components/tree/master/gsuiSliderGroup)
+
+
+* [gsuiPanels](https://github.com/gridsound/gs-ui-components/tree/master/gsuiPanels)
