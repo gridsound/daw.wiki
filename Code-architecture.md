@@ -6,9 +6,12 @@ gs-webaudio-library
 -------------------
 
 * [gswaSynth](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaSynth)
+* [gswaMixer](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaMixer)
 * [gswaScheduler](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaScheduler)
 * [gswaEncodeWAV](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaEncodeWAV)
 * [gswaPeriodicWaves](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaPeriodicWaves)
+* [gswaBPMTap](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaBPMTap)
+* [gswaStereoPanner](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaStereoPanner)
 
 gs-ui-components
 ----------------
