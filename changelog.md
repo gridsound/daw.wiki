@@ -1,7 +1,7 @@
 ### Next
 * **Automation: create a new pattern type.**
 * **Step sequencer: a drum loop editor.**
-* **Effects: add our first Echo Fx.**
+* **Effects: add our first Delay Fx.**
 * **Mixer: add a Fx list somewhere.**
 * Tracks: tracks reorderable.
 * Pianoroll: a visual help to write nice Major/minor chords.
