@@ -12,8 +12,9 @@
   },
   effects: {
     "0": {
+      dest: "main",
+      type: "delay",
       toggle: true,
-      name: "delay",
       gain: 1,
       data: {
             echoes: {
