@@ -29,10 +29,10 @@
   },
   channels: {
     "main": { order: 0, toggle: true, name: "main",   pan: 0, gain: 1 },
-    "1":    { order: 1, toggle: true, name: "chan#1", pan: 0, gain: 1, dest: "main" },
-    "2":    { order: 2, toggle: true, name: "chan#2", pan: 0, gain: 1, dest: "main" },
-    "3":    { order: 3, toggle: true, name: "chan#3", pan: 0, gain: 1, dest: "main" },
-    "4":    { order: 4, toggle: true, name: "chan#4", pan: 0, gain: 1, dest: "main" },
+    "1":    { order: 1, toggle: true, name: "chan 1", pan: 0, gain: 1, dest: "main" },
+    "2":    { order: 2, toggle: true, name: "chan 2", pan: 0, gain: 1, dest: "main" },
+    "3":    { order: 3, toggle: true, name: "chan 3", pan: 0, gain: 1, dest: "main" },
+    "4":    { order: 4, toggle: true, name: "chan 4", pan: 0, gain: 1, dest: "main" },
   },
   patterns: {
     "0": { type: "buffer", name: "Drumloop", duration: 4, buffer: "0" },
