@@ -12,6 +12,7 @@
   },
   effects: {
     "0": {
+      order: 0,
       dest: "main",
       type: "delay",
       toggle: true,
