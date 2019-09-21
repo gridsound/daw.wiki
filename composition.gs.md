@@ -13,7 +13,7 @@
   effects: {
     "0": {
       toggle: true,
-      name: "echo",
+      name: "delay",
       gain: 1,
       data: {
             echoes: {
