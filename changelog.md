@@ -1,14 +1,16 @@
 ### Next
 * **Automation: create a new pattern type.**
 * **Step sequencer: a drum loop editor.**
-* **Effects: add our first Delay Fx.**
-* **Mixer: add a Fx list somewhere.**
 * Tracks: tracks reorderable.
 * Pianoroll: a visual help to write nice Major/minor chords.
 
 ------------------------------------------------------------------------
 
-## [0.24.1 (current version)](https://gridsound.com/daw/)
+## [0.25.0 (current version)](https://gridsound.com/daw/)
+* **Effects: a new Fx window.**
+* **Fx: a new Filter effect.**
+
+#### [0.24.1](https://gridsound.com/daw/0.24.1)
 * Mixer: the channels are now reorderable.
 * Patterns: the patterns are now reorderable.
 * Synthesizer: the oscillators are now reorderable.
