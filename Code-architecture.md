@@ -6,6 +6,7 @@ gs-data
 -------
 * [gsdataMixer](https://github.com/gridsound/gs-data/tree/master/gsdataMixer)
 * [gsdataEffects](https://github.com/gridsound/gs-data/tree/master/gsdataEffects)
+* [gsdataFxFilter](https://github.com/gridsound/gs-data/tree/master/gsdataFxFilter)
 
 gs-webaudio-library
 -------------------
@@ -15,6 +16,8 @@ gs-webaudio-library
 	* ::[gsdataMixer](https://github.com/gridsound/gs-data/tree/master/gsdataMixer)
 * [gswaEffects](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaEffects)
 	* ::[gsdataEffects](https://github.com/gridsound/gs-data/tree/master/gsdataEffects)
+* [gswaFxFilter](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaFxFilter)
+	* ::[gsdataFxFilter](https://github.com/gridsound/gs-data/tree/master/gsdataFxFilter)
 * [gswaScheduler](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaScheduler)
 * [gswaEncodeWAV](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaEncodeWAV)
 * [gswaPeriodicWaves](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaPeriodicWaves)
