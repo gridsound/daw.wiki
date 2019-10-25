@@ -5,6 +5,7 @@ daw-core
 gs-data
 -------
 * [gsdataMixer](https://github.com/gridsound/gs-data/tree/master/gsdataMixer)
+* [gsdataEffects](https://github.com/gridsound/gs-data/tree/master/gsdataEffects)
 
 gs-webaudio-library
 -------------------
@@ -12,6 +13,8 @@ gs-webaudio-library
 * [gswaSynth](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaSynth)
 * [gswaMixer](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaMixer)
 	* ::[gsdataMixer](https://github.com/gridsound/gs-data/tree/master/gsdataMixer)
+* [gswaEffects](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaEffects)
+	* ::[gsdataEffects](https://github.com/gridsound/gs-data/tree/master/gsdataEffects)
 * [gswaScheduler](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaScheduler)
 * [gswaEncodeWAV](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaEncodeWAV)
 * [gswaPeriodicWaves](https://github.com/gridsound/gs-webaudio-library/tree/master/gswaPeriodicWaves)
