@@ -4,6 +4,7 @@ daw-core
 
 gs-data
 -------
+* [gsdataClock](https://github.com/gridsound/gs-data/tree/master/gsdataClock)
 * [gsdataMixer](https://github.com/gridsound/gs-data/tree/master/gsdataMixer)
 * [gsdataEffects](https://github.com/gridsound/gs-data/tree/master/gsdataEffects)
 * [gsdataFxFilter](https://github.com/gridsound/gs-data/tree/master/gsdataFxFilter)
@@ -30,6 +31,7 @@ gs-ui-components
 * [gsuiWindows](https://github.com/gridsound/gs-ui-components/tree/master/gsuiWindows)
 * [gsuiPopup](https://github.com/gridsound/gs-ui-components/tree/master/gsuiPopup)
 * [gsuiClock](https://github.com/gridsound/gs-ui-components/tree/master/gsuiClock)
+	* ::[gsdataClock](https://github.com/gridsound/gs-data/tree/master/gsdataClock)
 * [gsuiMixer](https://github.com/gridsound/gs-ui-components/tree/master/gsuiMixer)
 	* ::[gsdataMixer](https://github.com/gridsound/gs-data/tree/master/gsdataMixer)
 	* [gsuiSlider](https://github.com/gridsound/gs-ui-components/tree/master/gsuiSlider)
