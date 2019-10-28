@@ -6,7 +6,7 @@
 
 ------------------------------------------------------------------------
 
-## [0.25.1 (current version)](https://gridsound.com/daw/)
+## [0.25.2 (current version)](https://gridsound.com/daw/)
 * **Effects: a new Fx window.**
 * **Fx: a new Filter effect.**
 * Settings: a new settings popup to set the UI refresh rate (fps) and toggle how the windows moves (direct or with a shadow).
