@@ -16,7 +16,6 @@
       dest: "main",
       type: "delay",
       toggle: true,
-      gain: 1,
       data: {
             echoes: {
                   "0": { beat: .25,  gain: .8,  pan: -.5 },
