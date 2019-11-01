@@ -40,7 +40,7 @@
   synths: {
     "0": {
       name: "synth",
-      lfo: { type: "sine", delay: 0, attack: .5, amp: 1, speed: 4 },
+      lfo: { toggle: true, type: "sine", delay: 0, attack: .5, amp: 1, speed: 4 },
       oscillators: {
         "0": { gain: 1, pan:  0, detune:   0, type: "sine" },
         "1": { gain: 1, pan:  1, detune: -50, type: "triangle" },
