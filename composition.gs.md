@@ -33,9 +33,9 @@
     "4":    { order: 4, toggle: true, name: "chan 4", pan: 0, gain: 1, dest: "main" },
   },
   patterns: {
-    "0": { type: "buffer", name: "drumloop", duration: 4, buffer: "0" },
-    "1": { type: "buffer", name: "vocal", duration: 4, buffer: "1" },
-    "2": { type: "keys", name: "melody", duration: 12, synth: "0", keys: "0" },
+    "0": { order: 0, type: "buffer", name: "drumloop", duration: 4, buffer: "0" },
+    "1": { order: 1, type: "buffer", name: "vocal", duration: 4, buffer: "1" },
+    "2": { order: 0, type: "keys", name: "melody", duration: 12, synth: "0", keys: "0" },
   },
   synths: {
     "0": {
