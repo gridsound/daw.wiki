@@ -6,7 +6,11 @@
 
 ------------------------------------------------------------------------
 
-## [0.25.4 (current version)](https://gridsound.com/daw/)
+## [0.26.0 (current version)](https://gridsound.com/daw/)
+* **Synth: add an LFO based on gain.**
+* Add a pattern into the main grid by default.
+
+#### [0.25.4](https://gridsound.com/daw/0.25.4)
 * **Effects: a new Fx window.**
 * **Fx: a new Filter effect.**
 * Settings: a new settings popup to set the UI refresh rate (fps) and toggle how the windows moves (direct or with a shadow).
