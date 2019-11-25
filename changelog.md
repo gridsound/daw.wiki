@@ -7,10 +7,12 @@
 ------------------------------------------------------------------------
 
 ## [0.26.2 (current version)](https://gridsound.com/daw/)
-* **Synth: add an LFO based on gain.**
-* Add a pattern into the main grid by default.
 * Better drawing algorythm for the spectrums.
 * 5 bug fixes.
+
+#### [0.26.0](https://gridsound.com/daw/0.26.0)
+* **Synth: add an LFO based on gain.**
+* Add a pattern into the main grid by default.
 
 #### [0.25.4](https://gridsound.com/daw/0.25.4)
 * **Effects: a new Fx window.**
