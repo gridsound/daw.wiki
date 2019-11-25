@@ -7,8 +7,8 @@
 ------------------------------------------------------------------------
 
 ## [0.26.2 (current version)](https://gridsound.com/daw/)
-* Better drawing algorythm for the spectrums.
 * 5 bug fixes.
+* Better drawing algorythm for the spectrums.
 
 #### [0.26.0](https://gridsound.com/daw/0.26.0)
 * **Synth: add an LFO based on gain.**
