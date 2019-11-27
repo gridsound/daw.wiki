@@ -6,8 +6,8 @@
 
 ------------------------------------------------------------------------
 
-## [0.26.2 (current version)](https://gridsound.com/daw/)
-* 5 bug fixes.
+## [0.26.3 (current version)](https://gridsound.com/daw/)
+* 6 bug fixes.
 * Better drawing algorythm for the spectrums.
 
 #### [0.26.0](https://gridsound.com/daw/0.26.0)
