@@ -10,6 +10,8 @@ _**bold** = audio feature_
 * **Synth: review the oscillators Detune.**
 * Pianoroll: a visual help to write nice Major/minor chords.
 * Windows: an equivalent to `Alt+Tab`.
+* Controls: a play button on the main grid and the pianoroll.
+* Controls: the grids should be able to follow the currentTime.
 
 ------------------------------------------------------------------------
 
