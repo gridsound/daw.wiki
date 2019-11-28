@@ -80,7 +80,7 @@
 * **Fix: no more issue with offset while rendering.**
 
 #### 0.17.0
-* `Ctrl`+`B` to copy-paste the current selection.
+* `Ctrl+B` to copy-paste the current selection.
 * Render popup: a popup to handle the rendering.
 * Fix: several fix.
 
@@ -131,7 +131,7 @@
 
 #### 0.10.3
 * Help: Add a popup to show all the keyboard/mouse shortcuts.
-* Shortcuts: Change many keyboard shortcuts, Ctrl+Z become Alt+Z etc. to a better cross-compatibility.
+* Shortcuts: Change many keyboard shortcuts, `Ctrl+Z` become `Alt+Z` etc. to a better cross-compatibility.
 * Fix: Add/fix some grid events for Mac users (scroll horizontal).
 * Fix: No more problem after resizing the app.
 
@@ -142,8 +142,8 @@
 <i>Feedback on [/r/webdev](https://www.reddit.com/r/webdev/comments/7a24wg/a_workinprogress_digital_audio_workstation_in/)</i>
 
 #### 0.9.0
-* A *New* button (`Alt`+`N`) to start a new composition.
-* A *Open* button (`Ctrl`+`O`) to allow loading a composition by a local file or with an URL.
+* A *New* button (`Alt+N`) to start a new composition.
+* A *Open* button (`Ctrl+O`) to allow loading a composition by a local file or with an URL.
 
 #### 0.8.2
 * `.json` and `.txt` files are now accepted as a `.gs` composition file.
@@ -159,8 +159,8 @@
 * **The feedback loop while playing is now finally ready :)**
 
 #### 0.7.2
-* `Ctrl` + `A`, select all the blocks of the selected grid.
-* `Ctrl` + `D`, deselect all the selected blocks of the selected grid.
+* `Ctrl+A`, select all the blocks of the selected grid.
+* `Ctrl+D`, deselect all the selected blocks of the selected grid.
 * At the launch of GridSound, the *piano roll* is now showing the middle of the keyboard.
 
 #### 0.7.1
