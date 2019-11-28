@@ -5,6 +5,7 @@
 * Synths: synths reorderable.
 * Pianoroll: a visual help to write nice Major/minor chords.
 * Windows: an equivalent to `Alt+Tab`.
+* Synth: review the oscillators Detune.
 
 ------------------------------------------------------------------------
 
