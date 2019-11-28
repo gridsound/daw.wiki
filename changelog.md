@@ -1,3 +1,7 @@
+_**bold** = audio feature_
+
+------------------------------------------------------------------------
+
 ### Future
 * **Automation: create a new pattern type.**
 * **Step sequencer: a drum loop editor.**
@@ -9,7 +13,7 @@
 
 ------------------------------------------------------------------------
 
-## [0.26.3 (current version)](https://gridsound.com/daw/)
+### [0.26.3 (current version)](https://gridsound.com/daw/)
 * 6 bug fixes.
 * Better drawing algorythm for the spectrums.
 
