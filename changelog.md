@@ -38,7 +38,7 @@
 * Pianoroll: the multi-slider area has been improved.
 
 #### [0.21.0](https://gridsound.com/daw/0.21.0)
-* **Performance: all the panels are now splitted in multiple windows**, (with [gsuiWindows](https://github.com/gridsound/gs-ui-components/tree/master/gsuiWindows)).
+* Windows: all the panels are now splitted in multiple windows, this leads to better performances.
 
 #### [0.20.3](https://gridsound.com/daw/0.20.3)
 * Design: buttons and icons has been review.
