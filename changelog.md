@@ -1,4 +1,4 @@
-### Next
+### Future
 * **Automation: create a new pattern type.**
 * **Step sequencer: a drum loop editor.**
 * Tracks: tracks reorderable.
