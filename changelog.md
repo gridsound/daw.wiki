@@ -18,7 +18,7 @@
 * Add a pattern into the main grid by default.
 
 #### [0.25.4](https://gridsound.com/daw/0.25.4)
-* **Effects: a new Fx window.**
+* Effects: a new Fx window.
 * **Fx: a new Filter effect.**
 * Settings: a new settings popup to set the UI refresh rate (fps) and toggle how the windows moves (direct or with a shadow).
 
@@ -43,7 +43,7 @@
 #### [0.20.3](https://gridsound.com/daw/0.20.3)
 * Design: buttons and icons has been review.
 * Clock: the clock has now a button to swap its display.
-* **Performance: review the analysers and the clock to increase the FPS.**
+* Performance: review the analysers and the clock to increase the FPS.
 
 #### [0.20.1](https://gridsound.com/daw/0.20.1)
 * Synthesizer: review its design.
@@ -53,11 +53,11 @@
 * **Mixer: a basic mixer (without any effects for the moment).**
 
 #### [0.19.2](https://gridsound.com/daw/0.19.2)
-* **Cloud: possibility to drag n drop compositions from the cloud to the local and vice versa.**
+* Cloud: possibility to drag n drop compositions from the cloud to the local and vice versa.
 * Design: use fancy fonts (*Montserrat* and *Unica One* (for numbers)).
 
 #### 0.19.0
-* **Cloud: possibility to create and update compositions in the cloud via [gridsound.com](https://gridsound.com)!**
+* Cloud: possibility to create and update compositions online via [gridsound.com](https://gridsound.com).
 * Splash screen: add a loading screen to force the user to click in order to allow the audioContext being constructed (cf. Autoplay Policy improvements).
 
 #### 0.18.3
