@@ -3,6 +3,7 @@
 * **Step sequencer: a drum loop editor.**
 * Tracks: tracks reorderable.
 * Pianoroll: a visual help to write nice Major/minor chords.
+* Windows: an equivalent to `Alt+Tab`.
 
 ------------------------------------------------------------------------
 
