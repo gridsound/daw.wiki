@@ -3,9 +3,9 @@
 * **Step sequencer: a drum loop editor.**
 * Tracks: tracks reorderable.
 * Synths: synths reorderable.
+* **Synth: review the oscillators Detune.**
 * Pianoroll: a visual help to write nice Major/minor chords.
 * Windows: an equivalent to `Alt+Tab`.
-* Synth: review the oscillators Detune.
 
 ------------------------------------------------------------------------
 
