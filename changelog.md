@@ -6,6 +6,7 @@ _**bold** = audio feature_
 * **Automation: create a new pattern type.**
 * **Step sequencer: a drum loop editor.**
 * **Synth: review the oscillators Detune.**
+* Mixer: a button per effect on each channel.
 * Tracks: tracks reorderable.
 * Synths: synths reorderable.
 * Pianoroll: a visual help to write nice Major/minor chords.
