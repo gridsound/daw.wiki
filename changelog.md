@@ -15,7 +15,7 @@ _**bold** = audio feature_
 
 ------------------------------------------------------------------------
 
-### [0.27.0 (current version)](https://gridsound.com/daw/)
+### [0.27.1 (current version)](https://gridsound.com/daw/)
 * **Synth: review the oscillators Detune.**
 * Add a second oscillator (-24detune) on the default synth.
 * Windows: the windows can't be shrank too much anymore.
