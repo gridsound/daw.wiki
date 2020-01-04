@@ -36,7 +36,7 @@
 		"0": { order: 0, type: "buffer", name: "drumloop", duration: 4, buffer: "0" },
 		"1": { order: 1, type: "buffer", name: "vocal", duration: 4, buffer: "1" },
 		"2": { order: 0, type: "keys", name: "melody", duration: 12, synth: "0", keys: "0" },
-		"3": { order: 0, type: "drum", name: "drum", duration: 4, drum: "0" },
+		"3": { order: 0, type: "drums", name: "drums", duration: 4, drums: "0" },
 	},
 	synths: {
 		"0": {
