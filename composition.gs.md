@@ -50,19 +50,17 @@
 			},
 		},
 	},
+	drumrows: {
+		"0": { order: 0, buffer: "0", gain: 1, pan: 0, toggle: false },
+		"1": { order: 1, buffer: "1", gain: 1, pan: 0, toggle: true },
+		"2": { order: 2, buffer: "2", gain: 1, pan: 0, toggle: true },
+		"3": { order: 3, buffer: "3", gain: 1, pan: 0, toggle: true },
+	},
 	drums: {
 		"0": {
-			rows: {
-				"0": { order: 0, buffer: "0", gain: 1, pan: 0, toggle: false, },
-				"1": { order: 1, buffer: "1", gain: 1, pan: 0, toggle: true, },
-				"2": { order: 2, buffer: "2", gain: 1, pan: 0, toggle: true, },
-				"3": { order: 3, buffer: "3", gain: 1, pan: 0, toggle: true, },
-			},
-			steps: {
-				"0": { row: "0", when: 0, gain: 1, pan: 0, lowpass: 0, highpass: 0, ... },
-				"1": { row: "0", when: 0, gain: 1, pan: 0, lowpass: 0, highpass: 0, ... },
-				"2": { row: "0", when: 0, gain: 1, pan: 0, lowpass: 0, highpass: 0, ... },
-			},
+			"0": { row: "0", when: 0, gain: 1, pan: 0, lowpass: 0, highpass: 0, ... },
+			"1": { row: "0", when: 0, gain: 1, pan: 0, lowpass: 0, highpass: 0, ... },
+			"2": { row: "0", when: 0, gain: 1, pan: 0, lowpass: 0, highpass: 0, ... },
 		},
 	},
 	keys: {
