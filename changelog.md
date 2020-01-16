@@ -3,8 +3,8 @@ _**bold** = audio feature_
 ------------------------------------------------------------------------
 
 ### Future
-* **Automation: create a new pattern type.**
 * **Step sequencer: a drum loop editor.**
+* **Automation: create a new pattern type.**
 * Mixer: a button per effect on each channel.
 * Tracks: tracks reorderable.
 * Synths: synths reorderable.
