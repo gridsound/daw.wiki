@@ -2,9 +2,9 @@
 {
 	id: "6313f4d6-1298-4ce2-a076-391b3dc12839",
 	savedAt: 1558306516, // (timestamp in seconds)
+	duration: 4, // in beats
 	name: "My first composition",
 	bpm: 120,
-	duration: 4, // in beats
 	beatsPerMeasure: 4,
 	stepsPerBeat: 4,
 	buffers: {
