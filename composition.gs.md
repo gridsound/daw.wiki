@@ -4,6 +4,7 @@
 	savedAt: 1558306516, // (timestamp in seconds)
 	name: "My first composition",
 	bpm: 120,
+	duration: 4,
 	stepsPerBeat: 4,
 	beatsPerMeasure: 4,
 	buffers: {
