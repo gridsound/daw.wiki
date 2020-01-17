@@ -4,9 +4,9 @@
 	savedAt: 1558306516, // (timestamp in seconds)
 	name: "My first composition",
 	bpm: 120,
-	duration: 4,
-	stepsPerBeat: 4,
+	duration: 4, // in beats
 	beatsPerMeasure: 4,
+	stepsPerBeat: 4,
 	buffers: {
 		"0": { type: "audio/wav", duration: 1.8111, hash: "V-00000SIZE-HAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAASH" },
 		"1": { type: "audio/mp3", duration: 4.0128, hash: "1-000644840-c3000494dcd794c26b60438edf7f41ecc81a70" },
