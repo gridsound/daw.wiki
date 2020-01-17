@@ -33,14 +33,14 @@
 		"4":    { order: 4, toggle: true, name: "chan 4", pan: 0, gain: 1, dest: "main" },
 	},
 	patterns: {
-		"0": { order: 0, type: "buffer", name: "drumloop", duration: 4, buffer: "0", dest: "2" },
-		"1": { order: 1, type: "buffer", name: "vocal", duration: 4, buffer: "1", , dest: "3" },
+		"0": { order: 0, type: "buffer", name: "drumloop", duration: 4, buffer: "0", dest: "main" },
+		"1": { order: 1, type: "buffer", name: "vocal", duration: 4, buffer: "1", dest: "main" },
 		"2": { order: 0, type: "keys", name: "melody", duration: 12, synth: "0", keys: "0" },
 		"3": { order: 0, type: "drums", name: "drums", duration: 4, drums: "0" },
 	},
 	synths: {
 		"0": {
-			dest: "1",
+			dest: "main",
 			name: "synth",
 			lfo: { toggle: true, type: "sine", delay: 0, attack: .5, amp: 1, speed: 4 },
 			oscillators: {
