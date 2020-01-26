@@ -34,10 +34,10 @@
 		"4":    { order: 4, toggle: true, name: "chan 4", pan: 0, gain: 1, dest: "main" },
 	},
 	patterns: {
-		"0": { order: 0, type: "buffer", name: "drumloop", duration: 4, buffer: "0", dest: "main" },
-		"1": { order: 1, type: "buffer", name: "vocal", duration: 4, buffer: "1", dest: "main" },
-		"2": { order: 0, type: "keys", name: "melody", duration: 12, synth: "0", keys: "0" },
-		"3": { order: 0, type: "drums", name: "drums", duration: 4, drums: "0" },
+		"0": { order: 0, type: "keys", name: "melody", duration: 12, synth: "0", keys: "0" },
+		"1": { order: 0, type: "drums", name: "drumloop", duration: 4, drums: "0" },
+		"2": { order: 0, type: "buffer", name: "kick", duration: 1, buffer: "0", dest: "main" },
+		"3": { order: 1, type: "buffer", name: "snare", duration: 1, buffer: "1", dest: "main" },
 	},
 	synths: {
 		"0": {
@@ -53,14 +53,12 @@
 		},
 	},
 	drumrows: {
-		"0": { order: 0, buffer: "0", gain: 1, pan: 0, toggle: false },
-		"1": { order: 1, buffer: "1", gain: 1, pan: 0, toggle: true },
-		"2": { order: 2, buffer: "2", gain: 1, pan: 0, toggle: true },
-		"3": { order: 3, buffer: "3", gain: 1, pan: 0, toggle: true },
+		"0": { order: 0, pattern: "2", gain: 1, pan: 0, toggle: true },
+		"1": { order: 1, pattern: "3", gain: 1, pan: 0, toggle: true },
 	},
 	drums: {
 		"0": {
-			"0": { row: "3", when: 0, gain: 1, pan: 0, lowpass: 0, highpass: 0, ... },
+			"0": { row: "0", when: 0, gain: 1, pan: 0, lowpass: 0, highpass: 0, ... },
 			"1": { row: "1", when: 0, gain: 1, pan: 0, lowpass: 0, highpass: 0, ... },
 			"2": { row: "0", when: 0, gain: 1, pan: 0, lowpass: 0, highpass: 0, ... },
 		},
