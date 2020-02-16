@@ -3,7 +3,6 @@ _**bold** = audio feature_
 ------------------------------------------------------------------------
 
 ### Future
-* **Step sequencer: a drum loop editor.**
 * **Automation: create a new pattern type.**
 * Mixer: a button per effect on each channel.
 * Tracks: tracks reorderable.
@@ -15,7 +14,10 @@ _**bold** = audio feature_
 
 ------------------------------------------------------------------------
 
-### [0.27.1 (current version)](https://gridsound.com/daw/)
+### [0.28.0 (current version)](https://gridsound.com/daw/)
+* **Step sequencer: a drum loop editor.**
+
+### [0.27.1](https://gridsound.com/daw/0.27.1)
 * **Synth: review the oscillators Detune.**
 * Add a second oscillator (-24detune) on the default synth.
 * Windows: the windows can't be shrank too much anymore.
