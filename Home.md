@@ -4,7 +4,7 @@ The *DAW* (Digital Audio Workstation) is usable at [**gridsound.com/daw**](https
 
 ## Audio/UI components
 
-* [github.com/gridsound/**gs-webaudio-library**](https://github.com/gridsound/gs-webaudio-library)  
+* [github.com/gridsound/**gs-wa-components**](https://github.com/gridsound/gs-wa-components)  
 This is some Web Audio reusable code used by the *GridSound*'s DAW. There are a generic callback scheduler. An encapsulation around AudioBuffer, etc.
 
 * [github.com/gridsound/**gs-ui-components**](https://github.com/gridsound/gs-ui-components)  
