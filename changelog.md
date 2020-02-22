@@ -3,7 +3,12 @@ _**bold** = audio feature_
 ------------------------------------------------------------------------
 
 ### Future
+* **Drumloop: a gain slider on each row.**
+* **Drumloop: a pitch slider on each row.**
+* **Drumloop: a stop button on each drum to stop all the previous drums on the same row.**
 * **Automation: create a new pattern type.**
+* Drumloop: display the buffer's wave on each rows.
+* Drumloop: display all the started drums playing with a bar on the waves.
 * Mixer: a button per effect on each channel.
 * Tracks: tracks reorderable.
 * Synths: synths reorderable.
@@ -15,7 +20,7 @@ _**bold** = audio feature_
 ------------------------------------------------------------------------
 
 ### [0.28.0 (current version)](https://gridsound.com/daw/)
-* **Step sequencer: a drum loop editor.**
+* **Drumloop: a really basic drum loop editor.**
 
 ### [0.27.1](https://gridsound.com/daw/0.27.1)
 * **Synth: review the oscillators Detune.**
