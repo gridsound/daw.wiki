@@ -7,8 +7,6 @@ _**bold** = audio feature_
 * **Drumloop: a pitch slider on each row.**
 * **Drumloop: a stop button on each drum to stop all the previous drums on the same row.**
 * **Automation: create a new pattern type.**
-* Drumloop: display the buffer's wave on each rows.
-* Drumloop: display all the started drums playing with a bar on the waves.
 * Mixer: a button per effect on each channel.
 * Tracks: tracks reorderable.
 * Synths: synths reorderable.
@@ -20,10 +18,15 @@ _**bold** = audio feature_
 
 ------------------------------------------------------------------------
 
-### [0.28.0 (current version)](https://gridsound.com/daw/)
+### [0.28.1 (current version)](https://gridsound.com/daw/)
+* Drumloop: display the buffer's wave on each rows.
+* Drumloop: display all the started drums playing with cursors on the waves.
+* Drumloop: left/right click on drumrows will start/stop their buffers.
+
+#### [0.28.0](https://gridsound.com/daw/0.28.0)
 * **Drumloop: a really basic drum loop editor.**
 
-### [0.27.1](https://gridsound.com/daw/0.27.1)
+#### [0.27.1](https://gridsound.com/daw/0.27.1)
 * **Synth: review the oscillators Detune.**
 * Add a second oscillator (-24detune) on the default synth.
 * Windows: the windows can't be shrank too much anymore.
