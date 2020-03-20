@@ -9,7 +9,7 @@ _**bold** = audio feature_
 * **Automation: create a new pattern type.**
 * Mixer: a button per effect on each channel.
 * Tracks: reorderable tracks.
-* Synths: synths reorderable.
+* Synths: reorderable synths.
 * Pianoroll: a visual help to write nice Major/minor chords.
 * Windows: an equivalent to `Alt+Tab`.
 * Controls: a play button on the main grid and the pianoroll.
