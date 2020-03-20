@@ -8,7 +8,7 @@ _**bold** = audio feature_
 * **Drumloop: a stop button on each drum to stop all the previous drums on the same row.**
 * **Automation: create a new pattern type.**
 * Mixer: a button per effect on each channel.
-* Tracks: tracks reorderable.
+* Tracks: reorderable tracks.
 * Synths: synths reorderable.
 * Pianoroll: a visual help to write nice Major/minor chords.
 * Windows: an equivalent to `Alt+Tab`.
