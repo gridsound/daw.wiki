@@ -12,14 +12,17 @@ _**bold** = audio feature_
 * Synths: synths reorderable.
 * Pianoroll: a visual help to write nice Major/minor chords.
 * Windows: an equivalent to `Alt+Tab`.
-* Windows: magnetism.
 * Controls: a play button on the main grid and the pianoroll.
 * Controls: the grids should be able to follow the currentTime.
 * Controls: fix how the focus works between the keys, drums and the composition.
 
 ------------------------------------------------------------------------
 
-### [0.28.1 (current version)](https://gridsound.com/daw/)
+### [0.28.2 (current version)](https://gridsound.com/daw/)
+* Composition: fix a bug related to `drums` blocks' scheduler.
+* Windows: magnetism, the windows will naturally stick or align themselve with the others.
+
+#### [0.28.1](https://gridsound.com/daw/0.28.1)
 * Drumloop: display the buffer's wave on each rows.
 * Drumloop: display all the started drums playing with cursors on the waves.
 * Drumloop: left/right click on drumrows will start/stop their buffers.
