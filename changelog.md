@@ -20,7 +20,7 @@ _**bold** = audio feature_
 
 ### [0.28.2 (current version)](https://gridsound.com/daw/)
 * Composition: fix a bug related to `drums` blocks' scheduler.
-* Windows: magnetism, the windows will naturally stick or align themselve with the others.
+* Windows: magnetism, each window will naturally stick or align itself with the others.
 
 #### [0.28.1](https://gridsound.com/daw/0.28.1)
 * Drumloop: display the buffer's wave on each rows.
