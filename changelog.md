@@ -17,8 +17,12 @@ _**bold** = audio feature_
 * Controls: fix how the focus works between the keys, drums and the composition.
 
 ------------------------------------------------------------------------
+### [0.28.3 (current version)](https://gridsound.com/daw/)
+* version: able to reload all the old version of gridsound.
+* TimeSignature: fix undo bug.
+* Windows: reduce the size of the title bar of each windows.
 
-### [0.28.2 (current version)](https://gridsound.com/daw/)
+#### [0.28.2](https://gridsound.com/daw/old/0.28.2)
 * Composition: fix a bug related to `drums` blocks' scheduler.
 * Windows: magnetism, each window will naturally stick or align itself with the others.
 
