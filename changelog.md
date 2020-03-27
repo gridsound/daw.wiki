@@ -22,63 +22,63 @@ _**bold** = audio feature_
 * Composition: fix a bug related to `drums` blocks' scheduler.
 * Windows: magnetism, each window will naturally stick or align itself with the others.
 
-#### [0.28.1](https://gridsound.com/daw/0.28.1)
+#### [0.28.1](https://gridsound.com/daw/old/0.28.1)
 * Drumloop: display the buffer's wave on each rows.
 * Drumloop: display all the started drums playing with cursors on the waves.
 * Drumloop: left/right click on drumrows will start/stop their buffers.
 
-#### [0.28.0](https://gridsound.com/daw/0.28.0)
+#### [0.28.0](https://gridsound.com/daw/old/0.28.0)
 * **Drumloop: a really basic drum loop editor.**
 
-#### [0.27.1](https://gridsound.com/daw/0.27.1)
+#### [0.27.1](https://gridsound.com/daw/old/0.27.1)
 * **Synth: review the oscillators Detune.**
 * Add a second oscillator (-24detune) on the default synth.
 * Windows: the windows can't be shrank too much anymore.
 
-#### [0.26.3](https://gridsound.com/daw/0.26.3)
+#### [0.26.3](https://gridsound.com/daw/old/0.26.3)
 * 6 bug fixes.
 * Better drawing algorythm for the spectrums.
 
-#### [0.26.0](https://gridsound.com/daw/0.26.0)
+#### [0.26.0](https://gridsound.com/daw/old/0.26.0)
 * **Synth: add an LFO based on gain.**
 * Add a pattern into the main grid by default.
 
-#### [0.25.4](https://gridsound.com/daw/0.25.4)
+#### [0.25.4](https://gridsound.com/daw/old/0.25.4)
 * Effects: a new Fx window.
 * **Fx: a new Filter effect.**
 * Settings: a new settings popup to set the UI refresh rate (fps) and toggle how the windows moves (direct or with a shadow).
 
-#### [0.24.1](https://gridsound.com/daw/0.24.1)
+#### [0.24.1](https://gridsound.com/daw/old/0.24.1)
 * Mixer: the channels are now reorderable.
 * Patterns: the patterns are now reorderable.
 * Synthesizer: the oscillators are now reorderable.
 
-#### [0.24.0](https://gridsound.com/daw/0.24.0)
+#### [0.24.0](https://gridsound.com/daw/old/0.24.0)
 * **Samples: ability to drop and use WAV files directly in the main grid.**
 
-#### [0.23.1](https://gridsound.com/daw/0.23.1)
+#### [0.23.1](https://gridsound.com/daw/old/0.23.1)
 * **Pianoroll: an attack and a release can be set on each key.**
 
-#### [0.22.0](https://gridsound.com/daw/0.22.0)
+#### [0.22.0](https://gridsound.com/daw/old/0.22.0)
 * **Pianoroll: each key has a low/highpass values like gain and pan.**
 * Pianoroll: the multi-slider area has been improved.
 
-#### [0.21.0](https://gridsound.com/daw/0.21.0)
+#### [0.21.0](https://gridsound.com/daw/old/0.21.0)
 * Windows: all the panels are now splitted in multiple windows, this leads to better performances.
 
-#### [0.20.3](https://gridsound.com/daw/0.20.3)
+#### [0.20.3](https://gridsound.com/daw/old/0.20.3)
 * Design: buttons and icons has been review.
 * Clock: the clock has now a button to swap its display.
 * Performance: review the analysers and the clock to increase the FPS.
 
-#### [0.20.1](https://gridsound.com/daw/0.20.1)
+#### [0.20.1](https://gridsound.com/daw/old/0.20.1)
 * Synthesizer: review its design.
 * Offline: the offline is fixed.
 
 #### 0.20.0
 * **Mixer: a basic mixer (without any effects for the moment).**
 
-#### [0.19.2](https://gridsound.com/daw/0.19.2)
+#### [0.19.2](https://gridsound.com/daw/old/0.19.2)
 * Cloud: possibility to drag n drop compositions from the cloud to the local and vice versa.
 * Design: use fancy fonts (*Montserrat* and *Unica One* (for numbers)).
 
