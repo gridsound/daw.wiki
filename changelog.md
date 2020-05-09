@@ -17,10 +17,11 @@ _**bold** = audio feature_
 * Controls: fix how the focus works between the keys, drums and the composition.
 
 ------------------------------------------------------------------------
-### [0.28.4 (current version)](https://gridsound.com/daw/)
+### [0.28.5 (current version)](https://gridsound.com/daw/)
 * TimeSignature: changing the time signature will update the composition and patterns' duration accordingly.
 * Synth: fix the LFO background when the time signature changes.
 * Drums: fix the time slider when the drums was selected.
+* Reopening the current composition will discard correctly the unsaved changed.
 
 #### [0.28.3](https://gridsound.com/daw/old/0.28.3)
 * version: able to reload all the old version of gridsound.
