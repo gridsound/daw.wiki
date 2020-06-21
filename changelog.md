@@ -3,9 +3,8 @@ _**bold** = audio feature_
 ------------------------------------------------------------------------
 
 ### Future
-* **Drumloop: a gain slider on each row.**
-* **Drumloop: a pitch slider on each row.**
-* **Drumloop: a stop button on each drum to stop all the previous drums on the same row.**
+* **Drums: a gain slider on each row.**
+* **Drums: a pitch slider on each row.**
 * **Automation: create a new pattern type.**
 * Mixer: a button per effect on each channel.
 * Tracks: reorderable tracks.
@@ -17,7 +16,10 @@ _**bold** = audio feature_
 * Controls: fix how the focus works between the keys, drums and the composition.
 
 ------------------------------------------------------------------------
-### [0.28.6 (current version)](https://gridsound.com/daw/)
+### [0.29.0 (current version)](https://gridsound.com/daw/)
+* **Drums: introduce the *drumcut*, a stop button on each drum to stop all the previous drums on the same row.**
+
+#### [0.28.6](https://gridsound.com/daw/old/0.28.6)
 * TimeSignature: changing the time signature will update the composition and patterns' duration accordingly.
 * Synth: fix the LFO background when the time signature changes.
 * Drums: fix the time slider when the drums was selected.
@@ -34,12 +36,12 @@ _**bold** = audio feature_
 * Windows: magnetism, each window will naturally stick or align itself with the others.
 
 #### [0.28.1](https://gridsound.com/daw/old/0.28.1)
-* Drumloop: display the buffer's wave on each rows.
-* Drumloop: display all the started drums playing with cursors on the waves.
-* Drumloop: left/right click on drumrows will start/stop their buffers.
+* Drums: display the buffer's wave on each rows.
+* Drums: display all the started drums playing with cursors on the waves.
+* Drums: left/right click on drumrows will start/stop their buffers.
 
 #### [0.28.0](https://gridsound.com/daw/old/0.28.0)
-* **Drumloop: a really basic drum loop editor.**
+* **Drums: a really basic drum loop editor.**
 
 #### [0.27.1](https://gridsound.com/daw/old/0.27.1)
 * **Synth: review the oscillators Detune.**
