@@ -15,7 +15,7 @@ _**bold** = audio feature_
 
 ------------------------------------------------------------------------
 ### [0.30.0 (current version)](https://gridsound.com/daw/)
-* **Drums: a gain and a pitch slider on each row.**
+* **Drums: a gain and a pitch slider on each row. [tweet](https://twitter.com/gridsound/status/1276386856393936896)**
 
 #### [0.29.0](https://gridsound.com/daw/old/0.29.0)
 * **Drums: introduce the *drumcut*, a stop button on each drum to stop all the previous drums on the same row.**
