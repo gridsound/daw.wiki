@@ -3,8 +3,6 @@ _**bold** = audio feature_
 ------------------------------------------------------------------------
 
 ### Future
-* **Drums: a gain slider on each row.**
-* **Drums: a pitch slider on each row.**
 * **Automation: create a new pattern type.**
 * Mixer: a button per effect on each channel.
 * Tracks: reorderable tracks.
@@ -16,7 +14,10 @@ _**bold** = audio feature_
 * Controls: fix how the focus works between the keys, drums and the composition.
 
 ------------------------------------------------------------------------
-### [0.29.0 (current version)](https://gridsound.com/daw/)
+### [0.30.0 (current version)](https://gridsound.com/daw/)
+* **Drums: a gain and a pitch slider on each row.**
+
+#### [0.29.0](https://gridsound.com/daw/old/0.29.0)
 * **Drums: introduce the *drumcut*, a stop button on each drum to stop all the previous drums on the same row.**
 
 #### [0.28.6](https://gridsound.com/daw/old/0.28.6)
