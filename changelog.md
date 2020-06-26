@@ -45,7 +45,7 @@ _**bold** = audio feature_
 * **Drums: a really basic drum loop editor.** **[[tweet](https://twitter.com/gridsound/status/1229172572773928963)]**
 
 #### [0.27.1](https://gridsound.com/daw/old/0.27.1)
-* **Synth: review the oscillators Detune.**
+* **Synth: review the oscillators Detune.** **[[tweet](https://twitter.com/gridsound/status/1201314327250247681)]**
 * Add a second oscillator (-24detune) on the default synth.
 * Windows: the windows can't be shrank too much anymore.
 
