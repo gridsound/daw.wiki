@@ -42,7 +42,7 @@ _**bold** = audio feature_
 * Drums: left/right click on drumrows will start/stop their buffers. [**tweet**](https://twitter.com/gridsound/status/1236022176211521536)
 
 #### [0.28.0](https://gridsound.com/daw/old/0.28.0)
-* **Drums: a really basic drum loop editor.**
+* **Drums: a really basic drum loop editor.** [**tweet**](https://twitter.com/gridsound/status/1229172572773928963)
 
 #### [0.27.1](https://gridsound.com/daw/old/0.27.1)
 * **Synth: review the oscillators Detune.**
