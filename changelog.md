@@ -15,10 +15,10 @@ _**bold** = audio feature_
 
 ------------------------------------------------------------------------
 ### [0.30.0 (current version)](https://gridsound.com/daw/)
-* **Drums: a gain and a pitch slider on each row. [tweet](https://twitter.com/gridsound/status/1276386856393936896)**
+* **Drums: a gain and a pitch slider on each row.** [**tweet**](https://twitter.com/gridsound/status/1276386856393936896)
 
 #### [0.29.0](https://gridsound.com/daw/old/0.29.0)
-* **Drums: introduce the *drumcut*, a stop button on each drum to stop all the previous drums on the same row. [tweet](https://twitter.com/gridsound/status/1274876948318171136)**
+* **Drums: introduce the *drumcut*, a stop button on each drum to stop all the previous drums on the same row.** [**tweet**](https://twitter.com/gridsound/status/1274876948318171136)
 
 #### [0.28.6](https://gridsound.com/daw/old/0.28.6)
 * TimeSignature: changing the time signature will update the composition and patterns' duration accordingly.
@@ -39,7 +39,7 @@ _**bold** = audio feature_
 #### [0.28.1](https://gridsound.com/daw/old/0.28.1)
 * Drums: display the buffer's wave on each rows.
 * Drums: display all the started drums playing with cursors on the waves.
-* Drums: left/right click on drumrows will start/stop their buffers.
+* Drums: left/right click on drumrows will start/stop their buffers. [**tweet**](https://twitter.com/gridsound/status/1236022176211521536)
 
 #### [0.28.0](https://gridsound.com/daw/old/0.28.0)
 * **Drums: a really basic drum loop editor.**
