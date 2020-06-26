@@ -54,7 +54,7 @@ _**bold** = audio feature_
 * Better drawing algorythm for the spectrums.
 
 #### [0.26.0](https://gridsound.com/daw/old/0.26.0)
-* **Synth: add an LFO based on gain.**
+* **Synth: add an LFO based on gain.** **[[tweet](https://twitter.com/gridsound/status/1196134786965921798)]**
 * Add a pattern into the main grid by default.
 
 #### [0.25.4](https://gridsound.com/daw/old/0.25.4)
