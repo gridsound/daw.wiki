@@ -14,7 +14,11 @@ _**bold** = audio feature_
 * Controls: fix how the focus works between the keys, drums and the composition.
 
 ------------------------------------------------------------------------
-### [0.30.0 (current version)](https://gridsound.com/daw/)
+### [0.31.0 (current version)](https://gridsound.com/daw/)
+* **Synth: LFO, handle negative amplitude.**
+* Effects: fix, do not crash when we want to use two effects in the same channel.
+
+#### [0.30.0](https://gridsound.com/daw/old/0.30.0)
 * **Drums: a gain and a pitch slider on each row.** **[[tweet](https://twitter.com/gridsound/status/1276386856393936896)]**
 
 #### [0.29.0](https://gridsound.com/daw/old/0.29.0)
