@@ -15,7 +15,7 @@ _**bold** = audio feature_
 
 ------------------------------------------------------------------------
 ### [0.31.0 (current version)](https://gridsound.com/daw/)
-* **Synth: LFO, handle negative amplitude.**
+* **Synth: LFO, handle negative amplitude.** **[[tweet](https://twitter.com/gridsound/status/1282729980825395200)]**
 * Effects: fix, do not crash when we want to use two effects in the same channel.
 
 #### [0.30.0](https://gridsound.com/daw/old/0.30.0)
