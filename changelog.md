@@ -3,6 +3,7 @@ _**bold** = audio feature_
 ------------------------------------------------------------------------
 
 ### Future
+* **Drums: a gain/pan/detune attribute for each drum.**
 * **Automation: create a new pattern type.**
 * Mixer: a button per effect on each channel.
 * Tracks: reorderable tracks.
