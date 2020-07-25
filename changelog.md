@@ -4,6 +4,7 @@ _**bold** = audio feature_
 
 ### Future
 * **Drums: a gain/pan/detune attribute for each drum.**
+* **Drums: a pan slider for each row.**
 * **Automation: create a new pattern type.**
 * Mixer: a button per effect on each channel.
 * Tracks: reorderable tracks.
@@ -20,7 +21,7 @@ _**bold** = audio feature_
 * Effects: fix, do not crash when we want to use two effects in the same channel.
 
 #### [0.30.0](https://gridsound.com/daw/old/0.30.0)
-* **Drums: a gain and a pitch slider on each row.** **[[tweet](https://twitter.com/gridsound/status/1276386856393936896)]**
+* **Drums: a gain and a pitch slider for each row.** **[[tweet](https://twitter.com/gridsound/status/1276386856393936896)]**
 
 #### [0.29.0](https://gridsound.com/daw/old/0.29.0)
 * **Drums: introduce the *drumcut*, a stop button on each drum to stop all the previous drums on the same row.** **[[tweet](https://twitter.com/gridsound/status/1274876948318171136)]**
