@@ -5,3 +5,8 @@ Check out the [**pianoroll's help page**](https://github.com/gridsound/daw/wiki/
 There are two videos made by [_Sound Design & Tools_](https://youtube.com/qubodup) that might help you understand how GridSound works :
 [**video1**](https://www.youtube.com/watch?v=yiwJ3MHJetM),
 [**video2**](https://www.youtube.com/watch?v=Kj_akoNj0uo).
+
+---
+
+###### Drums' blueprint [HD](https://gridsound.com/arts/gs-drums-schema-hd.png)
+[![drums' blueprint](https://gridsound.com/arts/gs-drums-schema.png)](https://gridsound.com/arts/gs-drums-schema.png)
