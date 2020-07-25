@@ -3,8 +3,6 @@ _**bold** = audio feature_
 ------------------------------------------------------------------------
 
 ### Future
-* **Drums: a gain/pan/detune attribute for each drum.**
-* **Drums: a pan slider for each row.**
 * **Automation: create a new pattern type.**
 * Mixer: a button per effect on each channel.
 * Tracks: reorderable tracks.
@@ -16,6 +14,10 @@ _**bold** = audio feature_
 * Controls: fix how the focus works between the keys, drums and the composition.
 
 ------------------------------------------------------------------------
+### [0.32.0 (current version)](https://gridsound.com/daw/)
+* **Drums: a pan slider for each row.**
+* **Drums: a gain/pan/detune attribute for each drum.**
+
 ### [0.31.0 (current version)](https://gridsound.com/daw/)
 * **Synth: LFO, handle negative amplitude.** **[[tweet](https://twitter.com/gridsound/status/1282729980825395200)]**
 * Effects: fix, do not crash when we want to use two effects in the same channel.
