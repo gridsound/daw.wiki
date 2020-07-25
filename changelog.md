@@ -18,7 +18,7 @@ _**bold** = audio feature_
 * **Drums: a pan slider for each row.**
 * **Drums: a gain/pan/detune attribute for each drum.**
 
-### [0.31.0 (current version)](https://gridsound.com/daw/)
+#### [0.31.0](https://gridsound.com/daw/old/0.31.0)
 * **Synth: LFO, handle negative amplitude.** **[[tweet](https://twitter.com/gridsound/status/1282729980825395200)]**
 * Effects: fix, do not crash when we want to use two effects in the same channel.
 
