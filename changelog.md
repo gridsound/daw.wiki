@@ -3,6 +3,8 @@ _**bold** = audio feature_
 ------------------------------------------------------------------------
 
 ### Future
+* **Synth: add a gain AHDSR envelop.**
+* **Synth: add a pitch AHDSR envelop.**
 * **Automation: create a new pattern type.**
 * Mixer: a button per effect on each channel.
 * Tracks: reorderable tracks.
