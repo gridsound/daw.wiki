@@ -18,7 +18,7 @@ _**bold** = audio feature_
 ------------------------------------------------------------------------
 ### [0.32.0 (current version)](https://gridsound.com/daw/)
 * **Drums: a pan slider for each row.**
-* **Drums: a gain/pan/detune attribute for each drum.**
+* **Drums: a gain/pan/detune attribute for each drum.** **[[tweet](https://twitter.com/gridsound/status/1287157790130212866)]**
 
 #### [0.31.0](https://gridsound.com/daw/old/0.31.0)
 * **Synth: LFO, handle negative amplitude.** **[[tweet](https://twitter.com/gridsound/status/1282729980825395200)]**
