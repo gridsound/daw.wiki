@@ -56,9 +56,9 @@
 	},
 	drums: {
 		"0": {
-			"0": { row: "0", when: 0, gain: 1, pan: 0, lowpass: 0, highpass: 0, ... },
-			"1": { row: "1", when: 0, gain: 1, pan: 0, lowpass: 0, highpass: 0, ... },
-			"2": { row: "0", when: 0, gain: 1, pan: 0, lowpass: 0, highpass: 0, ... },
+			"0": { row: "0", when: 0, gain: 1, pan: 0, detune: 0 },
+			"1": { row: "1", when: 0, gain: 1, pan: 0, detune: 0 },
+			"2": { row: "0", when: 0, gain: 1, pan: 0, detune: 0 },
 		},
 	},
 	keys: {
