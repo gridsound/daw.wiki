@@ -51,8 +51,8 @@
 		},
 	},
 	drumrows: {
-		"0": { order: 0, pattern: "2", detune: 0, gain: 1, toggle: true },
-		"1": { order: 1, pattern: "3", detune: -12, gain: 1, toggle: true },
+		"0": { order: 0, pattern: "2", gain: 1, pan: 0, detune: 0, toggle: true },
+		"1": { order: 1, pattern: "3", gain: 1, pan: 0, detune: 0, toggle: true },
 	},
 	drums: {
 		"0": {
