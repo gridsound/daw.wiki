@@ -13,3 +13,5 @@ There are two videos made by [_Sound Design & Tools_](https://youtube.com/qubodu
 
 ###### Drums' blueprint [HD](https://gridsound.com/arts/gs-drums-schema-hd.png)
 [![drums' blueprint](https://gridsound.com/arts/gs-drums-schema.png)](https://gridsound.com/arts/gs-drums-schema.png)
+
+Those draws are made with [excalidraw.com](https://excalidraw.com/).
