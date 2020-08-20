@@ -8,5 +8,8 @@ There are two videos made by [_Sound Design & Tools_](https://youtube.com/qubodu
 
 ---
 
+###### Synth' blueprint [HD](https://gridsound.com/arts/gs-synth-schema-hd.png)
+[![synth' blueprint](https://gridsound.com/arts/gs-synth-schema.png)](https://gridsound.com/arts/gs-synth-schema.png)
+
 ###### Drums' blueprint [HD](https://gridsound.com/arts/gs-drums-schema-hd.png)
 [![drums' blueprint](https://gridsound.com/arts/gs-drums-schema.png)](https://gridsound.com/arts/gs-drums-schema.png)
