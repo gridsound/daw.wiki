@@ -6,6 +6,7 @@ _**bold** = audio feature_
 * **Synth: add a gain AHDSR envelop.**
 * **Synth: add a pitch AHDSR envelop.**
 * **Automation: create a new pattern type.**
+* Performance: review entirely how the windows' scroll works, this will increase the fluidity of the entire app.
 * Mixer: a button per effect on each channel.
 * Tracks: reorderable tracks.
 * Synths: reorderable synths.
