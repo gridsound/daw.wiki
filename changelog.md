@@ -17,10 +17,15 @@ _**bold** = audio feature_
 * Controls: fix how the focus works between the keys, drums and the composition.
 
 ------------------------------------------------------------------------
-### [0.32.4 (current version)](https://gridsound.com/daw/)
-* Performance: an important optimization on the Drums, Piano and Composition windows, there is now only one scrolling area on each window, no more scroll-linked elements.
+### [0.32.5 (current version)](https://gridsound.com/daw/)
+* fix: [#63](https://github.com/gridsound/daw/issues/63), some bugs related to the drumrows were still there since the rewrite of the 0.32.3 version.
+
+#### 0.32.4
 * Time numbering: the timelines and the clock are now counting the measures instead of the beats. **[[tweet](https://twitter.com/gridsound/status/1334602224639598592)]**
 * Time numbering: it's now possible, in the settings to makes the measures start counting from 0 instead of 1. **[[tweet](https://twitter.com/gridsound/status/1334603255574384646)]**
+
+#### 0.32.3
+* Performance: an important optimization on the Drums, Piano and Composition windows, there is now only one scrolling area on each window, no more scroll-linked elements.
 
 #### [0.32.0](https://gridsound.com/daw/old/0.32.0)
 * **Drums: a pan slider for each row.**
