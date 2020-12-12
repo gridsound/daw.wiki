@@ -18,7 +18,7 @@ _**bold** = audio feature_
 
 ------------------------------------------------------------------------
 ### [0.32.5 (current version)](https://gridsound.com/daw/)
-* fix: [#63](https://github.com/gridsound/daw/issues/63), some bugs related to the drumrows were still there since the rewrite of the 0.32.3 version.
+* fix: [#63](https://github.com/gridsound/daw/issues/63), some bugs related to the drumrows were still there since the rewrite of the 0.32.2 version.
 
 #### 0.32.4
 * Time numbering: the timelines and the clock are now counting the measures instead of the beats. **[[tweet](https://twitter.com/gridsound/status/1334602224639598592)]**
