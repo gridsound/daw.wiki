@@ -17,9 +17,10 @@ _**bold** = audio feature_
 * Controls: fix how the focus works between the keys, drums and the composition.
 
 ------------------------------------------------------------------------
-### [0.32.6 (current version)](https://gridsound.com/daw/)
+### [0.32.7 (current version)](https://gridsound.com/daw/)
 * fix: Muted tracks and muted channels were not reloading well.
 * fix: [#63](https://github.com/gridsound/daw/issues/63), some bugs related to the drumrows were still there since the rewrite of the 0.32.2 version.
+* Controls: a new button next to play/stop to restart the audio engine.
 
 #### 0.32.4
 * Time numbering: the timelines and the clock are now counting the measures instead of the beats. **[[tweet](https://twitter.com/gridsound/status/1334602224639598592)]**
