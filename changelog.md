@@ -16,7 +16,10 @@ _**bold** = audio feature_
 * Controls: fix how the focus works between the keys, drums and the composition.
 
 ------------------------------------------------------------------------
-### [0.32.7 (current version)](https://gridsound.com/daw/)
+### [0.33.0 (current version)](https://gridsound.com/daw/)
+* **Pianoroll: each key can have a special LFO speed and amplitude.**
+
+#### 0.32.7
 * fix: Muted tracks and muted channels were not reloading well.
 * fix: [#63](https://github.com/gridsound/daw/issues/63), some bugs related to the drumrows were still there since the rewrite of the 0.32.2 version.
 * Controls: a new button next to play/stop to restart the audio engine.
