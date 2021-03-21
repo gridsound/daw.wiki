@@ -1,6 +1,6 @@
 Here you have access to all the previous version of the app, if one day, one of your composition doesn't work anymore due to an update, then you could reload it back in the older versions.
 
-[**`0.33.0`** current version](https://gridsound.com/daw)  
+[**`0.33.1`** current version](https://gridsound.com/daw)
 [`0.32.7`](https://gridsound.com/daw/old/0.32.7)  
 [`0.32.0`](https://gridsound.com/daw/old/0.32.0)  
 [`0.31.0`](https://gridsound.com/daw/old/0.31.0)  
