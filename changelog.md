@@ -22,7 +22,7 @@ _**bold** = audio feature_
 #### 0.33.0
 * **Pianoroll: each key can have a special LFO speed and amplitude.**
 
-#### 0.32.7
+#### [0.32.7](https://gridsound.com/daw/old/0.32.7)
 * fix: Muted tracks and muted channels were not reloading well.
 * fix: [#63](https://github.com/gridsound/daw/issues/63), some bugs related to the drumrows were still there since the rewrite of the 0.32.2 version.
 * Controls: a new button next to play/stop to restart the audio engine.
