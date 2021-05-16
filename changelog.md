@@ -18,6 +18,7 @@ _**bold** = audio feature_
 ------------------------------------------------------------------------
 ### [0.34.0 (current version)](https://gridsound.com/daw/)
 * **Synth: add a gain envelop (AHDSR).**
+* Settings: we can now change the audioContext's sampleRate for live feedback.
 
 #### [0.33.1](https://gridsound.com/daw/old/0.33.1)
 * **Pianoroll: each key can have a special LFO speed and amplitude.**
