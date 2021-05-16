@@ -3,8 +3,8 @@ _**bold** = audio feature_
 ------------------------------------------------------------------------
 
 ### Future
-* **Synth: add a gain AHDSR envelop.**
-* **Synth: add a pitch AHDSR envelop.**
+* **Synth: add a pitch AHDSR.**
+* **Synth: add a pitch LFO.**
 * **Automation: create a new pattern type.**
 * Mixer: a button per effect on each channel.
 * Tracks: reorderable tracks.
@@ -16,10 +16,10 @@ _**bold** = audio feature_
 * Controls: fix how the focus works between the keys, drums and the composition.
 
 ------------------------------------------------------------------------
-### [0.33.1 (current version)](https://gridsound.com/daw/)
-* **Pianoroll: fix, lfo amp direction (a bug due to the 0.33.0 changes).**
+### [0.34.0 (current version)](https://gridsound.com/daw/)
+* **Synth: add a gain envelop (AHDSR).**
 
-#### 0.33.0
+#### [0.33.1](https://gridsound.com/daw/old/0.33.1)
 * **Pianoroll: each key can have a special LFO speed and amplitude.**
 
 #### [0.32.7](https://gridsound.com/daw/old/0.32.7)
