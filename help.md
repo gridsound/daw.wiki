@@ -9,7 +9,9 @@ There are two videos made by [_Sound Design & Tools_](https://youtube.com/qubodu
 ---
 
 ##### Solfège
-###### Musical scales https://gist.github.com/mr21/41c3402f9b575f2f86631566443167d3
+###### Musical scales
+- Wikipedia https://en.wikipedia.org/wiki/Scale_(music)
+- Cheatsheet https://gist.github.com/mr21/41c3402f9b575f2f86631566443167d3
 
 ---
 
