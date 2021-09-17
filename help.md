@@ -8,14 +8,15 @@ There are two videos made by [_Sound Design & Tools_](https://youtube.com/qubodu
 
 ---
 
+###### Solfège
 Musical scales https://gist.github.com/mr21/41c3402f9b575f2f86631566443167d3
 
 ---
 
-###### Synth' blueprint [HD](https://gridsound.com/arts/gs-synth-schema-hd.png)
+###### GridSound's synth interface ([HD](https://gridsound.com/arts/gs-synth-schema-hd.png))
 [![synth' blueprint](https://gridsound.com/arts/gs-synth-schema.png)](https://gridsound.com/arts/gs-synth-schema.png)
 
-###### Drums' blueprint [HD](https://gridsound.com/arts/gs-drums-schema-hd.png)
+###### GridSound's drums interface ([HD](https://gridsound.com/arts/gs-drums-schema-hd.png))
 [![drums' blueprint](https://gridsound.com/arts/gs-drums-schema.png)](https://gridsound.com/arts/gs-drums-schema.png)
 
 Those draws are made with [excalidraw.com](https://excalidraw.com/).
