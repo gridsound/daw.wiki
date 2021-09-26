@@ -3,6 +3,7 @@ _**bold** = audio feature_
 ------------------------------------------------------------------------
 
 ### Future
+* **Synth: add a fine pitch slider on the oscillators.**
 * **Synth: add a pitch AHDSR.**
 * **Synth: add a pitch LFO.**
 * **Automation: create a new pattern type.**
