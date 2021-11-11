@@ -7,6 +7,7 @@ _**bold** = audio feature_
 * **Synth: add a pitch AHDSR.**
 * **Synth: add a pitch LFO.**
 * **Automation: create a new pattern type.**
+* Patterns: the *drumcuts* are shown as a thin bar into the drums patterns' preview.
 * Mixer: a button per effect on each channel.
 * Tracks: reorderable tracks.
 * Synths: reorderable synths.
