@@ -16,7 +16,6 @@ _**bold** = audio feature_
 * Windows: an equivalent to `Alt+Tab`.
 * Controls: a play button on the main grid and the pianoroll.
 * Controls: the grids should be able to follow the currentTime.
-* Controls: fix how the focus works between the keys, drums and the composition.
 
 ------------------------------------------------------------------------
 #### 0.34.0
