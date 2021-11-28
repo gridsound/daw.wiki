@@ -19,7 +19,7 @@ _**bold** = audio feature_
 * Controls: fix how the focus works between the keys, drums and the composition.
 
 ------------------------------------------------------------------------
-#### [0.34.0 (current version)](https://gridsound.com/daw/)
+#### 0.34.0
 * **Synth: add a gain envelop (AHDSR).**
 * Settings: we can now change the audioContext's sampleRate for live feedback.
 
