@@ -18,7 +18,7 @@ _**bold** = audio feature_
 * Controls: the grids should be able to follow the currentTime.
 
 ------------------------------------------------------------------------
-#### 0.35.0
+#### [0.35.0](https://gridsound.com/daw)
 * **Patterns: the pattern buffers have now metadata attach to them like BPM. Then the loop samples can stay sync at any tempo.**
 
 #### 0.34.0
