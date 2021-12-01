@@ -18,6 +18,9 @@ _**bold** = audio feature_
 * Controls: the grids should be able to follow the currentTime.
 
 ------------------------------------------------------------------------
+#### 0.35.0
+* **Patterns: the pattern buffers have now metadata attach to them like BPM. Then the loop samples can stay sync at any tempo.**
+
 #### 0.34.0
 * **Synth: add a gain envelop (AHDSR).**
 * Settings: we can now change the audioContext's sampleRate for live feedback.
