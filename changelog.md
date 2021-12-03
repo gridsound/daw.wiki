@@ -20,6 +20,7 @@ _**bold** = audio feature_
 ------------------------------------------------------------------------
 #### [0.35.0](https://gridsound.com/daw)
 * **Patterns: the pattern buffers have now metadata attached to them like BPM. Then the loop samples can stay sync with any tempo.**
+* Fix: many fixes related to the pattern of type buffers when they do not have their data loaded yet, and about undoing a buffer deletion.
 
 #### 0.34.0
 * **Synth: add a gain envelop (AHDSR).**
