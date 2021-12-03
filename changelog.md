@@ -8,7 +8,6 @@ _**bold** = audio feature_
 * **Synth: add a pitch LFO.**
 * **Automation: create a new pattern type.**
 * **Export: possibility to export in others format than WAV.**
-* Patterns: the *drumcuts* are shown as a thin bar into the drums patterns' preview.
 * Mixer: a button per effect on each channel.
 * Tracks: reorderable tracks.
 * Synths: reorderable synths.
@@ -21,6 +20,7 @@ _**bold** = audio feature_
 #### [0.35.0](https://gridsound.com/daw)
 * **Patterns: the pattern buffers have now metadata attached to them like BPM. Then the loop samples can stay sync with any tempo.**
 * **BPM: the BPM can be more precise, e.g. 120.01 is now possible.**
+* Patterns: the *drumcuts* are shown as a thin bar into the drums patterns' preview.
 * Fix: many fixes related to the pattern of type buffers when they do not have their data loaded yet, and about undoing a buffer deletion.
 
 #### 0.34.0
