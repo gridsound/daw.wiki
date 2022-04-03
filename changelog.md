@@ -17,7 +17,13 @@ _**bold** = audio feature_
 * Controls: the grids should be able to follow the currentTime.
 
 ------------------------------------------------------------------------
-#### [0.35.0](https://gridsound.com/daw)
+#### [0.36.1](https://gridsound.com/daw)
+* Massive rewrite of the wrap of the DAW itself.
+
+#### [0.36.0](https://gridsound.com/daw/old/0.36.0)
+* **Slicer: introduce a new pattern type, the slices.**
+
+#### [0.35.0](https://gridsound.com/daw/old/0.35.0)
 * **Patterns: the pattern buffers have now metadata attached to them like BPM. Then the loop samples can stay sync with any tempo.**
 * **BPM: the BPM can be more precise, e.g. 120.01 is now possible.**
 * Patterns: the *drumcuts* are shown as a thin bar into the drums patterns' preview.
