@@ -17,7 +17,7 @@ _**bold** = audio feature_
 * Controls: the grids should be able to follow the currentTime.
 
 ------------------------------------------------------------------------
-#### [0.36.1](https://gridsound.com/daw)
+#### [0.36.2](https://gridsound.com/daw)
 * Massive rewrite of the wrap of the DAW itself.
 
 #### [0.36.0](https://gridsound.com/daw/old/0.36.0)
