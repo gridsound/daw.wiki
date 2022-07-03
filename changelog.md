@@ -17,7 +17,12 @@ _**bold** = audio feature_
 * Controls: the grids should be able to follow the currentTime.
 
 ------------------------------------------------------------------------
-#### [0.36.2](https://gridsound.com/daw)
+#### [0.36.3](https://gridsound.com/daw)
+* Fix: some fixes related to the currentTime and the focus between the windows.
+* Fix: the Slicer can now set a inner loop.
+* Windows: the blocks/patterns window is now a resizable panel on the left.
+
+#### [0.36.2](https://gridsound.com/daw/old/0.36.2)
 * Massive rewrite of the wrap of the DAW itself.
 
 #### [0.36.0](https://gridsound.com/daw/old/0.36.0)
