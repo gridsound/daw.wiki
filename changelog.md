@@ -18,7 +18,7 @@ _**bold** = audio feature_
 
 ------------------------------------------------------------------------
 #### [0.37.0](https://gridsound.com/daw)
-* **Add a new sample library.**
+* **Add a sample library (151 samples).**
 * Make the patterns in the left panel smaller.
 
 #### [0.36.3](https://gridsound.com/daw/old/0.36.3)
