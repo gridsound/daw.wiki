@@ -1,4 +1,4 @@
-[Home](https://github.com/gridsound/daw/wiki)  
+[**Home**](https://github.com/gridsound/daw/wiki)  
 
 [Help](https://github.com/gridsound/daw/wiki/help)  
 [Changelog](https://github.com/gridsound/daw/wiki/changelog)  
