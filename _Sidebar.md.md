@@ -5,7 +5,6 @@
 [Previous versions](https://github.com/gridsound/daw/wiki/versions)  
 
 Follow *GridSound* on the web
-  * [gridsound.com](https://gridsound.com)
   * [Twitter](https://twitter.com/gridsound)
   * [Discord](https://discord.gg/NUYxHAg)
   * [Facebook](https://www.facebook.com/gridsound)
