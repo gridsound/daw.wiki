@@ -1,6 +1,7 @@
 Hi, welcome on the help page of GridSound :)
 
 Check out the [**pianoroll's help page**](https://github.com/gridsound/daw/wiki/help-pianoroll).  
+Also the [**keyboard shortcuts page**](https://github.com/gridsound/daw/wiki/Keyboard-shortcuts).
 
 There are two videos made by [_Sound Design & Tools_](https://youtube.com/qubodup) that might help you understand how GridSound works :
 [**video1**](https://www.youtube.com/watch?v=yiwJ3MHJetM),
