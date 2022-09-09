@@ -3,7 +3,7 @@
 | Save the current composition                       | Ctrl / Alt + S                               |
 | Open a composition                                 | Ctrl / Alt + O                               |
 | Open a new composition                             | Alt + N                                      |
-| Play / pause the selected grid                     | Space                                        |
+| Play/pause the selected grid                       | Space                                        |
 | Undo the previous action                           | Ctrl / Alt + Z                               |
 | Redo the next action                               | Ctrl / Alt + Shift + Z                       |
 | Select all the blocks of the focused grid          | Ctrl / Alt + A                               |
