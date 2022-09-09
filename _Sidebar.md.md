@@ -1,6 +1,8 @@
 [**Home**](https://github.com/gridsound/daw/wiki)  
 
 [Help](https://github.com/gridsound/daw/wiki/help)  
+  * [Help pianoroll](https://github.com/gridsound/daw/wiki/help-pianoroll)  
+
 [Changelog](https://github.com/gridsound/daw/wiki/changelog)  
 [Previous versions](https://github.com/gridsound/daw/wiki/versions)  
 
