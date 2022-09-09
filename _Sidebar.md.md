@@ -6,6 +6,7 @@
 
 [**Help**](https://github.com/gridsound/daw/wiki/help)  
   * [Pianoroll](https://github.com/gridsound/daw/wiki/help-pianoroll)  
+  * [Keyboard shortcuts](https://github.com/gridsound/daw/wiki/Keyboard-shortcuts)  
 
 ---
 
