@@ -17,7 +17,11 @@ _**bold** = audio feature_
 * Controls: the grids should be able to follow the currentTime.
 
 ------------------------------------------------------------------------
-#### [0.37.1](https://gridsound.com/daw)
+#### [0.37.2](https://gridsound.com/daw)
+* Sample libraries: fix, after reloading a composition the samples was not loading again.
+* UI: make the daw's header (all the controller etc.) smaller.
+
+#### [0.37.1](https://gridsound.com/daw/old/0.37.1)
 * Patterns: dropped buffers will now appear on the library panel (in the "local" side).
 * UI: make the windows' header smaller.
 * UI: reduce the animation of the popups.
