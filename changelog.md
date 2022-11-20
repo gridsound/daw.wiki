@@ -1,22 +1,5 @@
 _**bold** = audio feature_
 
-------------------------------------------------------------------------
-
-### Future
-* **Synth: add a fine pitch slider on the oscillators.**
-* **Synth: add a pitch AHDSR.**
-* **Synth: add a pitch LFO.**
-* **Automation: create a new pattern type.**
-* **Export: possibility to export in others format than WAV.**
-* Mixer: a button per effect on each channel.
-* Tracks: reorderable tracks.
-* Synths: reorderable synths.
-* Pianoroll: a visual help to write nice Major/minor chords.
-* Windows: an equivalent to `Alt+Tab`.
-* Controls: a play button on the main grid and the pianoroll.
-* Controls: the grids should be able to follow the currentTime.
-
-------------------------------------------------------------------------
 #### [0.37.2](https://gridsound.com/daw)
 * Sample libraries: fix, after reloading a composition the samples was not loading again.
 * UI: make the daw's header (all the controller etc.) smaller.
