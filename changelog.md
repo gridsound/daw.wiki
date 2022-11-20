@@ -1,5 +1,8 @@
 _**bold** = audio feature_
 
+#### Next
+* **Effects: add the Delay effect.**
+
 #### [0.37.2](https://gridsound.com/daw)
 * Sample libraries: fix, after reloading a composition the samples was not loading again.
 * UI: make the daw's header (all the controller etc.) smaller.
@@ -101,8 +104,8 @@ _**bold** = audio feature_
 * Add a pattern into the main grid by default.
 
 #### [0.25.4](https://gridsound.com/daw/old/0.25.4)
-* Effects: a new Fx window.
-* **Fx: a new Filter effect.**
+* Effects: a new Fxs window.
+* **Effects: add the Filter effect.**
 * Settings: a new settings popup to set the UI refresh rate (fps) and toggle how the windows moves (direct or with a shadow).
 
 #### [0.24.1](https://gridsound.com/daw/old/0.24.1)
