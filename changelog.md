@@ -2,10 +2,13 @@ _**bold** = audio feature_
 
 -------------------------------------------------
 
-#### 0.38.0 (next version)
+#### 0.??.? (next version)
+* ...
+
+#### [0.38.0](https://gridsound.com/daw) (current version)
 * **Effects: add the Delay effect.**
 
-#### [0.37.2](https://gridsound.com/daw) (current version)
+#### [0.37.2](https://gridsound.com/daw)
 * Sample libraries: fix, after reloading a composition the samples was not loading again.
 * UI: make the daw's header (all the controller etc.) smaller.
 
