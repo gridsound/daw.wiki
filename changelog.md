@@ -2,8 +2,9 @@ _**bold** = audio feature_
 
 -------------------------------------------------
 
-#### 0.??.? (next version)
-* ...
+#### 0.39.0 (next version)
+* **Synth: the oscillators now have a fine detune parameter.**
+* **Pianoroll: a root octave can be set for keyboard playing.**
 
 #### [0.38.0](https://gridsound.com/daw) (current version)
 * **Effects: add the Delay effect.**
