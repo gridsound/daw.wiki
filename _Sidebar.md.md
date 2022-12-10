@@ -14,4 +14,4 @@ Follow *GridSound* on the web
   * [Twitter](https://twitter.com/gridsound)
   * [Discord](https://discord.gg/NUYxHAg)
   * [Facebook](https://www.facebook.com/gridsound)
-  * [YouTube](https://www.youtube.com/channel/UC2-jebT7TS8xJgJPymXqatA)
+  * [YouTube](https://youtube.com/@gridsound)
