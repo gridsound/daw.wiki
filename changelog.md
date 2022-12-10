@@ -2,14 +2,18 @@ _**bold** = audio feature_
 
 -------------------------------------------------
 
-#### 0.39.0 (next version)
-* **Synth: the oscillators now have a fine detune parameter.**
-* **Pianoroll: a root octave can be set for keyboard playing.**
+#### 0.??.? (next version)
+* ...
 
-#### [0.38.0](https://gridsound.com/daw) (current version)
+#### [0.39.0](https://gridsound.com/daw) (current version)
+* **Synth: the oscillators now have a fine detune parameter.**
+* **Pianoroll: the root octave can be change for keyboard playing.**
+* UX: bind the Backspace key on the Delete key.
+
+#### [0.38.0](https://gridsound.com/daw/old/0.38.0)
 * **Effects: add the Delay effect.**
 
-#### [0.37.2](https://gridsound.com/daw)
+#### [0.37.2](https://gridsound.com/daw/old/0.37.2)
 * Sample libraries: fix, after reloading a composition the samples was not loading again.
 * UI: make the daw's header (all the controller etc.) smaller.
 
