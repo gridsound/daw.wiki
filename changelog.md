@@ -5,9 +5,14 @@ _**bold** = audio feature_
 #### 0.??.? (next version)
 * ...
 
-#### [0.39.0](https://gridsound.com/daw) (current version)
-* **Synth: the oscillators now have a fine detune parameter.**
-* **Pianoroll: the root octave can be change for keyboard playing.**
+#### [0.39.1](https://gridsound.com/daw) (current version)
+* Synth: fix, reformat the older composition with detunefine ([#85](https://github.com/gridsound/daw/issues/85)).
+* **Synth: fix, start the oscillators always in the same order.**
+* Sample libraries: show the used samples in blue.
+
+#### [0.39.0](https://gridsound.com/daw/old/0.39.0)
+* **Synth: the oscillators now have a fine detune parameter ([#83](https://github.com/gridsound/daw/issues/83)).**
+* **Pianoroll: the root octave can be change for keyboard playing ([#82](https://github.com/gridsound/daw/issues/82)).**
 * UX: bind the Backspace key on the Delete key.
 
 #### [0.38.0](https://gridsound.com/daw/old/0.38.0)
