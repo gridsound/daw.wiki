@@ -5,9 +5,11 @@ _**bold** = audio feature_
 #### 0.??.? (next version)
 * ...
 
-#### [0.39.1](https://gridsound.com/daw) (current version)
+#### [0.39.2](https://gridsound.com/daw) (current version)
 * Synth: fix, reformat the older composition with detunefine ([#85](https://github.com/gridsound/daw/issues/85)).
 * **Synth: fix, start the oscillators always in the same order.**
+* Synth: fix, when an oscillator changes it will apply the change instantaneously in the pianoroll.
+* Patternroll: muting tracks is now applied instantaneously to the audio feedback.
 * Sample libraries: show the used samples in blue.
 
 #### [0.39.0](https://gridsound.com/daw/old/0.39.0)
