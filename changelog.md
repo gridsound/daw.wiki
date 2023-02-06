@@ -5,7 +5,12 @@ _**bold** = audio feature_
 #### 0.??.? (next version)
 * ...
 
-#### [0.39.2](https://gridsound.com/daw) (current version)
+#### [0.40.0](https://gridsound.com/daw) (current version)
+* **Synth: Unison**
+* Sample libraries: make it retractable.
+* Mixer: move the effects next to the channels inside a new Mixer window.
+
+#### [0.39.2](https://gridsound.com/daw)
 * Synth: fix, reformat the older composition with detunefine ([#85](https://github.com/gridsound/daw/issues/85)).
 * **Synth: fix, start the oscillators always in the same order.**
 * Synth: fix, when an oscillator changes it will apply the change instantaneously in the pianoroll.
