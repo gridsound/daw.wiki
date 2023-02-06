@@ -7,6 +7,7 @@ _**bold** = audio feature_
 
 #### [0.40.0](https://gridsound.com/daw) (current version)
 * **Synth: Unison**
+* **Midi: Handle piano midi devices.**
 * Sample libraries: make it retractable.
 * Mixer: move the effects next to the channels inside a new Mixer window.
 
