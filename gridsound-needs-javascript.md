@@ -1,1 +1,0 @@
-You must enable `JavaScript` to run GridSound.
