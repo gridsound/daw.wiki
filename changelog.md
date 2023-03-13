@@ -2,16 +2,18 @@ _**bold** = audio feature_
 
 ------------------------------------------------
 
-#### 0.??.? (next version)
-* ...
+#### [0.40.1](https://gridsound.com/daw) (current version)
+* Mixer: Each channel now contains a small visual stack to see all its effects.
+* UI: Little changes everywhere.
+* Policy: The cookie check has been moved at the gate instead of being mixed in the code.
 
-#### [0.40.0](https://gridsound.com/daw) (current version)
+#### [0.40.0](https://gridsound.com/daw/old/0.40.0)
 * **Synth: Unison**
 * **Midi: Handle piano midi devices.**
 * Sample libraries: make it retractable.
 * Mixer: move the effects next to the channels inside a new Mixer window.
 
-#### [0.39.2](https://gridsound.com/daw)
+#### [0.39.2](https://gridsound.com/daw/old/0.39.2)
 * Synth: fix, reformat the older composition with detunefine ([#85](https://github.com/gridsound/daw/issues/85)).
 * **Synth: fix, start the oscillators always in the same order.**
 * Synth: fix, when an oscillator changes it will apply the change instantaneously in the pianoroll.
