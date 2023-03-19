@@ -6,6 +6,7 @@ _**bold** = audio feature_
 * UX: Now when you click a slider you can use the mouse wheel to get the exact value you want.
 * Windows: There are now two sliders to handling the zoom X/Y.
 * Windows: Preventing the windows to scroll on focus.
+* Windows: The windows can't be moved where you can't reach them again.
 * Windows: Closing a windows now free the content, meaning the app will take less memory and CPU if you want to only use the pianoroll for example.
 
 #### [0.40.1](https://gridsound.com/daw) (current version)
