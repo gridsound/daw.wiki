@@ -4,6 +4,7 @@ _**bold** = audio feature_
 
 #### 0.40.2 (next version)
 * UX: Now when you click a slider you can use the mouse wheel to get the exact value you want.
+* UI: Reduce the size of the patterns and the libraries.
 * Windows: There are now two sliders to handling the zoom X/Y.
 * Windows: Preventing the windows to scroll on focus.
 * Windows: The windows can't be moved where you can't reach them again.
