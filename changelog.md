@@ -2,7 +2,7 @@ _**bold** = audio feature_
 
 ------------------------------------------------
 
-#### 0.40.2 (next version)
+#### [0.40.2](https://gridsound.com/daw) (current version)
 * UX: Now when you click a slider you can use the mouse wheel to get the exact value you want.
 * UI: Reduce the size of the patterns and the libraries.
 * Windows: There are now two sliders to handling the zoom X/Y.
@@ -10,7 +10,7 @@ _**bold** = audio feature_
 * Windows: The windows can't be moved where you can't reach them again.
 * Windows: Closing a windows now free the content, meaning the app will take less memory and CPU if you want to only use the pianoroll for example.
 
-#### [0.40.1](https://gridsound.com/daw) (current version)
+#### [0.40.1](https://gridsound.com/daw/old/0.40.1)
 * Mixer: Each channel now contains a small visual stack to see all its effects.
 * UI: Little changes everywhere.
 * Policy: The cookie check has been moved at the gate instead of being mixed in the code.
