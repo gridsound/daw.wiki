@@ -1,8 +1,12 @@
-_**bold** = audio feature_
+_**bold** = audio feature_  
+Little fixes are not shown here
 
 ------------------------------------------------
 
-#### [0.40.2](https://gridsound.com/daw) (current version)
+#### [0.40.3](https://gridsound.com/daw) (current version)
+* Windows: no more minimize button, only maximize and close.
+
+#### 0.40.2
 * UX: Now when you click a slider you can use the mouse wheel to get the exact value you want.
 * UI: Reduce the size of the patterns and the libraries.
 * Windows: There are now two sliders to handling the zoom X/Y.
