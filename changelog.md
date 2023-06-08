@@ -3,6 +3,10 @@ Little fixes are not shown here
 
 ------------------------------------------------
 
+#### [0.41.0](https://gridsound.com/daw) (futur version)
+* **Drums: Step splitting, double clicking on a drum or a drumcut to divide it.**
+* **MIDI: Possibility to drop a single-track midi file on the pianoroll.**
+
 #### [0.40.3](https://gridsound.com/daw) (current version)
 * Windows: no more minimize button, only maximize and close.
 
