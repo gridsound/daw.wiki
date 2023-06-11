@@ -13,7 +13,7 @@ Little fixes are not shown here
 #### 0.40.2
 * UX: Now when you click a slider you can use the mouse wheel to get the exact value you want.
 * UI: Reduce the size of the patterns and the libraries.
-* Windows: There are now two sliders to handling the zoom X/Y.
+* Windows: There are now two sliders to handling the zoom X/Y. **[[tweet](https://twitter.com/gridsound/status/1667635347834937358)]**
 * Windows: Preventing the windows to scroll on focus.
 * Windows: The windows can't be moved where you can't reach them again.
 * Windows: Closing a windows now free the content, meaning the app will take less memory and CPU if you want to only use the pianoroll for example.
@@ -37,7 +37,7 @@ Little fixes are not shown here
 * Sample libraries: show the used samples in blue.
 
 #### [0.39.0](https://gridsound.com/daw/old/0.39.0)
-* **Synth: the oscillators now have a fine detune parameter ([#83](https://github.com/gridsound/daw/issues/83)).**
+* **Synth: the oscillators now have a fine detune parameter ([#83](https://github.com/gridsound/daw/issues/83)).** **[[tweet](https://twitter.com/gridsound/status/1601787173694734337)]**
 * **Pianoroll: the root octave can be change for keyboard playing ([#82](https://github.com/gridsound/daw/issues/82)).** **[[tweet](https://twitter.com/gridsound/status/1667635349563092993)]**
 * UX: bind the Backspace key on the Delete key.
 
