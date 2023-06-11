@@ -19,15 +19,15 @@ Little fixes are not shown here
 * Windows: Closing a windows now free the content, meaning the app will take less memory and CPU if you want to only use the pianoroll for example.
 
 #### [0.40.1](https://gridsound.com/daw/old/0.40.1)
-* Mixer: Each channel now contains a small visual stack to see all its effects.
+* Mixer: Each channel now contains a small visual stack to see all its effects. **[[tweet](https://twitter.com/gridsound/status/1667635346010505220)]**
 * UI: Little changes everywhere.
 * Policy: The cookie check has been moved at the gate instead of being mixed in the code.
 
 #### [0.40.0](https://gridsound.com/daw/old/0.40.0)
-* **Synth: Unison**
+* **Synth: Unison.** **[[tweet](https://twitter.com/gridsound/status/1667635351345672193)]**
 * **Midi: Handle piano midi devices.**
 * Sample libraries: make it retractable.
-* Mixer: move the effects next to the channels inside a new Mixer window.
+* Mixer: move the effects next to the channels inside a new Mixer window. **[[tweet](https://twitter.com/gridsound/status/1667635344370458627)]**
 
 #### [0.39.2](https://gridsound.com/daw/old/0.39.2)
 * Synth: fix, reformat the older composition with detunefine ([#85](https://github.com/gridsound/daw/issues/85)).
@@ -38,7 +38,7 @@ Little fixes are not shown here
 
 #### [0.39.0](https://gridsound.com/daw/old/0.39.0)
 * **Synth: the oscillators now have a fine detune parameter ([#83](https://github.com/gridsound/daw/issues/83)).**
-* **Pianoroll: the root octave can be change for keyboard playing ([#82](https://github.com/gridsound/daw/issues/82)).**
+* **Pianoroll: the root octave can be change for keyboard playing ([#82](https://github.com/gridsound/daw/issues/82)).** **[[tweet](https://twitter.com/gridsound/status/1667635349563092993)]**
 * UX: bind the Backspace key on the Delete key.
 
 #### [0.38.0](https://gridsound.com/daw/old/0.38.0)
