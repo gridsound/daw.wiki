@@ -3,7 +3,10 @@ Little fixes are not shown here
 
 ------------------------------------------------
 
-#### [0.41.0](https://gridsound.com/daw) (current version)
+#### [0.41.1](https://gridsound.com/daw) (current version)
+* UI: fix the patterns' panels.
+
+#### [0.41.0](https://gridsound.com/daw/old/0.41.0)
 * **Drums: Step splitting, double clicking on a drum or a drumcut to divide it.**
 * **MIDI: Possibility to drop a single-track midi file on the pianoroll.**
 
