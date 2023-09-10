@@ -5,9 +5,11 @@ Little fixes are not shown here
 
 #### [0.42.0](https://gridsound.com/daw) (current version)
 * **Synth: new type `noise`.**
+* UI: The windows are darker.
+* UI: The blocks/patterns are more discernible with little borders/shadows.
 
 #### [0.41.1](https://gridsound.com/daw/old/0.41.1)
-* UI: fix the patterns' panels.
+* UX: fix the patterns' panels.
 
 #### [0.41.0](https://gridsound.com/daw/old/0.41.0)
 * **Drums: Step splitting, double clicking on a drum or a drumcut to divide it.**
