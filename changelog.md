@@ -3,7 +3,10 @@ Little fixes are not shown here
 
 ------------------------------------------------
 
-#### [0.41.1](https://gridsound.com/daw) (current version)
+#### [0.42.0](https://gridsound.com/daw) (current version)
+* **Synth: new type `noise`.**
+
+#### [0.41.1](https://gridsound.com/daw/old/0.41.1)
 * UI: fix the patterns' panels.
 
 #### [0.41.0](https://gridsound.com/daw/old/0.41.0)
