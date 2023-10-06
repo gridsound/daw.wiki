@@ -12,7 +12,7 @@ There are two videos made by [_Sound Design & Tools_](https://youtube.com/qubodu
 ##### Solfège
 ###### Musical scales
 - Wikipedia https://en.wikipedia.org/wiki/Scale_(music)
-- Cheatsheet https://gridsound.com/gammes/
+- Cheatsheet https://gammes.gridsound.com/
 
 ---
 
