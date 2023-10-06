@@ -11,8 +11,8 @@ There are two videos made by [_Sound Design & Tools_](https://youtube.com/qubodu
 
 ##### Solfège
 ###### Musical scales
-- Wikipedia https://en.wikipedia.org/wiki/Scale_(music)
-- Cheatsheet https://gammes.gridsound.com/
+- Wikipedia [wikipedia.org/wiki/Scale_(music)](https://en.wikipedia.org/wiki/Scale_(music))
+- Cheatsheet [gammes.gridsound.com](https://gammes.gridsound.com/)
 
 ---
 
