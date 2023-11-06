@@ -4,7 +4,7 @@ Little fixes are not shown here
 ------------------------------------------------
 
 Next version
-* **Synth: type `noise` is now stereo.**
+* **Synth: type `noise` is now stereo + random start offset.**
 
 #### [0.42.0](https://gridsound.com/daw) (current version)
 * **Synth: new type `noise`.**
