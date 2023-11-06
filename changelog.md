@@ -3,6 +3,9 @@ Little fixes are not shown here
 
 ------------------------------------------------
 
+Next version
+* **Synth: type `noise` is now stereo.**
+
 #### [0.42.0](https://gridsound.com/daw) (current version)
 * **Synth: new type `noise`.**
 * UI: The windows are darker.
