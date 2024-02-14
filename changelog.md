@@ -3,10 +3,13 @@ Little fixes are not shown here
 
 ------------------------------------------------
 
-Next version
-* **Synth: type `noise` is now stereo + random start offset.**
+#### [0.43.0](https://gridsound.com/daw) (current version)
+* **Synth: Buffers can be used in the synth.**
+* **Synth: Type `noise` is now stereo + random start offset.**
+* Patterns: Possibility to drag and drop a buffer directly from the library to the drumrows or in a synth or in the composition window.
+* Patterns: parse the buffers' name to set the BPM correctly if it's in the title.
 
-#### [0.42.0](https://gridsound.com/daw) (current version)
+#### [0.42.0](https://gridsound.com/daw/old/0.42.0)
 * **Synth: new type `noise`.**
 * UI: The windows are darker.
 * UI: The blocks/patterns are more discernible with little borders/shadows.
