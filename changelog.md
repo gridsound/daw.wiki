@@ -3,7 +3,10 @@ Little fixes are not shown here
 
 ------------------------------------------------
 
-#### [0.43.0](https://gridsound.com/daw) (current version)
+#### [0.43.1](https://gridsound.com/daw) (current version)
+* Pianoroll: Clicking on a key or moving it will launch a preview sound.
+
+#### [0.43.0](https://gridsound.com/daw/old/0.43.0)
 * **Synth: Buffers can be used in the synth.**
 * **Synth: Type `noise` is now stereo + random start offset.**
 * Patterns: Possibility to drag and drop a buffer directly from the library to the drumrows or in a synth or in the composition window.
