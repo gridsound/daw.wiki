@@ -3,11 +3,11 @@ Little fixes are not shown here
 
 ------------------------------------------------
 
-#### [0.44.0] (next)
+#### [0.44.0](https://gridsound.com/daw) (current version)
 * **Patterns: Buffers can now be reversed.**
 * Option: Key notation CDEFGAB/DoRéMi/etc.
 
-#### [0.43.1](https://gridsound.com/daw) (current version)
+#### [0.43.1](https://gridsound.com/daw/old/0.43.1)
 * Pianoroll: Clicking on a key or moving it will launch a preview sound.
 
 #### [0.43.0](https://gridsound.com/daw/old/0.43.0)
