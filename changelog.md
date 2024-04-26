@@ -4,6 +4,7 @@ Little fixes are not shown here
 ------------------------------------------------
 
 #### [0.44.0](https://gridsound.com/daw) (current version)
+* Patterns: Buffers can now be cloned.
 * **Patterns: Buffers can now be reversed.**
 * Option: Key notation CDEFGAB/DoRéMi/etc.
 
