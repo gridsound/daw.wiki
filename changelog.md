@@ -245,7 +245,7 @@ Little fixes are not shown here
 
 #### 0.15.2
 * **Piano/patternroll: able to change the grid-magnetism precision.**
-* Pianoroll + patternroll: full rewrite, native scroll, better rect-selection behaviour.
+* Piano/patternroll: full rewrite, native scroll, better rect-selection behaviour.
 * Audio scheduler: full rewrite, a full inner streaming increase the performance.
 * Patterns list: clicking a pattern doesn't preview it anymore.
 * __🌊 Synth: add a tiny default gain envelope to avoid the \*clicking\*__
