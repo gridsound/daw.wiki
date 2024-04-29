@@ -84,14 +84,14 @@ Little fixes are not shown here
 
 #### [0.36.3](https://gridsound.com/daw/old/0.36.3)
 * Fix: some fixes related to the currentTime and the focus between the windows.
-* Fix: the Slicer can now set a inner loop.
+* ✂️ Slicer: can now set a inner loop.
 * 🪟 Windows: the blocks/patterns window is now a resizable panel on the left.
 
 #### [0.36.2](https://gridsound.com/daw/old/0.36.2)
 * Massive rewrite of the wrap of the DAW itself.
 
 #### [0.36.0](https://gridsound.com/daw/old/0.36.0)
-* **Slicer: introduce a new pattern type, the slices.**
+* **✂️ Slicer: introduce a new pattern type, the slices.**
 
 #### [0.35.0](https://gridsound.com/daw/old/0.35.0)
 * **Patterns: the pattern buffers have now metadata attached to them like BPM. Then the loop samples can stay sync with any tempo.**
