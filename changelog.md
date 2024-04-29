@@ -9,7 +9,7 @@ Little fixes are not shown here
 #### [0.44.0](https://gridsound.com/daw) (current version)
 * Patterns: Buffers can now be cloned.
 * **Patterns: Buffers can now be reversed.**
-* Settings: Key notation CDEFGAB/DoRéMi/etc.
+* ⚙️ Settings: Key notation CDEFGAB/DoRéMi/etc.
 
 #### [0.43.1](https://gridsound.com/daw/old/0.43.1)
 * Pianoroll: Clicking on a key or moving it will launch a preview sound.
@@ -101,7 +101,7 @@ Little fixes are not shown here
 
 #### 0.34.0
 * **🌊 Synth: add a gain envelop (AHDSR).**
-* Settings: we can now change the audioContext's sampleRate for live feedback.
+* ⚙️ Settings: we can now change the audioContext's sampleRate for live feedback.
 
 #### [0.33.1](https://gridsound.com/daw/old/0.33.1)
 * **Pianoroll: each key can have a special LFO speed and amplitude.**
@@ -172,7 +172,7 @@ Little fixes are not shown here
 #### [0.25.4](https://gridsound.com/daw/old/0.25.4)
 * 💥 Effects: a new Fxs window.
 * **💥 Effects: add the Filter effect.**
-* Settings: a new settings popup to set the UI refresh rate (fps) and toggle how the windows moves (direct or with a shadow).
+* ⚙️ Settings: a new settings popup to set the UI refresh rate (fps) and toggle how the windows moves (direct or with a shadow).
 
 #### [0.24.1](https://gridsound.com/daw/old/0.24.1)
 * Mixer: the channels are now reorderable.
@@ -281,7 +281,7 @@ Little fixes are not shown here
 
 #### 0.11.0
 * Fix: Keyboard shortcuts.
-* **Settings: A *tap* button in the settings-popup to set a precise BPM.**
+* **⚙️ Settings: A *tap* button in the settings-popup to set a precise BPM.**
 
 #### 0.10.3
 * Help: Add a popup to show all the keyboard/mouse shortcuts.
