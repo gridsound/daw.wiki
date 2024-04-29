@@ -22,11 +22,11 @@ Little fixes are not shown here
 
 #### [0.42.0](https://gridsound.com/daw/old/0.42.0)
 * **🌊 Synth: new type `noise`.**
-* UI: The windows are darker.
-* UI: The blocks/patterns are more discernible with little borders/shadows.
+* 🎨 UI: The windows are darker.
+* 🎨 UI: The blocks/patterns are more discernible with little borders/shadows.
 
 #### [0.41.1](https://gridsound.com/daw/old/0.41.1)
-* UX: fix the patterns' panels.
+* 📐 UX: fix the patterns' panels.
 
 #### [0.41.0](https://gridsound.com/daw/old/0.41.0)
 * **Drums: Step splitting, double clicking on a drum or a drumcut to divide it.**
@@ -36,8 +36,8 @@ Little fixes are not shown here
 * Windows: no more minimize button, only maximize and close.
 
 #### 0.40.2
-* UX: Now when you click a slider you can use the mouse wheel to get the exact value you want.
-* UI: Reduce the size of the patterns and the libraries.
+* 📐 UX: Now when you click a slider you can use the mouse wheel to get the exact value you want.
+* 🎨 UI: Reduce the size of the patterns and the libraries.
 * Windows: There are now two sliders to handling the zoom X/Y. **[[tweet](https://twitter.com/gridsound/status/1667635347834937358)]**
 * Windows: Preventing the windows to scroll on focus.
 * Windows: The windows can't be moved where you can't reach them again.
@@ -45,7 +45,7 @@ Little fixes are not shown here
 
 #### [0.40.1](https://gridsound.com/daw/old/0.40.1)
 * Mixer: Each channel now contains a small visual stack to see all its effects. **[[tweet](https://twitter.com/gridsound/status/1667635346010505220)]**
-* UI: Little changes everywhere.
+* 🎨 UI: Little changes everywhere.
 * Policy: The cookie check has been moved at the gate instead of being mixed in the code.
 
 #### [0.40.0](https://gridsound.com/daw/old/0.40.0)
@@ -64,23 +64,23 @@ Little fixes are not shown here
 #### [0.39.0](https://gridsound.com/daw/old/0.39.0)
 * **🌊 Synth: the oscillators now have a fine detune parameter ([#83](https://github.com/gridsound/daw/issues/83)).** **[[tweet](https://twitter.com/gridsound/status/1601787173694734337)]**
 * **Pianoroll: the root octave can be change for keyboard playing ([#82](https://github.com/gridsound/daw/issues/82)).** **[[tweet](https://twitter.com/gridsound/status/1667635349563092993)]**
-* UX: bind the Backspace key on the Delete key.
+* 📐 UX: bind the Backspace key on the Delete key.
 
 #### [0.38.0](https://gridsound.com/daw/old/0.38.0)
 * **💥 Effects: add the Delay effect.**
 
 #### [0.37.2](https://gridsound.com/daw/old/0.37.2)
 * Sample libraries: fix, after reloading a composition the samples was not loading again.
-* UI: make the daw's header (all the controller etc.) smaller.
+* 🎨 UI: make the daw's header (all the controller etc.) smaller.
 
 #### [0.37.1](https://gridsound.com/daw/old/0.37.1)
 * Patterns: dropped buffers will now appear on the library panel (in the "local" side).
-* UI: make the windows' header smaller.
-* UI: reduce the animation of the popups.
+* 🎨 UI: make the windows' header smaller.
+* 🎨 UI: reduce the animation of the popups.
 
 #### [0.37.0](https://gridsound.com/daw/old/0.37.0)
 * **Add a sample library (151 samples).**
-* UI: Make the patterns in the left panel smaller.
+* 🎨 UI: Make the patterns in the left panel smaller.
 
 #### [0.36.3](https://gridsound.com/daw/old/0.36.3)
 * Fix: some fixes related to the currentTime and the focus between the windows.
@@ -256,7 +256,7 @@ Little fixes are not shown here
 * **🌊 Synth: add 18 custom periodicWaves** (via [lukehorvat/web-audio-oscillators](https://github.com/lukehorvat/web-audio-oscillators)).
 * Pianoroll: possibility to play keys directly with the keyboard (no record feature yet).
 * About: add a popup with all the GridSound's links (GitHub, Twitter, etc.).
-* UI: move the version number into the About's popup.
+* 🎨 UI: move the version number into the About's popup.
 
 #### 0.13.3
 * A rewrite of one of synthesizer's subpart: gsuiOscillator.
@@ -268,7 +268,7 @@ Little fixes are not shown here
 * **🌊 Synth: possibility to create different synthesizers, with different patterns.**
 * Pianoroll: fix [#30](https://github.com/gridsound/daw/issues/30).
 * Shortcuts: the `Alt` or `Ctrl` keys can be used for all the shortcuts [#29](https://github.com/gridsound/daw/issues/29).
-* UX: add CSS cursor feedback while resizing the panels [#28](https://github.com/gridsound/daw/issues/28).
+* 📐 UX: add CSS cursor feedback while resizing the panels [#28](https://github.com/gridsound/daw/issues/28).
 * Controls: the pattern and the main grid are now playing in loop by default.
 
 #### 0.12.2
