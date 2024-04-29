@@ -4,7 +4,7 @@ Little fixes are not shown here
 ------------------------------------------------
 
 ##### next:
-* **Effects: add the WaveShaper effect.**
+* **💥 Effects: add the WaveShaper effect.**
 
 #### [0.44.0](https://gridsound.com/daw) (current version)
 * Patterns: Buffers can now be cloned.
@@ -15,13 +15,13 @@ Little fixes are not shown here
 * Pianoroll: Clicking on a key or moving it will launch a preview sound.
 
 #### [0.43.0](https://gridsound.com/daw/old/0.43.0)
-* **Synth: Buffers can be used in the synth.**
-* **Synth: Type `noise` is now stereo + random start offset.**
+* **🌊 Synth: Buffers can be used in the synth.**
+* **🌊 Synth: Type `noise` is now stereo + random start offset.**
 * Patterns: Possibility to drag and drop a buffer directly from the library to the drumrows or in a synth or in the composition window.
 * Patterns: parse the buffers' name to set the BPM correctly if it's in the title.
 
 #### [0.42.0](https://gridsound.com/daw/old/0.42.0)
-* **Synth: new type `noise`.**
+* **🌊 Synth: new type `noise`.**
 * UI: The windows are darker.
 * UI: The blocks/patterns are more discernible with little borders/shadows.
 
@@ -49,25 +49,25 @@ Little fixes are not shown here
 * Policy: The cookie check has been moved at the gate instead of being mixed in the code.
 
 #### [0.40.0](https://gridsound.com/daw/old/0.40.0)
-* **Synth: Unison.** **[[tweet](https://twitter.com/gridsound/status/1667635351345672193)]**
+* **🌊 Synth: Unison.** **[[tweet](https://twitter.com/gridsound/status/1667635351345672193)]**
 * **Midi: Handle piano midi devices.**
 * Sample libraries: make it retractable.
 * Mixer: move the effects next to the channels inside a new Mixer window. **[[tweet](https://twitter.com/gridsound/status/1667635344370458627)]**
 
 #### [0.39.2](https://gridsound.com/daw/old/0.39.2)
-* Synth: fix, reformat the older composition with detunefine ([#85](https://github.com/gridsound/daw/issues/85)).
-* **Synth: fix, start the oscillators always in the same order.**
-* Synth: fix, when an oscillator changes it will apply the change instantaneously in the pianoroll.
+* 🌊 Synth: fix, reformat the older composition with detunefine ([#85](https://github.com/gridsound/daw/issues/85)).
+* **🌊 Synth: fix, start the oscillators always in the same order.**
+* 🌊 Synth: fix, when an oscillator changes it will apply the change instantaneously in the pianoroll.
 * Patternroll: muting tracks is now applied instantaneously to the audio feedback.
 * Sample libraries: show the used samples in blue.
 
 #### [0.39.0](https://gridsound.com/daw/old/0.39.0)
-* **Synth: the oscillators now have a fine detune parameter ([#83](https://github.com/gridsound/daw/issues/83)).** **[[tweet](https://twitter.com/gridsound/status/1601787173694734337)]**
+* **🌊 Synth: the oscillators now have a fine detune parameter ([#83](https://github.com/gridsound/daw/issues/83)).** **[[tweet](https://twitter.com/gridsound/status/1601787173694734337)]**
 * **Pianoroll: the root octave can be change for keyboard playing ([#82](https://github.com/gridsound/daw/issues/82)).** **[[tweet](https://twitter.com/gridsound/status/1667635349563092993)]**
 * UX: bind the Backspace key on the Delete key.
 
 #### [0.38.0](https://gridsound.com/daw/old/0.38.0)
-* **Effects: add the Delay effect.**
+* **💥 Effects: add the Delay effect.**
 
 #### [0.37.2](https://gridsound.com/daw/old/0.37.2)
 * Sample libraries: fix, after reloading a composition the samples was not loading again.
@@ -100,7 +100,7 @@ Little fixes are not shown here
 * Fix: many fixes related to the pattern of type buffers when they do not have their data loaded yet, and about undoing a buffer deletion.
 
 #### 0.34.0
-* **Synth: add a gain envelop (AHDSR).**
+* **🌊 Synth: add a gain envelop (AHDSR).**
 * Settings: we can now change the audioContext's sampleRate for live feedback.
 
 #### [0.33.1](https://gridsound.com/daw/old/0.33.1)
@@ -123,8 +123,8 @@ Little fixes are not shown here
 * **Drums: a gain/pan/detune attribute for each drum.** **[[tweet](https://twitter.com/gridsound/status/1287157790130212866)]**
 
 #### [0.31.0](https://gridsound.com/daw/old/0.31.0)
-* **Synth: LFO, handle negative amplitude.** **[[tweet](https://twitter.com/gridsound/status/1282729980825395200)]**
-* Effects: fix, do not crash when we want to use two effects in the same channel.
+* **🌊 Synth: LFO, handle negative amplitude.** **[[tweet](https://twitter.com/gridsound/status/1282729980825395200)]**
+* 💥 Effects: fix, do not crash when we want to use two effects in the same channel.
 
 #### [0.30.0](https://gridsound.com/daw/old/0.30.0)
 * **Drums: a gain and a pitch slider for each row.** **[[tweet](https://twitter.com/gridsound/status/1276386856393936896)]**
@@ -134,7 +134,7 @@ Little fixes are not shown here
 
 #### [0.28.6](https://gridsound.com/daw/old/0.28.6)
 * TimeSignature: changing the time signature will update the composition and patterns' duration accordingly.
-* Synth: fix the LFO background when the time signature changes.
+* 🌊 Synth: fix the LFO background when the time signature changes.
 * Drums: fix the time slider when the drums was selected.
 * Mixer: fix the channel redirection.
 * Reopening the current composition will discard correctly the unsaved changed.
@@ -157,7 +157,7 @@ Little fixes are not shown here
 * **Drums: a really basic drum loop editor.** **[[tweet](https://twitter.com/gridsound/status/1229172572773928963)]**
 
 #### [0.27.1](https://gridsound.com/daw/old/0.27.1)
-* **Synth: review the oscillators Detune.** **[[tweet](https://twitter.com/gridsound/status/1201314327250247681)]**
+* **🌊 Synth: review the oscillators Detune.** **[[tweet](https://twitter.com/gridsound/status/1201314327250247681)]**
 * Add a second oscillator (-24detune) on the default synth.
 * Windows: the windows can't be shrank too much anymore.
 
@@ -166,18 +166,18 @@ Little fixes are not shown here
 * Better drawing algorythm for the spectrums.
 
 #### [0.26.0](https://gridsound.com/daw/old/0.26.0)
-* **Synth: add an LFO based on gain.** **[[tweet](https://twitter.com/gridsound/status/1196134786965921798)]**
+* **🌊 Synth: add an LFO based on gain.** **[[tweet](https://twitter.com/gridsound/status/1196134786965921798)]**
 * Add a pattern into the main grid by default.
 
 #### [0.25.4](https://gridsound.com/daw/old/0.25.4)
-* Effects: a new Fxs window.
-* **Effects: add the Filter effect.**
+* 💥 Effects: a new Fxs window.
+* **💥 Effects: add the Filter effect.**
 * Settings: a new settings popup to set the UI refresh rate (fps) and toggle how the windows moves (direct or with a shadow).
 
 #### [0.24.1](https://gridsound.com/daw/old/0.24.1)
 * Mixer: the channels are now reorderable.
 * Patterns: the patterns are now reorderable.
-* Synthesizer: the oscillators are now reorderable.
+* 🌊 Synth: the oscillators are now reorderable.
 
 #### [0.24.0](https://gridsound.com/daw/old/0.24.0)
 * **Samples: ability to drop and use WAV files directly in the main grid.**
@@ -198,7 +198,7 @@ Little fixes are not shown here
 * Performance: review the analysers and the clock to increase the FPS.
 
 #### [0.20.1](https://gridsound.com/daw/old/0.20.1)
-* Synthesizer: review its design.
+* 🌊 Synth: review its design.
 * Offline: the offline is fixed.
 
 #### 0.20.0
@@ -248,12 +248,12 @@ Little fixes are not shown here
 * Pianoroll + patternroll: full rewrite, native scroll, better rect-selection behaviour.
 * Audio scheduler: full rewrite, a full inner streaming increase the performance.
 * Patterns list: clicking a pattern doesn't preview it anymore.
-* __Synthesizer: add a tiny default gain envelope to avoid the \*clicking\*__
+* __🌊 Synth: add a tiny default gain envelope to avoid the \*clicking\*__
 * About popup: the version-check is now done after clicking a specific link.
 * Fix: a bug related to the pattern selection has been fixed.
 
 #### 0.14.0
-* **Synthesizer: add 18 custom periodicWaves** (via [lukehorvat/web-audio-oscillators](https://github.com/lukehorvat/web-audio-oscillators)).
+* **🌊 Synth: add 18 custom periodicWaves** (via [lukehorvat/web-audio-oscillators](https://github.com/lukehorvat/web-audio-oscillators)).
 * Pianoroll: possibility to play keys directly with the keyboard (no record feature yet).
 * About: add a popup with all the GridSound's links (GitHub, Twitter, etc.).
 * UI: move the version number into the About's popup.
@@ -265,19 +265,19 @@ Little fixes are not shown here
 <i>Feedback on [/r/programming](https://www.reddit.com/r/programming/comments/7jei9p/we_are_writing_a_free_html5_daw_digital_audio/)</i>
 
 #### 0.13.2
-* **Synthesizer: possibility to create different synthesizers, with different patterns.**
+* **🌊 Synth: possibility to create different synthesizers, with different patterns.**
 * Pianoroll: fix [#30](https://github.com/gridsound/daw/issues/30).
 * Shortcuts: the `Alt` or `Ctrl` keys can be used for all the shortcuts [#29](https://github.com/gridsound/daw/issues/29).
 * UX: add CSS cursor feedback while resizing the panels [#28](https://github.com/gridsound/daw/issues/28).
 * Controls: the pattern and the main grid are now playing in loop by default.
 
 #### 0.12.2
-* Synthesizer: Keep the oscillators order while undo/redoing.
+* 🌊 Synth: Keep the oscillators order while undo/redoing.
 * Help: Add explications in the shortcuts popup.
 * Fix: No more bug when we render a composition while playing it.
 
 #### 0.12.0
-* **Synthesizer: A new panel which contains the synthesizer.**
+* **🌊 Synth: A new panel which contains the synthesizer.**
 
 #### 0.11.0
 * Fix: Keyboard shortcuts.
