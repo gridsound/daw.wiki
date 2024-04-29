@@ -33,15 +33,15 @@ Little fixes are not shown here
 * **MIDI: Possibility to drop a single-track midi file on the pianoroll.**
 
 #### [0.40.3](https://gridsound.com/daw/old/0.40.3)
-* Windows: no more minimize button, only maximize and close.
+* 🪟 Windows: no more minimize button, only maximize and close.
 
 #### 0.40.2
 * 📐 UX: Now when you click a slider you can use the mouse wheel to get the exact value you want.
 * 🎨 UI: Reduce the size of the patterns and the libraries.
-* Windows: There are now two sliders to handling the zoom X/Y. **[[tweet](https://twitter.com/gridsound/status/1667635347834937358)]**
-* Windows: Preventing the windows to scroll on focus.
-* Windows: The windows can't be moved where you can't reach them again.
-* Windows: Closing a windows now free the content, meaning the app will take less memory and CPU if you want to only use the pianoroll for example.
+* 🪟 Windows: There are now two sliders to handling the zoom X/Y. **[[tweet](https://twitter.com/gridsound/status/1667635347834937358)]**
+* 🪟 Windows: Preventing the windows to scroll on focus.
+* 🪟 Windows: The windows can't be moved where you can't reach them again.
+* 🪟 Windows: Closing a windows now free the content, meaning the app will take less memory and CPU if you want to only use the pianoroll for example.
 
 #### [0.40.1](https://gridsound.com/daw/old/0.40.1)
 * Mixer: Each channel now contains a small visual stack to see all its effects. **[[tweet](https://twitter.com/gridsound/status/1667635346010505220)]**
@@ -85,7 +85,7 @@ Little fixes are not shown here
 #### [0.36.3](https://gridsound.com/daw/old/0.36.3)
 * Fix: some fixes related to the currentTime and the focus between the windows.
 * Fix: the Slicer can now set a inner loop.
-* Windows: the blocks/patterns window is now a resizable panel on the left.
+* 🪟 Windows: the blocks/patterns window is now a resizable panel on the left.
 
 #### [0.36.2](https://gridsound.com/daw/old/0.36.2)
 * Massive rewrite of the wrap of the DAW itself.
@@ -142,11 +142,11 @@ Little fixes are not shown here
 #### [0.28.3](https://gridsound.com/daw/old/0.28.3)
 * version: able to reload all the old version of gridsound.
 * TimeSignature: fix undo bug.
-* Windows: reduce the size of the title bar of each windows.
+* 🪟 Windows: reduce the size of the title bar of each windows.
 
 #### [0.28.2](https://gridsound.com/daw/old/0.28.2)
 * Composition: fix a bug related to `drums` blocks' scheduler.
-* Windows: magnetism, each window will naturally stick or align itself with the others.
+* 🪟 Windows: magnetism, each window will naturally stick or align itself with the others.
 
 #### [0.28.1](https://gridsound.com/daw/old/0.28.1)
 * Drums: display the buffer's wave on each rows.
@@ -159,7 +159,7 @@ Little fixes are not shown here
 #### [0.27.1](https://gridsound.com/daw/old/0.27.1)
 * **🌊 Synth: review the oscillators Detune.** **[[tweet](https://twitter.com/gridsound/status/1201314327250247681)]**
 * Add a second oscillator (-24detune) on the default synth.
-* Windows: the windows can't be shrank too much anymore.
+* 🪟 Windows: the windows can't be shrank too much anymore.
 
 #### [0.26.3](https://gridsound.com/daw/old/0.26.3)
 * 6 bug fixes.
@@ -190,7 +190,7 @@ Little fixes are not shown here
 * Pianoroll: the multi-slider area has been improved.
 
 #### [0.21.0](https://gridsound.com/daw/old/0.21.0)
-* Windows: all the panels are now splitted in multiple windows, this leads to better performances.
+* 🪟 Windows: all the panels are now splitted in multiple windows, this leads to better performances.
 
 #### [0.20.3](https://gridsound.com/daw/old/0.20.3)
 * Design: buttons and icons has been review.
