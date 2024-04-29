@@ -46,12 +46,12 @@ Little fixes are not shown here
 #### [0.40.1](https://gridsound.com/daw/old/0.40.1)
 * 🎚️ Mixer: Each channel now contains a small visual stack to see all its effects. **[[tweet](https://twitter.com/gridsound/status/1667635346010505220)]**
 * 🎨 UI: Little changes everywhere.
-* Policy: The cookie check has been moved at the gate instead of being mixed in the code.
+* ⚖️ Policy: The cookie check has been moved at the gate instead of being mixed in the code.
 
 #### [0.40.0](https://gridsound.com/daw/old/0.40.0)
 * **🌊 Synth: Unison.** **[[tweet](https://twitter.com/gridsound/status/1667635351345672193)]**
 * **🤖 MIDI: Handle piano midi devices.**
-* Sample libraries: make it retractable.
+* 📻 Samples: make it retractable.
 * 🎚️ Mixer: move the effects next to the channels inside a new Mixer window. **[[tweet](https://twitter.com/gridsound/status/1667635344370458627)]**
 
 #### [0.39.2](https://gridsound.com/daw/old/0.39.2)
@@ -59,7 +59,7 @@ Little fixes are not shown here
 * **🌊 Synth: fix, start the oscillators always in the same order.**
 * 🌊 Synth: fix, when an oscillator changes it will apply the change instantaneously in the pianoroll.
 * Patternroll: muting tracks is now applied instantaneously to the audio feedback.
-* Sample libraries: show the used samples in blue.
+* 📻 Samples: show the used samples in blue.
 
 #### [0.39.0](https://gridsound.com/daw/old/0.39.0)
 * **🌊 Synth: the oscillators now have a fine detune parameter ([#83](https://github.com/gridsound/daw/issues/83)).** **[[tweet](https://twitter.com/gridsound/status/1601787173694734337)]**
@@ -70,7 +70,7 @@ Little fixes are not shown here
 * **💥 Effects: add the Delay effect.**
 
 #### [0.37.2](https://gridsound.com/daw/old/0.37.2)
-* Sample libraries: fix, after reloading a composition the samples was not loading again.
+* 📻 Samples: fix, after reloading a composition the samples was not loading again.
 * 🎨 UI: make the daw's header (all the controller etc.) smaller.
 
 #### [0.37.1](https://gridsound.com/daw/old/0.37.1)
@@ -79,7 +79,7 @@ Little fixes are not shown here
 * 🎨 UI: reduce the animation of the popups.
 
 #### [0.37.0](https://gridsound.com/daw/old/0.37.0)
-* **Add a sample library (151 samples).**
+* **📻 Samples: Add a new sample library (151 samples).**
 * 🎨 UI: Make the patterns in the left panel smaller.
 
 #### [0.36.3](https://gridsound.com/daw/old/0.36.3)
@@ -180,7 +180,7 @@ Little fixes are not shown here
 * 🌊 Synth: the oscillators are now reorderable.
 
 #### [0.24.0](https://gridsound.com/daw/old/0.24.0)
-* **Samples: ability to drop and use WAV files directly in the main grid.**
+* **📻 Samples: ability to drop and use WAV files directly in the main grid.**
 
 #### [0.23.1](https://gridsound.com/daw/old/0.23.1)
 * **🎹 Pianoroll: an attack and a release can be set on each key.**
