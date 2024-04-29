@@ -193,7 +193,7 @@ Little fixes are not shown here
 * 🪟 Windows: all the panels are now splitted in multiple windows, this leads to better performances.
 
 #### [0.20.3](https://gridsound.com/daw/old/0.20.3)
-* Design: buttons and icons has been review.
+* 🎨 UI: buttons and icons has been review.
 * Clock: the clock has now a button to swap its display.
 * Performance: review the analysers and the clock to increase the FPS.
 
@@ -206,15 +206,15 @@ Little fixes are not shown here
 
 #### [0.19.2](https://gridsound.com/daw/old/0.19.2)
 * Cloud: possibility to drag n drop compositions from the cloud to the local and vice versa.
-* Design: use fancy fonts (*Montserrat* and *Unica One* (for numbers)).
+* 🎨 UI: use fancy fonts (*Montserrat* and *Unica One* (for numbers)).
 
 #### 0.19.0
 * Cloud: possibility to create and update compositions online via [gridsound.com](https://gridsound.com).
 * Splash screen: add a loading screen to force the user to click in order to allow the audioContext being constructed (cf. Autoplay Policy improvements).
 
 #### 0.18.3
-* Design: reduce the borders everywhere and flatten controls items.
-* Design: the left panel can be more shrinked.
+* 🎨 UI: reduce the borders everywhere and flatten controls items.
+* 📐 UX: the left panel can be more shrinked.
 * Fix: delete an oscillator doesn't soundly fail anymore.
 * Fix: key selection, the keys' gain/pan sliders were stay locked sometimes.
 * Fix: pattern change synth, when a pattern was moved to another synth, the sound was not following instantaneously.
