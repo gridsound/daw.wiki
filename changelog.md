@@ -3,10 +3,10 @@ Little fixes are not shown here
 
 ------------------------------------------------
 
-##### next:
+#### [0.45.0](https://gridsound.com/daw) (current version)
 * **💥 Effects: add the WaveShaper effect.**
 
-#### [0.44.0](https://gridsound.com/daw) (current version)
+#### [0.44.0](https://gridsound.com/daw/old/0.44.0)
 * 📦 Patterns: Buffers can now be cloned.
 * **📦 Patterns: Buffers can now be reversed.**
 * ⚙️ Settings: Key notation CDEFGAB/DoRéMi/etc.
