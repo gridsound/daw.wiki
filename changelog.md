@@ -3,6 +3,9 @@ Little fixes are not shown here
 
 ------------------------------------------------
 
+#### next version
+* 📐 UX: Add a dynamic scrollbar (with a minimap inside) under each scollable windows.
+
 #### [0.45.0](https://gridsound.com/daw) (current version)
 * 💥 **Effects: add the WaveShaper effect.**
 
