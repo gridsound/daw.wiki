@@ -10,6 +10,7 @@ The last number is reseted after the 2nd one increases (the little fixes will no
 #### ready for the next version
 * 📐 UX: Add a dynamic scrollbar under each scrollable window.
 * 📐 UX: Better algorythm for scrollable window zooming.
+* 📐 UX: The Timeline (currentTime and loop) is easier to use.
 * 🤖 MIDI: Handle velocity of MIDI devices.
 
 #### [0.45.0](https://gridsound.com/daw) (current version)
