@@ -1,8 +1,9 @@
 #### What the current version number `0.45.0` means?
 
-The first `0.` is to highlight the fact that GridSound is still in a alpha version.  
+The first `0.` is to highlight the fact that GridSound is still in a alpha mood.  
 The `45` means we have 45 different versions of GridSound containing at least one new audio feature (a new Fx, or a new oscillator param).  
-The last number is for the intermediate versions: fixing, optimisation or any non-audio feature, the last number is reseted after the 2nd one increases (the little fixes will not be listed here).  
+The last number is for the intermediate versions: fixing, optimisation or any non-audio feature.  
+The last number is reseted after the 2nd one increases (the little fixes will not be listed here).  
 
 ------------------------------------------------
 
