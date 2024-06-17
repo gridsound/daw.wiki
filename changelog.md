@@ -6,6 +6,7 @@ Little fixes are not shown here
 #### next version
 * 📐 UX: Add a dynamic scrollbar under each scrollable window.
 * 📐 UX: Better algorythm for scrollable window zooming.
+* 🤖 MIDI: Handle velocity of MIDI devices.
 
 #### [0.45.0](https://gridsound.com/daw) (current version)
 * 💥 **Effects: add the WaveShaper effect.**
