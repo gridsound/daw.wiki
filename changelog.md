@@ -8,11 +8,11 @@ The last number is reseted after the 2nd one increases (the little fixes will no
 ------------------------------------------------
 
 #### ready for the next version
+* 🌊 **Synth: Oscillator's Phaze can now be changed.**
+* 🤖 **MIDI: Handle velocity of MIDI devices.**
 * 📐 UX: Add a dynamic scrollbar under each scrollable window.
 * 📐 UX: Better algorythm for scrollable window zooming.
 * 📐 UX: The Timeline (currentTime and loop) is easier to use.
-* 🤖 MIDI: Handle velocity of MIDI devices.
-* 🌊 **Synth: Oscillator's Phaze can now be changed.**
 
 #### [0.45.0](https://gridsound.com/daw) (current version)
 * 💥 **Effects: add the WaveShaper effect.**
