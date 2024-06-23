@@ -245,7 +245,7 @@ The last number is reseted after the 2nd one increases (the little fixes will no
 * 🩹 **Fix: no more issue with offset while rendering.**
 
 #### 0.17.0
-* `Ctrl+B` to copy-paste the current selection.
+* ⌨️ Shortcut: `Ctrl+B` to copy-paste the current selection.
 * Render popup: a popup to handle the rendering.
 * 🩹 Fix: several fix.
 
@@ -278,7 +278,7 @@ The last number is reseted after the 2nd one increases (the little fixes will no
 #### 0.13.2
 * 🌊 **Synth: possibility to create different synthesizers, with different patterns.**
 * 🎹 Pianoroll: fix [#30](https://github.com/gridsound/daw/issues/30).
-* Shortcuts: the `Alt` or `Ctrl` keys can be used for all the shortcuts [#29](https://github.com/gridsound/daw/issues/29).
+* ⌨️ Shortcut: the `Alt` or `Ctrl` keys can be used for all the shortcuts [#29](https://github.com/gridsound/daw/issues/29).
 * 📐 UX: add CSS cursor feedback while resizing the panels [#28](https://github.com/gridsound/daw/issues/28).
 * Controls: the pattern and the main grid are now playing in loop by default.
 
@@ -296,7 +296,7 @@ The last number is reseted after the 2nd one increases (the little fixes will no
 
 #### 0.10.3
 * Help: Add a popup to show all the keyboard/mouse shortcuts.
-* Shortcuts: Change many keyboard shortcuts, `Ctrl+Z` become `Alt+Z` etc. to a better cross-compatibility.
+* ⌨️ Shortcut: Change many keyboard shortcuts, `Ctrl+Z` become `Alt+Z` etc. to a better cross-compatibility.
 * 🩹 Fix: Add/fix some grid events for Mac users (scroll horizontal).
 * 🩹 Fix: No more problem after resizing the app.
 
@@ -324,9 +324,9 @@ The last number is reseted after the 2nd one increases (the little fixes will no
 * **The feedback loop while playing is now finally ready :)**
 
 #### 0.7.2
-* `Ctrl+A`, select all the blocks of the selected grid.
-* `Ctrl+D`, deselect all the selected blocks of the selected grid.
-* At the launch of GridSound, the *piano roll* is now showing the middle of the keyboard.
+* ⌨️ Shortcut: `Ctrl+A`, select all the blocks of the selected grid.
+* ⌨️ Shortcut: `Ctrl+D`, deselect all the selected blocks of the selected grid.
+* 🎹 Pianoroll: At start the *pianoroll* is now showing the middle of the keyboard.
 
 #### 0.7.1
 * 🎹 **Add two more octaves in the low frequencies.**
