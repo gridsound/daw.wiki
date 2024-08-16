@@ -1,7 +1,7 @@
 #### What the current version number `0.45.0` means?
 
 The first `0.` is to highlight the fact that GridSound is still in a alpha mood.  
-The `45` means we have 45 different versions of GridSound containing at least one new audio feature (it could be a new Fx, or a new oscillator's param for example).  
+The `45` means we have 45 different versions of GridSound containing at least one new audio feature (it could be a new effect or simply a new oscillator's param for example).  
 The last number is for the intermediate versions: fixing, optimisation or any non-audio feature.  
 The last number is reseted after the 2nd one increases (the little fixes will not be listed here).  
 
@@ -11,6 +11,7 @@ The last number is reseted after the 2nd one increases (the little fixes will no
 * 🌊 **Synth: Oscillator's Phaze can now be changed.**
 * 🤖 **MIDI: Handle velocity of MIDI devices.**
 * 🎚️ Mixer: Add a VU meter plugged on the selected channel.
+* 🎚️ Mixer: A toggle to switch between frequency or timeDomain visualisation.
 * 📐 UX: Add a dynamic scrollbar under each scrollable window.
 * 📐 UX: Better algorythm for scrollable window zooming.
 * 📐 UX: The Timeline (currentTime and loop) is easier to use.
