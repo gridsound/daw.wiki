@@ -1,13 +1,13 @@
-#### What the current version number `0.45.0` means?
+#### What the current version number `0.46.0` means?
 
 The first `0.` is to highlight the fact that GridSound is still in a alpha mood.  
-The `45` means we have 45 different versions of GridSound containing at least one new audio feature (it could be a new effect or simply a new oscillator's param for example).  
+The `46` means we have 46 different versions of GridSound containing at least one new audio feature (it could be a new effect or simply a new oscillator's param for example).  
 The last number is for the intermediate versions: fixing, optimisation or any non-audio feature.  
 The last number is reseted after the 2nd one increases (the little fixes will not be listed here).  
 
 ------------------------------------------------
 
-#### ready for the next version
+#### [0.46.0](https://gridsound.com/daw) (current version)
 * 🌊 **Synth: Oscillator's Phaze can now be changed.**
 * 🤖 **MIDI: Handle velocity of MIDI devices.**
 * 🎚️ Mixer: Add a VU meter plugged on the selected channel.
@@ -17,7 +17,7 @@ The last number is reseted after the 2nd one increases (the little fixes will no
 * 📐 UX: The Timeline (currentTime and loop) is easier to use.
 * 🩹 Fix: No more crash when we move a pattern inside a muted track.
 
-#### [0.45.0](https://gridsound.com/daw) (current version)
+#### [0.45.0](https://gridsound.com/daw/old/0.45.0)
 * 💥 **Effects: add the WaveShaper effect.**
 
 #### [0.44.0](https://gridsound.com/daw/old/0.44.0)
