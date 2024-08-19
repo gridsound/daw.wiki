@@ -15,6 +15,7 @@ The last number is reseted after the 2nd one increases (the little fixes will no
 * 📐 UX: Add a dynamic scrollbar under each scrollable window.
 * 📐 UX: Better algorythm for scrollable window zooming.
 * 📐 UX: The Timeline (currentTime and loop) is easier to use.
+* 🩹 Fix: No more crash when we move a pattern inside a muted track.
 
 #### [0.45.0](https://gridsound.com/daw) (current version)
 * 💥 **Effects: add the WaveShaper effect.**
