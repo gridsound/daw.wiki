@@ -7,6 +7,15 @@ The last number is reseted after the 2nd one increases (the little fixes will no
 
 ------------------------------------------------
 
+#### 1.46.0 (next version)
+* ☁️ The DAW's URL has changed: `gridsound.com/daw` ➡️ `daw.gridsound.com`.
+* ☁️ The DAW is able to open other users' composition in readOnly mode (if the compo is set as "opensource").
+* ☁️ The DAW will no more show your compositions list from your account (you will have to open it from the website (gridsound.com)).
+* 📐 UX: The Undo/Redo buttons are next to the Play/Stop ones.
+* 🎨 UI: The Tempo and TimeDivision popup has been redesign.
+
+------------------------------------------------
+
 #### [0.46.0](https://gridsound.com/daw) (current version)
 * 🌊 **Synth: Oscillator's Phaze can now be changed.**
 * 🤖 **MIDI: Handle velocity of MIDI devices.**
