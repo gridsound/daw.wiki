@@ -2,7 +2,7 @@ Here you have access to all the previous version of the app, if one day, one of 
 
 **current version** ➡️ `0.46.0`
 
-[**`0.46.0`**](https://gridsound.com/daw)  
+[`0.46.0`](https://gridsound.com/daw/0.46.0)  
 [`0.45.0`](https://gridsound.com/daw/0.45.0)  
 [`0.44.0`](https://gridsound.com/daw/0.44.0)  
 [`0.43.1`](https://gridsound.com/daw/0.43.1) [`0.43.0`](https://gridsound.com/daw/0.43.0)  
