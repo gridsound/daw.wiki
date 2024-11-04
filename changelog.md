@@ -1,9 +1,9 @@
 #### What the current version number `0.46.0` means?
 
 The first `0.` is to highlight the fact that GridSound is still in a alpha mood.  
-The `46` means we have 46 different versions of GridSound containing at least one new audio feature (it could be a new effect or simply a new oscillator's param for example).  
-The last number is for the intermediate versions: fixing, optimisation or any non-audio feature.  
-The last number is reseted after the 2nd one increases (the little fixes will not be listed here).  
+The `46` means we had 46 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
+The last number is for intermediate versions: fixing, optimisation or any non-audio changes.  
+The last number is reset after the 2nd one increases (the little fixes will not be listed here).  
 
 ------------------------------------------------
 
