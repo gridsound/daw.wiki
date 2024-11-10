@@ -7,7 +7,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 
-#### 1.46.0 (next version)
+#### [1.46.0](https://daw.gridsound.com/) (current version)
 * ☁️ The DAW's URL has changed: `gridsound.com/daw` ➡️ `daw.gridsound.com`.
 * ☁️ The DAW is able to open other users' composition in readOnly mode (if the compo is set as "opensource").
 * ☁️ The DAW will no more show your compositions list from your account (you will have to open it from the website (gridsound.com)).
@@ -16,7 +16,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 
-#### [0.46.0](https://gridsound.com/daw) (current version)
+#### [0.46.0](https://gridsound.com/daw/0.46.0)
 * 🌊 **Synth: Oscillator's Phaze can now be changed.**
 * 🤖 **MIDI: Handle velocity of MIDI devices.**
 * 🎚️ Mixer: Add a VU meter plugged on the selected channel.
