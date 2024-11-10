@@ -11,6 +11,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 * ☁️ The DAW is able to open other users' composition in readOnly mode (if the compo is set as "opensource").
 * ☁️ The DAW will no more show your compositions list from your account (you will have to open it from the website (gridsound.com)).
 * 📐 UX: The Undo/Redo buttons are next to the Play/Stop ones.
+* 📐 UX: The Undo/Redo list has been removed (it will come back inside a separate window).
 * 🎨 UI: The Tempo and TimeDivision popup has been redesign.
 
 ------------------------------------------------
