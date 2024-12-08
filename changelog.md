@@ -1,18 +1,23 @@
-#### What the current version number `1.46.0` means?
+#### What the current version number `1.47.0` means?
 
-The `46` means we had 46 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
+The `47` means we had 46 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
 The last number is for intermediate versions: fixing, optimisation or any non-audio changes.  
 The last number is reset after the 2nd one increases (the little fixes will not be listed here).  
 
 ------------------------------------------------
 
-#### [1.46.0](https://daw.gridsound.com/) (current version)
+#### [1.47.0](https://daw.gridsound.com/) (current version)
+* 💥 **Effects: add the Reverb effect.**
+* 📐 UX: The Mixer has a better "new effect" button.
+* 🎨 UI: All the effects share the same design and colors.
+
+#### [1.46.0](https://daw.gridsound.com/1.46.0)
 * ☁️ The DAW's URL has changed: `gridsound.com/daw` ➡️ `daw.gridsound.com`.
 * ☁️ The DAW is able to open other users' composition in readOnly mode (if the compo is set as "opensource").
 * ☁️ The DAW will no more show your compositions list from your account (you will have to open it from the website (gridsound.com)).
 * 📐 UX: The Undo/Redo buttons are next to the Play/Stop ones.
 * 📐 UX: The Undo/Redo list has been removed (it will come back inside a separate window).
-* 🎨 UI: The Tempo and TimeDivision popup has been redesign.
+* 📐 UX: The Tempo and TimeDivision popup has been redesign.
 
 ------------------------------------------------
 
