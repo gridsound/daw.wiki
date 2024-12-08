@@ -11,7 +11,7 @@
 ---
 
 Follow *GridSound* on the web
-  * [Twitter](https://twitter.com/gridsound)
+  * [Bluesky](https://gridsound.bsky.social)
   * [Discord](https://discord.gg/NUYxHAg)
   * [Facebook](https://www.facebook.com/gridsound)
   * [YouTube](https://youtube.com/@gridsound)
