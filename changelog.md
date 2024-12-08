@@ -1,6 +1,6 @@
 #### What the current version number `1.47.0` means?
 
-The `47` means we had 46 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
+The `47` means we had 47 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
 The last number is for intermediate versions: fixing, optimisation or any non-audio changes.  
 The last number is reset after the 2nd one increases (the little fixes will not be listed here).  
 
