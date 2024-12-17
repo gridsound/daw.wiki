@@ -7,7 +7,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 ------------------------------------------------
 
 #### [1.47.1](https://daw.gridsound.com/) (current version)
-🩹 Fix: Pressing play will start the correct focused window.
+* 🩹 Fix: Pressing play will start the correct focused window.
 
 #### [1.47.0](https://daw.gridsound.com/1.47.0)
 * 💥 **Effects: add the Reverb effect.**
