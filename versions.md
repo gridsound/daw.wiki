@@ -1,3 +1,7 @@
+Since the `1.46.0` version, we do not store anymore the previous versions.
+
+---
+
 Here you have access to all the previous version of the app, if one day, one of your composition doesn't work anymore due to an update, then you could maybe reload it back in the older versions.
 
 [`0.46.0`](https://gridsound.com/daw/0.46.0)  
