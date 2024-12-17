@@ -1,4 +1,4 @@
-#### What the current version number `1.47.1` means?
+#### What the current version number `1.47.2` means?
 
 The `47` means we had 47 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
 The last number is for intermediate versions: fixing, optimisation or any non-audio changes.  
@@ -6,11 +6,15 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 
-#### 1.47.1 (current version)
+#### 1.47.2 (current version)
+* 📐 UX: Each window has its own play/pause/stop controls.
+
+#### 1.47.1
 * 🩹 Fix: Pressing play will start the correct focused window.
 
 #### 1.47.0
 * 💥 **Effects: add the Reverb effect.**
+* 🩹 Fix: WaveShapper effect.
 * 📐 UX: The Mixer has a better "new effect" button.
 * 🎨 UI: All the effects share the same design and colors.
 
