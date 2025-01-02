@@ -6,7 +6,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 
-#### next
+#### 1.48.0 (next)
 * 🌊 **Synth: Pitch envelope.**
 * 📐 UX: Each scrolling window has an `autoscroll` toggle button, to follow the currentTime automatically.
 
