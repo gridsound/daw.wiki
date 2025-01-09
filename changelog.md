@@ -8,6 +8,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 #### 1.49.0 (current version)
 * 🌊 **Synth: Fix the stereo panner. The native WebAudio stereoPannerNode doesn't act how it should in this context so we now use our own gswaStereoPanner everywhere.**
+* 🩹 Fix: The keyboard shortcuts (eg. Ctrl+Z) now work with CapsLock too.
 
 #### 1.48.0
 * 🌊 **Synth: Pitch envelope.**
