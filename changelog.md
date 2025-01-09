@@ -7,7 +7,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 ------------------------------------------------
 
 #### ??? (next)
-* 🌊 **Synth: Stereo panner improvement/fix. The native WebAudio stereoPannerNode doesn't act how it should in this context so we now use our own gswaStereoPanner everywhere.**
+* 🌊 **Synth: Fix the stereo panner. The native WebAudio stereoPannerNode doesn't act how it should in this context so we now use our own gswaStereoPanner everywhere.**
 
 #### 1.48.0 (current version)
 * 🌊 **Synth: Pitch envelope.**
