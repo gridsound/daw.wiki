@@ -6,6 +6,9 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 
+#### ??? (next)
+* 🌊 **Synth: Stereo panner improvement/fix. The native WebAudio stereoPannerNode doesn't act how it should in this context so we now use our own gswaStereoPanner everywhere.**
+
 #### 1.48.0 (current version)
 * 🌊 **Synth: Pitch envelope.**
 * 📐 UX: Each scrolling window has an `autoscroll` toggle button, to follow the currentTime automatically.
