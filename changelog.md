@@ -7,9 +7,9 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 ------------------------------------------------
 
 #### next
-🌊 **Synth: add the LFO pitch.**
-🩹 Fix: Synth's LFO gain square wave now goes fully between 0 and 1, before it was never really mute due to periodic wave normalization.
-🎨 UI: Update the minimap loop appearance.
+* 🌊 **Synth: add the LFO pitch.**
+* 🩹 Fix: Synth's LFO gain square wave now goes fully between 0 and 1, before it was never really mute due to periodic wave normalization.
+* 🎨 UI: Update the minimap loop appearance.
 
 #### 1.48.1 - 2025-01-11 (current version)
 * 🌊 Synth: Fix the stereo panner. The native WebAudio stereoPannerNode doesn't act how it should in this context so we now use our own gswaStereoPanner everywhere.
