@@ -6,27 +6,27 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 
-#### 1.48.1 (current version)
+#### 1.48.1 - 2025-01-11 (current version)
 * 🌊 Synth: Fix the stereo panner. The native WebAudio stereoPannerNode doesn't act how it should in this context so we now use our own gswaStereoPanner everywhere.
 * 🩹 Fix: The keyboard shortcuts (eg. Ctrl+Z) now work with CapsLock too.
 
-#### 1.48.0
+#### 1.48.0 - 2025-01-05
 * 🌊 **Synth: Pitch envelope.**
 * 📐 UX: Each scrolling window has an `autoscroll` toggle button, to follow the currentTime automatically.
 
-#### 1.47.2
+#### 1.47.2 - 2024-12-17
 * 📐 UX: Each window has its own play/pause/stop controls.
 
-#### 1.47.1
+#### 1.47.1 - 2024-12-14
 * 🩹 Fix: Pressing play will start the correct focused window.
 
-#### 1.47.0
+#### 1.47.0 - 2024-12-08
 * 💥 **Effects: add the Reverb effect.**
 * 🩹 Fix: WaveShapper effect.
 * 📐 UX: The Mixer has a better "new effect" button.
 * 🎨 UI: All the effects share the same design and colors.
 
-#### 1.46.0
+#### 1.46.0 - 2024-11-09
 * ☁️ The DAW's URL has changed: `gridsound.com/daw` ➡️ `daw.gridsound.com`.
 * ☁️ The DAW is able to open other users' composition in readOnly mode (if the compo is set as "opensource").
 * ☁️ The DAW will no more show your compositions list from your account (you will have to open it from the website (gridsound.com)).
@@ -36,7 +36,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 
-#### 0.46.0
+#### 0.46.0 - 2024-08-19
 * 🌊 **Synth: Oscillator's Phaze can now be changed.**
 * 🤖 **MIDI: Handle velocity of MIDI devices.**
 * 🎚️ Mixer: Add a VU meter plugged on the selected channel.
@@ -46,10 +46,10 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 * 📐 UX: The Timeline (currentTime and loop) is easier to use.
 * 🩹 Fix: No more crash when we move a pattern inside a muted track.
 
-#### 0.45.0
+#### 0.45.0 - 2024-05-06
 * 💥 **Effects: add the WaveShaper effect.**
 
-#### 0.44.0
+#### 0.44.0 - 2024-04-15
 * 📦 Patterns: Buffers can now be cloned.
 * 📦 **Patterns: Buffers can now be reversed.**
 * ⚙️ Settings: Key notation CDEFGAB/DoRéMi/etc.
@@ -57,28 +57,28 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 #### 0.43.1
 * 🎹 Pianoroll: Clicking on a key or moving it will launch a preview sound.
 
-#### 0.43.0
+#### 0.43.0 - 2024-02-14
 * 🌊 **Synth: Buffers can be used in the synth.**
 * 🌊 **Synth: Type `noise` is now stereo + random start offset.**
 * 📦 Patterns: Possibility to drag and drop a buffer directly from the library to the drumrows or in a synth or in the composition window.
 * 📦 Patterns: parse the buffers' name to set the BPM correctly if it's in the title.
 
-#### 0.42.0
+#### 0.42.0 - 2023-09-10
 * 🌊 **Synth: new type `noise`.**
 * 🎨 UI: The windows are darker.
 * 🎨 UI: The blocks/patterns are more discernible with little borders/shadows.
 
-#### 0.41.1
+#### 0.41.1 - 2023-06-17
 * 📐 UX: fix the patterns' panels.
 
-#### 0.41.0
+#### 0.41.0 - 2023-06-11
 * 🥁 **Drums: Step splitting, double clicking on a drum or a drumcut to divide it.**
 * 🤖 **MIDI: Possibility to drop a single-track midi file on the pianoroll.**
 
-#### 0.40.3
+#### 0.40.3 - 2023-04-18
 * 🪟 Windows: no more minimize button, only maximize and close.
 
-#### 0.40.2
+#### 0.40.2 - 2023-03-24
 * 📐 UX: Now when you click a slider you can use the mouse wheel to get the exact value you want.
 * 🎨 UI: Reduce the size of the patterns and the libraries.
 * 🪟 Windows: There are now two sliders to handling the zoom X/Y. **[[tweet](https://twitter.com/gridsound/status/1667635347834937358)]**
@@ -86,54 +86,54 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 * 🪟 Windows: The windows can't be moved where you can't reach them again.
 * 🪟 Windows: Closing a windows now free the content, meaning the app will take less memory and CPU if you want to only use the pianoroll for example.
 
-#### 0.40.1
+#### 0.40.1 - 2023-03-13
 * 🎚️ Mixer: Each channel now contains a small visual stack to see all its effects. **[[tweet](https://twitter.com/gridsound/status/1667635346010505220)]**
 * 🎨 UI: Little changes everywhere.
 * ⚖️ Policy: The cookie check has been moved at the gate instead of being mixed in the code.
 
-#### 0.40.0
+#### 0.40.0 - 2023-02-06
 * 🌊 **Synth: Unison.** **[[tweet](https://twitter.com/gridsound/status/1667635351345672193)]**
 * 🤖 **MIDI: Handle piano midi devices.**
 * 📻 Samples: make it retractable.
 * 🎚️ Mixer: move the effects next to the channels inside a new Mixer window. **[[tweet](https://twitter.com/gridsound/status/1667635344370458627)]**
 
-#### 0.39.2
+#### 0.39.2 - 2022-12-18
 * 🌊 Synth: fix, reformat the older composition with detunefine ([#85](https://github.com/gridsound/daw/issues/85)).
 * 🌊 **Synth: fix, start the oscillators always in the same order.**
 * 🌊 Synth: fix, when an oscillator changes it will apply the change instantaneously in the pianoroll.
 * Patternroll: muting tracks is now applied instantaneously to the audio feedback.
 * 📻 Samples: show the used samples in blue.
 
-#### 0.39.0
+#### 0.39.0 - 2022-12-10
 * 🌊 **Synth: the oscillators now have a fine detune parameter ([#83](https://github.com/gridsound/daw/issues/83)).** **[[tweet](https://twitter.com/gridsound/status/1601787173694734337)]**
 * 🎹 **Pianoroll: the root octave can be change for keyboard playing ([#82](https://github.com/gridsound/daw/issues/82)).** **[[tweet](https://twitter.com/gridsound/status/1667635349563092993)]**
 * 📐 UX: bind the Backspace key on the Delete key.
 
-#### 0.38.0
+#### 0.38.0 - 2022-11-23
 * 💥 **Effects: add the Delay effect.**
 
-#### 0.37.2
+#### 0.37.2 - 2022-09-11
 * 📻 Samples: fix, after reloading a composition the samples was not loading again.
 * 🎨 UI: make the daw's header (all the controller etc.) smaller.
 
-#### 0.37.1
+#### 0.37.1 - 2022-09-02
 * 📦 Patterns: dropped buffers will now appear on the library panel (in the "local" side).
 * 🎨 UI: make the windows' header smaller.
 * 🎨 UI: reduce the animation of the popups.
 
-#### 0.37.0
+#### 0.37.0 - 2022-07-24
 * 📻 **Samples: Add a new sample library (151 samples).**
 * 🎨 UI: Make the patterns in the left panel smaller.
 
-#### 0.36.3
+#### 0.36.3 - 2022-07-03
 * 🩹 Fix: some fixes related to the currentTime and the focus between the windows.
 * ✂️ Slicer: can now set a inner loop.
 * 🪟 Windows: the blocks/patterns window is now a resizable panel on the left.
 
-#### 0.36.2
+#### 0.36.2 - 2022-05-30
 * 🩹 Massive rewrite of the wrap of the DAW itself.
 
-#### 0.36.0
+#### 0.36.0 - 2021-12-12
 * ✂️ **Slicer: introduce a new pattern type, the slices.**
 
 #### 0.35.0
@@ -142,40 +142,40 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 * 📦 Patterns: the *drumcuts* are shown as a thin bar into the drums patterns' preview.
 * 🩹 Fix: many fixes related to the pattern of type buffers when they do not have their data loaded yet, and about undoing a buffer deletion.
 
-#### 0.34.0
+#### 0.34.0 - 2021-05-16
 * 🌊 **Synth: add a gain envelop (AHDSR).**
 * ⚙️ Settings: we can now change the audioContext's sampleRate for live feedback.
 
-#### 0.33.1
+#### 0.33.1 - 2021-03-21
 * 🎹 **Pianoroll: each key can have a special LFO speed and amplitude.**
 
-#### 0.32.7
+#### 0.32.7 - 2021-01-04
 * 🩹 Fix: Muted tracks and muted channels were not reloading well.
 * 🩹 Fix: [#63](https://github.com/gridsound/daw/issues/63), some bugs related to the drumrows were still there since the rewrite of the 0.32.2 version.
 * Controls: a new button next to play/stop to restart the audio engine.
 
-#### 0.32.4
+#### 0.32.4 - 2020-11-26
 * Time numbering: the timelines and the clock are now counting the measures instead of the beats. **[[tweet](https://twitter.com/gridsound/status/1334602224639598592)]**
 * Time numbering: it's now possible, in the settings to makes the measures start counting from 0 instead of 1. **[[tweet](https://twitter.com/gridsound/status/1334603255574384646)]**
 
-#### 0.32.2
+#### 0.32.2 - 2020-10-16
 * 🩹 Performance: an important optimization on the Drums, Piano and Composition windows, there is now only one scrolling area on each window, no more scroll-linked elements. **[[tweet](https://twitter.com/gridsound/status/1317859702353649664)]**
 
-#### 0.32.0
+#### 0.32.0 - 2020-07-25
 * 🥁 **Drums: a pan slider for each row.**
 * 🥁 **Drums: a gain/pan/detune attribute for each drum.** **[[tweet](https://twitter.com/gridsound/status/1287157790130212866)]**
 
-#### 0.31.0
+#### 0.31.0 - 2020-07-13
 * 🌊 **Synth: LFO, handle negative amplitude.** **[[tweet](https://twitter.com/gridsound/status/1282729980825395200)]**
 * 🩹 Fix: Don't crash when we want to use two effects in the same channel.
 
-#### 0.30.0
+#### 0.30.0 - 2020-06-26
 * 🥁 **Drums: a gain and a pitch slider for each row.** **[[tweet](https://twitter.com/gridsound/status/1276386856393936896)]**
 
-#### 0.29.0
+#### 0.29.0 - 2020-06-21
 * 🥁 **Drums: introduce the *drumcut*, a stop button on each drum to stop all the previous drums on the same row.** **[[tweet](https://twitter.com/gridsound/status/1274876948318171136)]**
 
-#### 0.28.6
+#### 0.28.6 - 2020-06-05
 * TimeSignature: changing the time signature will update the composition and patterns' duration accordingly.
 * 🌊 Synth: fix the LFO background when the time signature changes.
 * 🥁 Drums: fix the time slider when the drums was selected.
@@ -187,7 +187,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 * TimeSignature: fix undo bug.
 * 🪟 Windows: reduce the size of the title bar of each windows.
 
-#### 0.28.2
+#### 0.28.2 - 2020-03-20
 * Composition: fix a bug related to `drums` blocks' scheduler.
 * 🪟 Windows: magnetism, each window will naturally stick or align itself with the others.
 
@@ -196,7 +196,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 * 🥁 Drums: display all the started drums playing with cursors on the waves.
 * 🥁 Drums: left/right click on drumrows will start/stop their buffers. **[[tweet](https://twitter.com/gridsound/status/1236022176211521536)]**
 
-#### 0.28.0
+#### 0.28.0 - 2020-02-16
 * 🥁 **Drums: a really basic drum loop editor.** **[[tweet](https://twitter.com/gridsound/status/1229172572773928963)]**
 
 #### 0.27.1
