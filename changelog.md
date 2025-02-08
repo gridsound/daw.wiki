@@ -147,7 +147,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 * ⚙️ Settings: we can now change the audioContext's sampleRate for live feedback.
 
 #### 0.33.1 - 2021-03-21
-* 🎹 **Pianoroll: each key can have a special LFO speed and amplitude.**
+* 🎹 **Pianoroll: each key can have a special LFO gain speed and amplitude.**
 
 #### 0.32.7 - 2021-01-04
 * 🩹 Fix: Muted tracks and muted channels were not reloading well.
@@ -166,7 +166,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 * 🥁 **Drums: a gain/pan/detune attribute for each drum.** **[[tweet](https://twitter.com/gridsound/status/1287157790130212866)]**
 
 #### 0.31.0 - 2020-07-13
-* 🌊 **Synth: LFO, handle negative amplitude.** **[[tweet](https://twitter.com/gridsound/status/1282729980825395200)]**
+* 🌊 **Synth: LFO gain, handle negative amplitude.** **[[tweet](https://twitter.com/gridsound/status/1282729980825395200)]**
 * 🩹 Fix: Don't crash when we want to use two effects in the same channel.
 
 #### 0.30.0 - 2020-06-26
