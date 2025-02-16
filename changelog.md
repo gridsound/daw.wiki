@@ -6,7 +6,8 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 #### next
-* 📐 UX: Synth's noise is no more findable into a oscillator wave list, but has a special place in the synthesizer.
+* 🌊 **Synth: In addition of White noise, we now have Pink and Brown noises too.**
+* 📐 UX: Synth's noise is at a difference place.
 
 #### 1.49.0 - 2025-02-13 (current version)
 * 🌊 **Synth: add the LFO pitch.**
