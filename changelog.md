@@ -8,6 +8,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 #### next
 * 🌊 **Synth: In addition of White noise, we now have Pink and Brown noises too.**
 * 📐 UX: Synth's noise is at a difference place.
+* 🩹 Fix: the Sliders was sometime not working.
 
 #### 1.49.0 - 2025-02-13 (current version)
 * 🌊 **Synth: add the LFO pitch.**
@@ -31,7 +32,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 #### 1.47.0 - 2024-12-08
 * 💥 **Effects: add the Reverb effect.**
-* 🩹 Fix: WaveShapper effect.
+* 💥 Effects: Fix the WaveShapper effect.
 * 📐 UX: The Mixer has a better "new effect" button.
 * 🎨 UI: All the effects share the same design and colors.
 
