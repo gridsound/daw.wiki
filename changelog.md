@@ -1,16 +1,16 @@
-#### What the current version number `1.49.0` means?
+#### What the current version number `1.50.0` means?
 
-The `49` means we had 49 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
+The `50` means we had 50 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
 The last number is for intermediate versions: fixing, optimisation or any non-audio changes.  
 The last number is reset after the 2nd one increases (the little fixes will not be listed here).  
 
 ------------------------------------------------
-#### next
+#### 1.50.0 - 2025-02-18 (current version)
 * 🌊 **Synth: In addition of White noise, we now have Pink and Brown noises too.**
 * 📐 UX: Synth's noise is at a difference place.
 * 🩹 Fix: the Sliders was sometime not working.
 
-#### 1.49.0 - 2025-02-13 (current version)
+#### 1.49.0 - 2025-02-13
 * 🌊 **Synth: add the LFO pitch.**
 * 🌊 Synth: Fix the LFO gain square wave, now it oscillate fully between 0 and 1, before it was never really mute due to periodic wave normalization.
 * 💥 Effects: Filter has now a live analyser showing exactly which frenquences are impacted.
