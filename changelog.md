@@ -279,16 +279,16 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 #### 0.17.2
 * Possibility to load a composition via `.../daw/#cmp=https://.../file.gs`.
-* **Patternroll: The loop selection is now savable and undo/redoable.**
+* Patternroll: The loop selection is now savable and undo/redoable.
 * 🎹 Pianoroll: fix, gain/pan/duration default value are reset when a pattern is open.
 
 #### 0.17.1
 * CSS: adjust the min/max panels size.
-* 🩹 **Fix: no more issue with offset while rendering.**
+* 🩹 Fix: no more issue with offset while rendering.
 
 #### 0.17.0
+* **Render popup: a popup to handle the rendering.**
 * ⌨️ Shortcut: `Ctrl+B` to copy-paste the current selection.
-* Render popup: a popup to handle the rendering.
 * 🩹 Fix: several fix.
 
 #### 0.16.0
