@@ -6,8 +6,8 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 #### next
-* 🌊 **Synth: Each oscillator can now have a custom wave.**
-* 💥 **Effects: WaveShapper, the curve can be edited with many types of curve (not only straight line).**
+* 🌊 **Synth: Each oscillator now have an editable custom wave.**
+* 💥 **Effects: WaveShaper, the shaping curve can be more complex with wave, arc, etc. (not only straight line).**
 
 #### 1.50.0 - 2025-02-18 (current version)
 * 🌊 **Synth: In addition of White noise, we now have Pink and Brown noises too.**
@@ -36,7 +36,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 #### 1.47.0 - 2024-12-08
 * 💥 **Effects: add the Reverb effect.**
-* 💥 Effects: Fix the WaveShapper effect.
+* 💥 Effects: Fix the WaveShaper effect.
 * 📐 UX: The Mixer has a better "new effect" button.
 * 🎨 UI: All the effects share the same design and colors.
 
