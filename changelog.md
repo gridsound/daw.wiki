@@ -5,6 +5,10 @@ The last number is for intermediate versions: fixing, optimisation or any non-au
 The last number is reset after the 2nd one increases (the little fixes will not be listed here).  
 
 ------------------------------------------------
+#### next
+* 🌊 **Synth: Each oscillator can now have a custom wave.**
+* 💥 **Effects: WaveShapper, the curve can be edited with types of curve (not only straight line).**
+
 #### 1.50.0 - 2025-02-18 (current version)
 * 🌊 **Synth: In addition of White noise, we now have Pink and Brown noises too.**
 * 📐 UX: Synth's noise is at a difference place.
