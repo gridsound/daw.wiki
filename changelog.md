@@ -1,15 +1,15 @@
-#### What the current version number `1.50.0` means?
+#### What the current version number `1.51.0` means?
 
-The `50` means we had 50 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
+The `51` means we had 51 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
 The last number is for intermediate versions: fixing, optimisation or any non-audio changes.  
 The last number is reset after the 2nd one increases (the little fixes will not be listed here).  
 
 ------------------------------------------------
-#### next
+#### 1.51.0 - 2025-03-14 (current version)
 * 🌊 **Synth: Each oscillator now have an editable custom wave.**
 * 💥 **Effects: WaveShaper, the shaping curve can be more complex with wave, arc, etc. (not only straight line).**
 
-#### 1.50.0 - 2025-02-18 (current version)
+#### 1.50.0 - 2025-02-18
 * 🌊 **Synth: In addition of White noise, we now have Pink and Brown noises too.**
 * 📐 UX: Synth's noise is at a difference place.
 * 🩹 Fix: the Sliders was sometime not working.
