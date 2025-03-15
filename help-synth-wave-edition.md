@@ -3,4 +3,4 @@ You access to this area by clicking this button:
 ![](https://daw.gridsound.com/_/help-synth-wave-edition-0.svg)
 
 The oscillator will display this:  
-![](https://daw.gridsound.com/_/help-synth-wave-edition-1.png)
+![](https://daw.gridsound.com/_/help-synth-wave-edition-2.png)
