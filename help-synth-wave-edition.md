@@ -15,5 +15,11 @@ You can edit the curve by creating as many dot as you want by clicking anywhere.
 
 ---
 
-To delete a dot you have to right-click on it, and hit "delete".  
+To delete a dot you have to right-click on it and hit "delete".  
 ![](https://daw.gridsound.com/_/help-synth-wave-edition-4.png)  
+
+---
+
+Each dot can have a different type of curve, by default it's "curve".  
+You can interact with the circles between each two dots to change the curve or the number of stairs if the type is "stairs" or changing the number of waves if it's "sine-wave", etc.  
+![](https://daw.gridsound.com/_/help-synth-wave-edition-5.png)  
