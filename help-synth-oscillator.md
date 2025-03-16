@@ -13,9 +13,9 @@ In the GridSound's DAW an oscillator looks like this (with a `sawtooth` wave, th
 
 3️⃣ The two nested white sliders are controlling the pitch. The bigger one has a step of 1 [semiton](https://en.wikipedia.org/wiki/Semitone), while the little one has a step of 1% of a semiton.  
 
-4️⃣ Unison.  
+4️⃣ Those orange sliders are controlling the _Unison_ (aka chorus). The ticker slider is to set the number of voices, the one in the middle is to set the interval between each voice, and the last one on the right is the gain of the voices. The little graph on the left sums it all up.  
 
-5️⃣ The wave graphic.  
+5️⃣ The wave graphic, we can see two curves one blue and one red, those represent the two channel left and right.  
 
 6️⃣ The two little arrows lets you switching wave from one to another, you also can click on the name (here "sawtooth") to directly the one you prefer.  
 
