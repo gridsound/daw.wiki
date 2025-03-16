@@ -28,5 +28,5 @@ You can interact with the circles between each two dots to change the curve or t
 
 After editing a wave and going back by clicking the top-left arrow, you will this:  
 ![](https://daw.gridsound.com/_/help-synth-wave-edition-6.png)  
-
-
+The oscillator has the wave: `custom.s0.o0` selected (s0.o0 stands for synth-0 oscillator-0).  
+You still can select another wave and going back to the custom one later.  
