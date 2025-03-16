@@ -26,4 +26,4 @@ In the GridSound's DAW an oscillator looks like this (with a `sawtooth` wave, th
 9️⃣ This is an attempt to handle the _phase_, each oscillator start their wave at the begining, but it can be interesting to change that. Because WebAudio 
 doesn't handle this feature, this is not really changing the phase but it's a delay, somehow it's kind of doing the same.  
 
-🅰️ The little cross is to delete the oscillator.
+🅰️ Finally, you can delete the oscillator with this little cross.  
