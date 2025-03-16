@@ -12,3 +12,8 @@ Here you have a editable complex curve.
 
 You can edit the curve by creating as many dot as you want by clicking anywhere.  
 ![](https://daw.gridsound.com/_/help-synth-wave-edition-3.png)  
+
+---
+
+To delete a dot you have to right-click on it, and hit "delete".  
+![](https://daw.gridsound.com/_/help-synth-wave-edition-4.png)  
