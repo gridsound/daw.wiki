@@ -4,7 +4,7 @@
 ---
 
 [**Help**](https://github.com/gridsound/daw/wiki/help)  
-  * [Pianoroll](https://github.com/gridsound/daw/wiki/help-pianoroll)  
+  * [Synthesizer](https://github.com/gridsound/daw/wiki/help#the-synthesizer)  
   * [Keyboard shortcuts](https://github.com/gridsound/daw/wiki/Keyboard-shortcuts)  
 
 ---
