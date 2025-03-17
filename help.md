@@ -1,6 +1,6 @@
 This page is being written, please wait if there is not what you want
 
-### Syntheiszer
+### The Synthesizer
 * [envelopes](https://github.com/gridsound/daw/wiki/help-synth-envelopes) 🚧
 * [LFOs](https://github.com/gridsound/daw/wiki/help-synth-LFOs) 🚧
 * [noise](https://github.com/gridsound/daw/wiki/help-synth-noise)
