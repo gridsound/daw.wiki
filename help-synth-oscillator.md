@@ -9,7 +9,7 @@ In the GridSound's DAW an oscillator looks like this (with a `sawtooth` wave, th
 
 1️⃣ The slider on the full right is the `gain` meaning the volume of the oscillator corresponding of the height of the visual wave.  
 
-2️⃣ This is the `pan` meaning "panoramique", controlling the balance between left and right. On the screenshot the pan is not at `0` this is why we can see two overlapping waves on the graphic.  
+2️⃣ This is the `pan` meaning "panoramique", controlling the balance between left and right. On the screenshot the pan is not at `0` this is why we can see two overlapping waves on the graphic (5).  
 
 3️⃣ The two nested white sliders are controlling the pitch. The bigger one has a step of 1 [semiton](https://en.wikipedia.org/wiki/Semitone), while the little one has a step of 1% of a semiton.  
 
