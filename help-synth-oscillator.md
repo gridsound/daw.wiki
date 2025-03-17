@@ -21,7 +21,7 @@ In the GridSound's DAW an oscillator looks like this (with a `sawtooth` wave, th
 
 7️⃣ [The button to open the _wave-edition_ (click for more information).](https://github.com/gridsound/daw/wiki/help-synth-wave-edition)  
 
-8️⃣ This is a grip you can use (by clicking and drag) to reorder the oscillator between each others. This doesn't change the sound, just purely esthetic.  
+8️⃣ This is a grip you can use (by click and drag) to reorder the oscillator between each others. This doesn't change the sound, just purely esthetic.  
 
 9️⃣ This is an attempt to handle the _phase_, each oscillator start their wave at the begining, but it can be interesting to change that. Because WebAudio 
 doesn't handle this feature, this is not really changing the phase but it's a delay, somehow it's kind of doing the same.  
