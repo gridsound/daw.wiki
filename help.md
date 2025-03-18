@@ -1,7 +1,7 @@
 This page is being written, please wait if there is not what you want
 
 ### The Synthesizer
-* [envelopes](https://github.com/gridsound/daw/wiki/help-synth-envelopes) 🚧
+* [envelopes](https://github.com/gridsound/daw/wiki/help-synth-envelopes)
 * [LFOs](https://github.com/gridsound/daw/wiki/help-synth-LFOs) 🚧
 * [noise](https://github.com/gridsound/daw/wiki/help-synth-noise)
 * [oscillator](https://github.com/gridsound/daw/wiki/help-synth-oscillator)
