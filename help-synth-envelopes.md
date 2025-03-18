@@ -14,11 +14,10 @@ There is 5 settings:
 * 🅰️ `gain` and `pitch` are two tabs you can select to switch from the `gain` and `pitch` envelopes.  
 Each tab has its own toggle button to activate.  
 
+If you switch on the `pitch` envelope you will see this:  
+![](https://daw.gridsound.com/_/help-synth-envelopes-3.svg)  
+* 6️⃣ **Pitch**: In semiton, describing the peak of the envelope, it can be positive or negative.
+
 ---
 
 ![](https://daw.gridsound.com/_/help-synth-envelopes-0.svg)  
-
----
-
-![](https://daw.gridsound.com/_/help-synth-envelopes-2.svg)  
-![](https://daw.gridsound.com/_/help-synth-envelopes-3.svg)  
