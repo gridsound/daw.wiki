@@ -5,7 +5,12 @@ The last number is for intermediate versions: fixing, optimisation or any non-au
 The last number is reset after the 2nd one increases (the little fixes will not be listed here).  
 
 ------------------------------------------------
-#### 1.51.0 - 2025-03-14 (current version)
+#### 1.51.1 - 2025-03-19 (current version)
+* 📕 Help: Write the synthesizer documentation. [wiki/help](https://github.com/gridsound/daw/wiki/help)
+* 📕 Help: Clicking the top-right help icon will show/hide all the help links.
+* 📐 UX: Add some help links in the synthesizer.
+
+#### 1.51.0 - 2025-03-14
 * 🌊 **Synth: Each oscillator now have an editable custom wave.**
 * 💥 **Effects: WaveShaper, the shaping curve can be more complex with wave, arc, etc. (not only straight line).**
 
