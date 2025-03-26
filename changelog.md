@@ -7,6 +7,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 ------------------------------------------------
 #### next
 * 🌊 **Synth: Lowpass envelope.**
+* 🌊 **Synth: Improve how envelopes works with key shorter than the attack + hold + decay.**
 
 #### 1.51.1 - 2025-03-19 (current version)
 * 📕 Help: Write the synthesizer documentation. [wiki/help](https://github.com/gridsound/daw/wiki/help)
