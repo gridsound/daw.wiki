@@ -25,8 +25,8 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 * 🩹 Fix: The Sliders was sometime not working.
 
 #### 1.49.0 - 2025-02-13
-* 🌊 **Synth: Add the LFO pitch.**
-* 🌊 Synth: Fix the LFO gain square wave, now it oscillate fully between 0 and 1, before it was never really mute due to periodic wave normalization.
+* 🌊 **Synth: Add the pitch LFO.**
+* 🌊 Synth: Fix the gain LFO square wave, now it oscillate fully between 0 and 1, before it was never really mute due to periodic wave normalization.
 * 💥 Effects: Filter has now a live analyser showing exactly which frenquences are impacted.
 * 🎨 UI: Update the minimap loop appearance.
 
@@ -122,14 +122,14 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 * 🎚️ Mixer: move the effects next to the channels inside a new Mixer window. **[[tweet](https://twitter.com/gridsound/status/1667635344370458627)]**
 
 #### 0.39.2 - 2022-12-18
-* 🌊 Synth: fix, reformat the older composition with detunefine ([#85](https://github.com/gridsound/daw/issues/85)).
+* 🌊 Synth: fix, reformat the older composition with fine pitch ([#85](https://github.com/gridsound/daw/issues/85)).
 * 🌊 **Synth: fix, start the oscillators always in the same order.**
 * 🌊 Synth: fix, when an oscillator changes it will apply the change instantaneously in the pianoroll.
 * Patternroll: muting tracks is now applied instantaneously to the audio feedback.
 * 📻 Samples: show the used samples in blue.
 
 #### 0.39.0 - 2022-12-10
-* 🌊 **Synth: the oscillators now have a fine detune parameter ([#83](https://github.com/gridsound/daw/issues/83)).** **[[tweet](https://twitter.com/gridsound/status/1601787173694734337)]**
+* 🌊 **Synth: the oscillators now have a fine pitch parameter ([#83](https://github.com/gridsound/daw/issues/83)).** **[[tweet](https://twitter.com/gridsound/status/1601787173694734337)]**
 * 🎹 **Pianoroll: the root octave can be change for keyboard playing ([#82](https://github.com/gridsound/daw/issues/82)).** **[[tweet](https://twitter.com/gridsound/status/1667635349563092993)]**
 * 📐 UX: bind the Backspace key on the Delete key.
 
@@ -187,7 +187,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 #### 0.32.0 - 2020-07-25
 * 🥁 **Drums: a pan slider for each row.**
-* 🥁 **Drums: a gain/pan/detune attribute for each drum.** **[[tweet](https://twitter.com/gridsound/status/1287157790130212866)]**
+* 🥁 **Drums: a gain/pan/pitch attribute for each drum.** **[[tweet](https://twitter.com/gridsound/status/1287157790130212866)]**
 
 #### 0.31.0 - 2020-07-13
 * 🌊 **Synth: LFO gain, handle negative amplitude.** **[[tweet](https://twitter.com/gridsound/status/1282729980825395200)]**
@@ -224,8 +224,8 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 * 🥁 **Drums: a really basic drum loop editor.** **[[tweet](https://twitter.com/gridsound/status/1229172572773928963)]**
 
 #### 0.27.1
-* 🌊 **Synth: review the oscillators Detune.** **[[tweet](https://twitter.com/gridsound/status/1201314327250247681)]**
-* Add a second oscillator (-24detune) on the default synth.
+* 🌊 **Synth: review the oscillators pitch.** **[[tweet](https://twitter.com/gridsound/status/1201314327250247681)]**
+* 🌊 Add a second oscillator (-24 pitch) on the default synth.
 * 🪟 Windows: the windows can't be shrank too much anymore.
 
 #### 0.26.3
