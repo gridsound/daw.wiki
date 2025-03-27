@@ -6,8 +6,9 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 #### next
-* 🌊 **Synth: Lowpass envelope.**
+* 🌊 **Synth: Add a lowpass envelope.**
 * 🌊 **Synth: Improve how envelopes works with key shorter than the attack + hold + decay.**
+* 🌊 **Synth: Improve how pianoroll key's lowpass/highpass works.**
 
 #### 1.51.1 - 2025-03-19 (current version)
 * 📕 Help: Write the synthesizer documentation. [wiki/help](https://github.com/gridsound/daw/wiki/help)
@@ -21,10 +22,10 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 #### 1.50.0 - 2025-02-18
 * 🌊 **Synth: In addition of White noise, we now have Pink and Brown noises too.**
 * 📐 UX: Synth's noise is at a difference place.
-* 🩹 Fix: the Sliders was sometime not working.
+* 🩹 Fix: The Sliders was sometime not working.
 
 #### 1.49.0 - 2025-02-13
-* 🌊 **Synth: add the LFO pitch.**
+* 🌊 **Synth: Add the LFO pitch.**
 * 🌊 Synth: Fix the LFO gain square wave, now it oscillate fully between 0 and 1, before it was never really mute due to periodic wave normalization.
 * 💥 Effects: Filter has now a live analyser showing exactly which frenquences are impacted.
 * 🎨 UI: Update the minimap loop appearance.
@@ -34,7 +35,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 * 🩹 Fix: The keyboard shortcuts (eg. Ctrl+Z) now work with CapsLock too.
 
 #### 1.48.0 - 2025-01-05
-* 🌊 **Synth: Pitch envelope.**
+* 🌊 **Synth: Add a pitch envelope.**
 * 📐 UX: Each scrolling window has an `autoscroll` toggle button, to follow the currentTime automatically.
 
 #### 1.47.2 - 2024-12-17
