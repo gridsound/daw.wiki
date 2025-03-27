@@ -1,16 +1,16 @@
-#### What the current version number `1.51.0` means?
+#### What the current version number `1.52.0` means?
 
-The `51` means we had 51 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
+The `52` means we had 52 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
 The last number is for intermediate versions: fixing, optimisation or any non-audio changes.  
 The last number is reset after the 2nd one increases (the little fixes will not be listed here).  
 
 ------------------------------------------------
-#### next
+#### 1.52.0 - 2025-03-27 (current version)
 * 🌊 **Synth: Add a lowpass envelope.**
 * 🌊 **Synth: Improve how envelopes works with key shorter than the attack + hold + decay.**
 * 🌊 **Synth: Improve how pianoroll key's lowpass/highpass works.**
 
-#### 1.51.1 - 2025-03-19 (current version)
+#### 1.51.1 - 2025-03-19
 * 📕 Help: Write the synthesizer documentation. [wiki/help](https://github.com/gridsound/daw/wiki/help)
 * 📕 Help: Clicking the top-right help icon will show/hide all the help links.
 * 📐 UX: Add some help links in the synthesizer.
