@@ -12,7 +12,7 @@ On this image we can see 5 channels, with the _main_ one being the first one (on
   * **Mute**: This is a toggle button to mute or unmute a channel.
   * **Pan**: This circular slider is controlling the balance between left and right.
   * **Gain**: This is the volume slider.
-* 6️⃣ Those small clickable arrows are showing how the channels are connected with which others. The arrows are updated depending on which channel is currently selected.
+* 6️⃣ Those small clickable arrows are showing how the channels are connected with which others. The arrows are updated depending on which channel is currently selected. By default a channel is connected to the _main_ one, and the _main_ one is connected to your speakers.
 * 7️⃣ Here is the grip you can click and drag to reorder the channel as you prefer, the _main_ one can not be reorderable.
 * 8️⃣ Clicking this button will **create a new channel**.
 * 9️⃣ This is where you can chose the visualition of all the channels:
