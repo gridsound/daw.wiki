@@ -9,7 +9,7 @@ On this image we can see 5 channels, with the _main_ one being the first one (on
 * 3️⃣ The black part is the **graphic** of the time domain data coming into the channel. There are two type of visualisation, you can change it with the 9️⃣ button.
 * 4️⃣ Below the graphics there are some tiny **clickable buttons showing the effects binded in the channels**. If you click on one it will open the effect. The button are highlighed or not depending if the effect is ON or OFF.
 * 5️⃣
-* 6️⃣
+* 6️⃣ Those small clickable arrows are showing how the channels are connected with which others. The arrows are updated depending on which channel is currently selected.
 * 7️⃣ Here is the grip you can click and drag to reorder the channel as you prefer, the _main_ one can not be reorderable.
 * 8️⃣ Clicking this button will **create a new channel**.
 * 9️⃣ This is where you can chose the visualition of all the channels:
