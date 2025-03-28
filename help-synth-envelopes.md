@@ -16,7 +16,7 @@ There is 5 settings:
 Each tab has its own toggle button to activate.  
 
 If you switch on the `pitch` envelope you will see this:  
-![](https://daw.gridsound.com/_/help-synth-envelopes-3.svg)  
+![](https://daw.gridsound.com/_/help-synth-envelopes-5.png)  
 * 6️⃣ **Pitch**: In semiton, describing the peak of the envelope, it can be positive or negative.
 
 ---
