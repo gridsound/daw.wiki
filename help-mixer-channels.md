@@ -5,7 +5,7 @@ On this image we can see 5 channels, with the _main_ one being the first one (on
 
 * 1️⃣ The top part of a channel is just containing its name. If you hover a channel with your mouse, two little buttons will appear on top. One for editing the name and the other one to delete completely the channel (can be undone). Also, a thin yellow bar is appearing under the name of the channel being selected.
 * 2️⃣ This is the VU (Volume Unit) meter **of the selected channel**. In the picture we can see the _main_ channel goes in the red, this is bad, you should never goes in the red.
-* 3️⃣ 
+* 3️⃣ The black part is the graphic of the time domain data coming into the channel, there are two type of visualisation, you can change it with the 9️⃣ button.
 * 4️⃣
 * 5️⃣
 * 6️⃣
