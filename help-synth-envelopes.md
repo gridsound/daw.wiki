@@ -23,4 +23,4 @@ If you switch on the `pitch` envelope you will see this:
 
 Here a graphic showing the mixer displaying two different synthesizers, with and without a gain envelope:  
 
-![](https://daw.gridsound.com/_/help-synth-envelopes-0.svg)  
+![](https://daw.gridsound.com/_/help-synth-envelopes-4.png)  
