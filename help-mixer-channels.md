@@ -1,8 +1,9 @@
 The channels are the main part of mixing. A song is always splitted into several channel, for example the vocal will be in a specific chan while the drums will be in an other one, etc. All those channels are connected to the _main_ one, and finally the _main_ channel will go directly to your speakers.  
 
+On this image we can see 5 channels, with the _main_ one being the first one (on the left).  
 ![](https://daw.gridsound.com/_/help-mixer-channels-2.png)
 
-* 1️⃣
+* 1️⃣ The top part of a channel is just containing its name. If you hover a channel with your mouse, two little buttons will appear on top. One for editing the name and the other one to delete completely the channel (can be undone). Also, a thin yellow bar is appearing under the name of the channel being selected.
 * 2️⃣
 * 3️⃣
 * 4️⃣
