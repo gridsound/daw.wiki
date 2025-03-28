@@ -11,7 +11,7 @@
     * [Oscillator](https://github.com/gridsound/daw/wiki/help-synth-oscillator)
       * [Wave Edition](https://github.com/gridsound/daw/wiki/help-synth-wave-edition)
   * [Mixer](https://github.com/gridsound/daw/wiki/help#mixer)
-    * [channels](https://github.com/gridsound/daw/wiki/help-mixer-channels) 🚧
+    * [channels](https://github.com/gridsound/daw/wiki/help-mixer-channels)
     * [effects](https://github.com/gridsound/daw/wiki/help-mixer-effects) 🚧
       * [delay](https://github.com/gridsound/daw/wiki/help-mixer-effects-delay) 🚧
       * [filter](https://github.com/gridsound/daw/wiki/help-mixer-effects-filter) 🚧
