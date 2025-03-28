@@ -5,6 +5,10 @@ The last number is for intermediate versions: fixing, optimisation or any non-au
 The last number is reset after the 2nd one increases (the little fixes will not be listed here).  
 
 ------------------------------------------------
+
+#### next
+* 📕 Help: Write the mixer documentation. [wiki/help](https://github.com/gridsound/daw/wiki/help)
+
 #### 1.52.0 - 2025-03-27 (current version)
 * 🌊 **Synth: Add a lowpass envelope.**
 * 🌊 **Synth: Improve how envelopes works with key shorter than the attack + hold + decay.**
