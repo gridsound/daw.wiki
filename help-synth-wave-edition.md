@@ -5,8 +5,8 @@ You access to this area by clicking this button:
 ---
 
 The oscillator will now look like this (to go back you have to click the top left little arrow):  
-![](https://daw.gridsound.com/_/help-synth-wave-edition-2.svg)  
-Here you have a editable complex curve.
+![](https://daw.gridsound.com/_/help-synth-wave-edition-1.png)  
+Here you have an editable complex curve.
 
 ---
 
