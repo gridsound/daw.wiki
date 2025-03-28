@@ -1,6 +1,6 @@
 In addition of oscillator and buffers the synthesizer can have noise as source.  
 ![](https://daw.gridsound.com/_/help-synth-noise-0.png)  
-It's optional by default the noise is disabled, you have to click on the toggle next to "noise" to start it.  
+It's optional, by default the noise is disabled, you have to click on the toggle next to "noise" to start it.  
 [The wikipedia page about the different colors of noise.](https://en.wikipedia.org/wiki/Colors_of_noise)  
 
 ---
