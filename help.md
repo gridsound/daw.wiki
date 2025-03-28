@@ -1,4 +1,4 @@
-This page is being written, please wait if there is not what you want
+*This page is being written...*
 
 * **Synthesizer**
   * [envelopes](https://github.com/gridsound/daw/wiki/help-synth-envelopes)
