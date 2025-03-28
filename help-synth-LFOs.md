@@ -1,4 +1,5 @@
 An LFO (Low Frequency Oscillator) is an oscillator not used to make sound but to change another parameter like `gain` or `pitch`.  
+
 This is how the GridSound gain LFO looks like:  
 ![](https://daw.gridsound.com/_/help-synth-LFOs-0.png)  
 The graphic is showing the LFO's wave with some black lines representing the beats. All the time values are related to the BPM of the composition.  
