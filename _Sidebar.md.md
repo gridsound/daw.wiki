@@ -4,12 +4,20 @@
 ---
 
 [**Help**](https://github.com/gridsound/daw/wiki/help)  
-  * [Synthesizer](https://github.com/gridsound/daw/wiki/help#the-synthesizer)
+  * [Synthesizer](https://github.com/gridsound/daw/wiki/help#synthesizer)
     * [Envelopes](https://github.com/gridsound/daw/wiki/help-synth-envelopes)
     * [LFOs](https://github.com/gridsound/daw/wiki/help-synth-LFOs)
     * [Noise](https://github.com/gridsound/daw/wiki/help-synth-noise)
     * [Oscillator](https://github.com/gridsound/daw/wiki/help-synth-oscillator)
       * [Wave Edition](https://github.com/gridsound/daw/wiki/help-synth-wave-edition)
+  * [Mixer](https://github.com/gridsound/daw/wiki/help#mixer)
+    * [channels](https://github.com/gridsound/daw/wiki/help-mixer-channels) 🚧
+    * [effects](https://github.com/gridsound/daw/wiki/help-mixer-effects) 🚧
+      * [delay](https://github.com/gridsound/daw/wiki/help-mixer-effects-delay) 🚧
+      * [filter](https://github.com/gridsound/daw/wiki/help-mixer-effects-filter) 🚧
+      * [reverb](https://github.com/gridsound/daw/wiki/help-mixer-effects-reverb) 🚧
+      * [waveshaper](https://github.com/gridsound/daw/wiki/help-mixer-effects-waveshaper) 🚧
+
   * [Keyboard shortcuts](https://github.com/gridsound/daw/wiki/Keyboard-shortcuts)  
 
 ---
