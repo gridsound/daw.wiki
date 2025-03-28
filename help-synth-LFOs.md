@@ -5,7 +5,7 @@ The graphic is showing the LFO's wave with some black lines representing the bea
 
 ---
 
-![](https://daw.gridsound.com/_/help-synth-LFOs-0.svg)  
+![](https://daw.gridsound.com/_/help-synth-LFOs-1.png)  
 * 🅰️ `gain` and `pitch` are two tabs you can select to switch from the `gain` and `pitch` LFOs.  
       Each tab has its own toggle button to activate.
 * 1️⃣ **Delay**: The time (in beat) before the LFO starts.
