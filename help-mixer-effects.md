@@ -6,7 +6,7 @@ Here we can see a stack of 4 different effects:
 * 1️⃣ Each effect can be toggle ON / OFF.
 
 * 2️⃣ This is the button to add a new effect at the end of the stack.  
-      When you click a dropdown will appear then you have to click again on the effect you want.  
+      When you click it a dropdown will appear to let you chose the effect you want.  
 ![](https://daw.gridsound.com/_/help-mixer-effects-2.png)  
 
 * 3️⃣ Each effect can be deleted (it's undoable).
