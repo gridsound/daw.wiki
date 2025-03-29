@@ -9,8 +9,10 @@ Wikipedia:
 
 * **wet**: This is the volume of the output sound (in %), it's the result of effect itself.
 
-* **delay**: This is the amount of time before the reverb starts after receiving the input sound. The unity is the _beat_ that mean it will stay synchonized with the BPM (on tempo).
+These 3 following parameters are all in _beats_ which means it will stay synchonized with the BPM (on tempo).
 
-* **fade-in**: 
+* **delay**: This is the amount of time before the reverb starts after receiving the input sound.
 
-* **decay**: 
+* **fade-in**: This is the time taken for the reverb to reach the maximum volume.
+
+* **decay**: This is the time taken for the reverb to fade away (0% volume). This parameter could also be called `fade-out`.
