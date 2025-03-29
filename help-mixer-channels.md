@@ -2,7 +2,7 @@ The channels are the main part of mixing. A song is always splitted into several
 Some effects can be bind to any channel.
 
 On this image we can see 5 channels, with the _main_ one being the first one (on the left).  
-![](https://daw.gridsound.com/_/help-mixer-channels-2.png)
+![](https://daw.gridsound.com/_/help-mixer-channels-22.png)
 
 * 1️⃣ The top part of a channel is just containing its name. If you hover a channel with your mouse, two little buttons will appear on top. One for editing the name and the other one to delete completely the channel (can be undone). Also, a thin yellow bar is appearing under the name of the channel being selected.
 
