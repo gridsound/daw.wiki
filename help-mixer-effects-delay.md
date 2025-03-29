@@ -1,0 +1,1 @@
+![](https://daw.gridsound.com/_/help-mixer-effects-delay-0.png)  
