@@ -9,7 +9,7 @@ Wikipedia:
 
 * **wet**: This is the volume of the output sound (in %), it's the result of effect itself.
 
-These 3 following parameters are all in _beats_ which means it will stay synchonized with the BPM (on tempo).
+The 3 next parameters 👇 are all in _beats_ which means it will stay synchonized with the BPM (on tempo).
 
 * **delay**: This is the amount of time before the reverb starts after receiving the input sound.
 
