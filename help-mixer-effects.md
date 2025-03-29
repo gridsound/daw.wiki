@@ -1,18 +1,17 @@
 The effects are the second part of the mixer. Each [channel](https://github.com/gridsound/daw/wiki/help-mixer-channels) can have one or many effect binded to it.  
 
 Here we can see a stack of 4 different effects:  
-![](https://daw.gridsound.com/_/help-mixer-effects-0.png)  
+![](https://daw.gridsound.com/_/help-mixer-effects-3.png)  
 
 * 1️⃣ Each effect can be toggle ON / OFF.
 
-* 2️⃣ This is the button to add a new effect at the end of the stack.  
-      When you click it, a dropdown will appear to let you chose the effect you want.  
-![](https://daw.gridsound.com/_/help-mixer-effects-2.png)  
+* 2️⃣ Each effect can be deleted (it's undoable).
 
-* 3️⃣ Each effect can be deleted (it's undoable).
-
-* 4️⃣ This is the grip you can click and drag to reorder the effect, in some case this can has an impact on the audio.  
+* 3️⃣ This is the grip you can click and drag to reorder the effect, in some case this can has an impact on the audio.  
      Currently at the date this documentation is writed (2025 mars 29) this feature is not ready.
 
-* 5️⃣ Clicking this arrow will open/close the effect to let you changing its parameters.
+* 4️⃣ Clicking this arrow will open/close the effect to let you changing its parameters.
 
+* 5️⃣ This is the button to add a new effect at the end of the stack.  
+      When you click it, a dropdown will appear to let you chose the effect you want.  
+![](https://daw.gridsound.com/_/help-mixer-effects-2.png)  
