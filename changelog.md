@@ -1,4 +1,4 @@
-#### What the current version number `1.52.0` means?
+#### What the current version number `1.52.1` means?
 
 The `52` means we had 52 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
 The last number is for intermediate versions: fixing, optimisation or any non-audio changes.  
@@ -6,12 +6,12 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 
-#### next
+#### 1.52.1 - 2025-03-29 (current version)
 * 📕 Help: Write the mixer and effects documentation. [wiki/help](https://github.com/gridsound/daw/wiki/help)
 * 🩹 Fix: Channels, prevent reordering the _main_ channel.
 * 🩹 Fix: Oscillator, prevent selecting the custom wave with the _prevWave_ button without editing one before.
 
-#### 1.52.0 - 2025-03-27 (current version)
+#### 1.52.0 - 2025-03-27
 * 🌊 **Synth: Add a lowpass envelope.**
 * 🌊 **Synth: Improve how envelopes works with key shorter than the attack + hold + decay.**
 * 🌊 **Synth: Improve how pianoroll key's lowpass/highpass works.**
