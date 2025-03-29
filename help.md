@@ -9,7 +9,7 @@
 * **Mixer**
   * [channels](https://github.com/gridsound/daw/wiki/help-mixer-channels)
   * [effects](https://github.com/gridsound/daw/wiki/help-mixer-effects)
-    * [delay](https://github.com/gridsound/daw/wiki/help-mixer-effects-delay) 🚧
+    * [delay](https://github.com/gridsound/daw/wiki/help-mixer-effects-delay)
     * [filter](https://github.com/gridsound/daw/wiki/help-mixer-effects-filter) 🚧
     * [reverb](https://github.com/gridsound/daw/wiki/help-mixer-effects-reverb) 🚧
     * [waveshaper](https://github.com/gridsound/daw/wiki/help-mixer-effects-waveshaper) 🚧
