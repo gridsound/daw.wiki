@@ -1,4 +1,4 @@
-#### What the current version number `1.52.1` means?
+#### What the current version number `1.52.2` means?
 
 The `52` means we had 52 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
 The last number is for intermediate versions: fixing, optimisation or any non-audio changes.  
