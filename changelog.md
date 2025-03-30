@@ -6,10 +6,11 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 
-#### 1.52.1 - 2025-03-29 (current version)
+#### 1.52.2 - 2025-03-30 (current version)
 * 📕 Help: Write the mixer and effects documentation. [wiki/help](https://github.com/gridsound/daw/wiki/help)
 * 🩹 Fix: Channels, prevent reordering the _main_ channel.
 * 🩹 Fix: Oscillator, prevent selecting the custom wave with the _prevWave_ button without editing one before.
+* 🩹 Synth: Add many checks around the automation calls.
 
 #### 1.52.0 - 2025-03-27
 * 🌊 **Synth: Add a lowpass envelope.**
