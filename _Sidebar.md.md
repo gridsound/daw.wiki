@@ -23,7 +23,7 @@
 ---
 
 Follow *GridSound* on the web
-[Bluesky](https://gridsound.bsky.social),
+[Bluesky](https://bsky.app/profile/gridsound.com),
 [Discord](https://discord.gg/NUYxHAg),
 [Facebook](https://www.facebook.com/gridsound),
 [YouTube](https://youtube.com/@gridsound)
