@@ -7,7 +7,7 @@ The graphic is showing the envelope and behind there are some black lines repres
 ---
 
 There is 5 settings:  
-![](https://daw.gridsound.com/_/help-synth-envelopes-2.png)  
+![](https://daw.gridsound.com/_/help-synth-envelopes-6.png)  
 * 1️⃣ **Attack**: the time (in beat) taken for the sound to rise from `0%` to `100%`.
 
 * 2️⃣ **Hold**: the time (in beat) the sound stays at `100%` (by default it's `0`).
@@ -18,7 +18,7 @@ There is 5 settings:
 
 * 5️⃣ **Release**: the time (in beat) taken for the sound to fade away, `0%`.
 
-* 🅰️ `gain` and `pitch` are two tabs you can select to switch from the `gain` and `pitch` envelopes.  
+* 🅰️ `gain`, `pitch` and `lowpass` are three tabs you can select to switch from the `gain`, `pitch` and `lowpass` envelopes.  
 Each tab has its own toggle button to activate.  
 
 If you switch on the `pitch` envelope you will see this:  
