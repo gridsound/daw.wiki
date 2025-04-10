@@ -1,7 +1,7 @@
 An envelope describes how a sound changes over time. An envelope can interact with different audio parameters like `gain` and `pitch`.  
 
 This is how the GridSound gain envelope looks like:  
-![](https://daw.gridsound.com/_/help-synth-envelopes-0.png)  
+![](https://daw.gridsound.com/_/help-synth-envelopes-7.png)  
 The graphic is showing the envelope and behind there are some black lines representing the beats. All the time values are related to the BPM of the composition.  
 
 ---
