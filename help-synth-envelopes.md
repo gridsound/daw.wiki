@@ -6,7 +6,7 @@ The graphic is showing the envelope and behind there are some black lines repres
 
 ---
 
-There is 5 settings:  
+There is 5 (or 6) settings:  
 ![](https://daw.gridsound.com/_/help-synth-envelopes-6.png)  
 * 1️⃣ **Attack**: the time (in beat) taken for the sound to rise from `0%` to `100%`.
 
