@@ -8,6 +8,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 #### next
 * 🎚️ **Mixer: Reordering effects is now possible.**
+* 📐 UX: Upgrade the drag n drop on the entire app, easier to reorder everything.
 
 #### 1.52.2 - 2025-03-30 (current version)
 * 📕 Help: Write the mixer and effects documentation. [wiki/help](https://github.com/gridsound/daw/wiki/help)
