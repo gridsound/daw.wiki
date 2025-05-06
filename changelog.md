@@ -9,7 +9,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 #### next
 * 🌊 **Synth: Wavetables.**
 * 🎚️ **Mixer: Reordering effects is now possible.**
-* 📐 UX: Upgrade the drag n drop on the entire app, easier to reorder everything.
+* 📐 UX: Upgrade the drag-n-drop system on the entire app, easier to reorder everything and also easier to understand where an item can be dropped.
 
 #### 1.52.2 - 2025-03-30 (current version)
 * 📕 Help: Write the mixer and effects documentation. [wiki/help](https://github.com/gridsound/daw/wiki/help)
