@@ -11,7 +11,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 * 🎚️ **Mixer: Reordering effects is now possible.**
 * 🤖 **MIDI: fix, handle multi-tracks MIDI files (it will still only display the 1st track containing keys).**
 * 📐 UX: Upgrade the drag-n-drop system on the entire app, easier to reorder everything and also easier to understand where an item can be dropped.
-* 📐 UX: Upgrade the dotted polyline editor, the slider to change the curve between two points doesn't need to be shown. This simplification fix a click probleme linked to the Web PointerLock API.
+* 📐 UX: Upgrade the dotted polyline editor, the slider to change the curve between two points doesn't need to be shown. This simplification fix a click problem linked to the Web PointerLock API.
 
 #### 1.52.2 - 2025-03-30 (current version)
 * 📕 Help: Write the mixer and effects documentation. [wiki/help](https://github.com/gridsound/daw/wiki/help)
