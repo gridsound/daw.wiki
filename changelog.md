@@ -10,6 +10,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 * 🌊 **Synth: Each oscillator can now has its own wavetable, with 10 editable wavetable-position curves.**
 * 🎚️ **Mixer: Reordering effects is now possible.**
 * 🤖 **MIDI: fix, handle multi-tracks MIDI files (it will still only display the 1st track containing keys).**
+* ✂️🩹 Slicer: fix, dropping a buffer from the library into the slicer works (without the need to do any action in order to trigger the buffer writing).
 * 📐 UX: Upgrade the drag-n-drop system on the entire app, easier to reorder everything and also easier to understand where an item can be dropped.
 * 📐 UX: Upgrade the dotted polyline editor, the slider to change the curve between two points doesn't need to be shown. This simplification fix a click problem linked to the Web PointerLock API.
 
