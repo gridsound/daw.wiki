@@ -8,17 +8,17 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 #### next
 * 🌊 **Synth: Each oscillator can now has its own wavetable, with 10 editable wavetable-position curves.**
-* 🎚️ **Mixer: Reordering effects is now possible.**
-* 🤖 **MIDI: fix, handle multi-tracks MIDI files (it will still only display the 1st track containing keys).**
-* ✂️🩹 Slicer: fix, dropping a buffer from the library into the slicer works (without the need to do any action in order to trigger the buffer writing).
+* 🎚️🩹 **Mixer: Reordering effects is now possible.**
+* 🤖🩹 **MIDI: Fix, handle multi-tracks MIDI files (it will still only display the 1st track containing keys).**
+* ✂️🩹 Slicer: Fix, dropping a buffer from the library into the slicer works (without the need to do any action in order to trigger the buffer writing).
 * 📐 UX: Upgrade the drag-n-drop system on the entire app, easier to reorder everything and also easier to understand where an item can be dropped.
 * 📐 UX: Upgrade the dotted polyline editor, the slider to change the curve between two points doesn't need to be shown. This simplification fix a click problem linked to the Web PointerLock API.
 
 #### 1.52.2 - 2025-03-30 (current version)
 * 📕 Help: Write the mixer and effects documentation. [wiki/help](https://github.com/gridsound/daw/wiki/help)
-* 🩹 Fix: Channels, prevent reordering the _main_ channel.
-* 🩹 Fix: Oscillator, prevent selecting the custom wave with the _prevWave_ button without editing one before.
-* 🩹 Synth: Add many checks around the automation calls.
+* 🎚️🩹 Mixer: Fix, prevent reordering the _main_ channel.
+* 🌊🩹 Synth: Fix, prevent selecting the oscillator's custom wave with the _prevWave_ button without editing one before.
+* 🌊🩹 Synth: Fix, add many checks around the automation calls.
 
 #### 1.52.0 - 2025-03-27
 * 🌊 **Synth: Add a lowpass envelope.**
@@ -36,17 +36,17 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 #### 1.50.0 - 2025-02-18
 * 🌊 **Synth: In addition of White noise, we now have Pink and Brown noises too.**
-* 📐 UX: Synth's noise is at a difference place.
+* 🌊📐 Synth: UX, noises are at a difference place.
 * 🩹 Fix: The Sliders was sometime not working.
 
 #### 1.49.0 - 2025-02-13
 * 🌊 **Synth: Add the pitch LFO.**
-* 🌊 Synth: Fix the gain LFO square wave, now it oscillate fully between 0 and 1, before it was never really mute due to periodic wave normalization.
+* 🌊🩹 Synth: Fix the gain LFO square wave, now it oscillate fully between 0 and 1, before it was never really mute due to periodic wave normalization.
 * 💥 Effects: Filter has now a live analyser showing exactly which frenquences are impacted.
 * 🎨 UI: Update the minimap loop appearance.
 
 #### 1.48.1 - 2025-01-11
-* 🌊 Synth: Fix the stereo panner. The native WebAudio stereoPannerNode doesn't act how it should in this context so we now use our own gswaStereoPanner everywhere.
+* 🌊🩹 Synth: Fix the stereo panner. The native WebAudio stereoPannerNode doesn't act how it should in this context so we now use our own gswaStereoPanner everywhere.
 * 🩹 Fix: The keyboard shortcuts (eg. Ctrl+Z) now work with CapsLock too.
 
 #### 1.48.0 - 2025-01-05
@@ -62,8 +62,8 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 #### 1.47.0 - 2024-12-08
 * 💥 **Effects: add the Reverb effect.**
 * 💥 Effects: Fix the WaveShaper effect.
-* 📐 UX: The Mixer has a better "new effect" button.
-* 🎨 UI: All the effects share the same design and colors.
+* 🎚️📐 Mixer: UX, a better "new effect" button.
+* 🎚️🎨 Mixer: UI, all the effects share the same design and colors.
 
 #### 1.46.0 - 2024-11-09
 * ☁️ The DAW's URL has changed: `gridsound.com/daw` ➡️ `daw.gridsound.com`.
