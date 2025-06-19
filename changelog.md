@@ -14,6 +14,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 * 📐 UX: Upgrade the drag-n-drop system on the entire app, easier to reorder everything and also easier to understand where an item can be dropped.
 * 📐 UX: Upgrade the dotted polyline editor, the slider to change the curve between two points doesn't need to be shown. This simplification fix a click problem linked to the Web PointerLock API.
 * 📐 UX: Sliders can now be reset to their default value with the mouse's middle-click. [#104](https://github.com/gridsound/daw/issues/104)
+* 🩹 Fix: an empty composition will no more play for infinity.
 
 #### 1.52.2 - 2025-03-30 (current version)
 * 📕 Help: Write the mixer and effects documentation. [wiki/help](https://github.com/gridsound/daw/wiki/help)
