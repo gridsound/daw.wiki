@@ -21,7 +21,7 @@ In the GridSound's DAW an oscillator looks like this (with a `sawtooth` wave, th
 
 6️⃣ The two little arrows lets you switching wave from one to another, you also can click on the name (here "sawtooth") to directly the one you prefer.  
 
-7️⃣ [The button to open the _wave-edition_ (click for more information).](https://github.com/gridsound/daw/wiki/help-synth-wave-edition)  
+7️⃣ [The button to open the _wavetable_ (click for more information).](https://github.com/gridsound/daw/wiki/help-synth-wavetable)  
 
 8️⃣ This is a grip you can use (by click and drag) to reorder the oscillator between each others. This doesn't change the sound, just purely esthetic.  
 
