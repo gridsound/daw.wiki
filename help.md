@@ -5,7 +5,7 @@
   * [LFOs](https://github.com/gridsound/daw/wiki/help-synth-LFOs)
   * [noise](https://github.com/gridsound/daw/wiki/help-synth-noise)
   * [oscillator](https://github.com/gridsound/daw/wiki/help-synth-oscillator)
-    * [wave edition](https://github.com/gridsound/daw/wiki/help-synth-wave-edition)
+    * [Wavetable](https://github.com/gridsound/daw/wiki/help-synth-wavetable)
 * **Mixer**
   * [channels](https://github.com/gridsound/daw/wiki/help-mixer-channels)
   * [effects](https://github.com/gridsound/daw/wiki/help-mixer-effects)
