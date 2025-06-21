@@ -1,12 +1,12 @@
-#### What the current version number `1.52.2` means?
+#### What the current version number `1.53.0` means?
 
-The `52` means we had 52 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
+The `53` means we had 53 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
 The last number is for intermediate versions: fixing, optimisation or any non-audio changes.  
 The last number is reset after the 2nd one increases (the little fixes will not be listed here).  
 
 ------------------------------------------------
 
-#### next
+#### 1.53.0 - 2025-06-21 🎵 (current version)
 * 🌊 **Synth: Each oscillator can now has its own wavetable, with 10 editable wavetable-position curves.**
 * 🎚️🩹 **Mixer: Reordering effects is now possible.**
 * 🤖🩹 **MIDI: Fix, handle multi-tracks MIDI files (it will still only display the 1st track containing keys).**
@@ -16,7 +16,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 * 📐 UX: Sliders can now be reset to their default value with the mouse's middle-click. [#104](https://github.com/gridsound/daw/issues/104)
 * 🩹 Fix: an empty composition will no more play for infinity.
 
-#### 1.52.2 - 2025-03-30 (current version)
+#### 1.52.2 - 2025-03-30
 * 📕 Help: Write the mixer and effects documentation. [wiki/help](https://github.com/gridsound/daw/wiki/help)
 * 🎚️🩹 Mixer: Fix, prevent reordering the _main_ channel.
 * 🌊🩹 Synth: Fix, prevent selecting the oscillator's custom wave with the _prevWave_ button without editing one before.
