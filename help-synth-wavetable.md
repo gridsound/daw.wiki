@@ -1,5 +1,6 @@
-THIS PAGE IS OUTDATED (since 2025-06-21)  
-It will be updated really soon.
+## **THIS PAGE IS OUTDATED (since 2025-06-21) It will be updated really soon.**  
+
+
 
 
 The *wave-edition* gives you the possibility to draw your own periodic wave for any synth's oscillator.  
