@@ -7,7 +7,7 @@ For example the [`A4` key](https://en.wikipedia.org/wiki/A440_(pitch_standard)) 
 In the GridSound's DAW an oscillator looks like this (with a `sawtooth` wave, the most common one):  
 ![](https://daw.gridsound.com/_/help-synth-oscillator-2.png)  
 
-0️⃣ ...
+0️⃣ This digit is the oscillator's ID, this info is related to the wavetable position curves.
 
 1️⃣ The slider on the full right is the `gain` meaning the volume of the oscillator corresponding of the height of the visual wave.  
 
