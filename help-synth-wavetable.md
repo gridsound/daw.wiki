@@ -1,3 +1,7 @@
+THIS PAGE IS OUTDATED (since 2025-06-21)  
+It will be updated really soon.
+
+
 The *wave-edition* gives you the possibility to draw your own periodic wave for any synth's oscillator.  
 You access to this area by clicking this button:  
 ![](https://daw.gridsound.com/_/help-synth-wave-edition-0.png)
