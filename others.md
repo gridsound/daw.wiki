@@ -1,2 +1,1 @@
-How the custom HTML node are organized in the codebase (daw-1.53.0)
-![HTML codebase](https://daw.gridsound.com/_/codebase-html.png)
+![DAW 1.54.0 - HTML architecture using customElements Web API](https://daw.gridsound.com/_/codebase-html-4.png)
