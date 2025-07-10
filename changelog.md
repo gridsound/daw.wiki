@@ -7,7 +7,8 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 ------------------------------------------------
 
 #### 1.54.0 (next)
-* 🌊📐 **Synth: oscillator's wavetable are now an array of 2048 float instead of a dot-line (this is way better for this exact purpose).**
+* 🌊📐 **Synth: Oscillator's wavetable are now an array of 2048 float instead of a dot-line (this is way better for this exact purpose).**
+* 🌊 **Synth: Oscillator's wavetable, it's now possible to drop in the WaveEditor a WAVE file containing a raw waveform.**
 
 #### 1.53.0 - 2025-06-21 🎵 (current version)
 * 🌊 **Synth: Each oscillator can now has its own wavetable, with 10 editable wavetable-position curves.**
