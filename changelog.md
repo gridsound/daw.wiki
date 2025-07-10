@@ -6,6 +6,26 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 
+**There are different emojies used in this changelog to quickly get what everything is about, here's the list:**  
+🎚️ Mixer  
+💥 Effects (FX)  
+🌊 Synthesizer  
+🎹 Pianoroll  
+🥁 Drums (drum machine)  
+✂️ Slicer  
+🤖 MIDI files / MIDI inputs  
+📻 Sample library  
+📦 Audio patterns  
+⚙️ Settings (options)  
+📐 UX (User eXperience)  
+🎨 UI (User Interface)  
+🪟 UX/UI related to the windows  
+🩹 Bug fix  
+📕 Help  
+☁️ Cloud profile / saving / sharing  
+
+------------------------------------------------
+
 #### 1.54.0 (next)
 * 🌊📐 **Synth: Oscillator's wavetable are now an array of 2048 float instead of a dot-line (this is way better for this exact purpose).**
 * 🌊 **Synth: Oscillator's wavetable, it's now possible to drop in the WaveEditor a WAVE file containing a raw waveform.**
