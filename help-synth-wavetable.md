@@ -1,37 +1,26 @@
-## **THIS PAGE IS OUTDATED (since 2025-06-21) It will be updated really soon.**  
+The *wavetable-editor* gives you the possibility to draw your own periodic waves and organize them into a table in order to have an oscillator with a dynamic waveform.  
 
+To open the wavetable editor click here:  
+![](https://daw.gridsound.com/_/help-synth-wavetable-0.png)
 
-
-
-The *wave-edition* gives you the possibility to draw your own periodic wave for any synth's oscillator.  
-You access to this area by clicking this button:  
-![](https://daw.gridsound.com/_/help-synth-wave-edition-0.png)
-
----
-
-The oscillator will now look like this (to go back you have to click the top left little arrow):  
-![](https://daw.gridsound.com/_/help-synth-wave-edition-1.png)  
-Here you have an editable complex curve.
+Then your oscillator will turn into:  
+![](https://daw.gridsound.com/_/help-synth-wavetable-1.png)
 
 ---
 
-You can edit the curve by creating as many dot as you want by clicking anywhere.  
-![](https://daw.gridsound.com/_/help-synth-wave-edition-3.png)  
+This section is composed of 6 parts:  
+![](https://daw.gridsound.com/_/help-synth-wavetable-3.png)
 
----
+1️⃣ The little left arrow is to quit the wavetable (no need to save).
 
-To delete a dot you have to right-click on it and hit "delete".  
-![](https://daw.gridsound.com/_/help-synth-wave-edition-4.png)  
+2️⃣ The 3d graphic shows a representation of the different waveform next to each other. It's interactive, you can rotate the cube to understand what's going on.
 
----
+3️⃣ ...
 
-Each dot can have a different type of curve, by default it's "curve".  
-You can interact with the circles between each two dots to change the curve or the number of stairs if the type is "stairs" or changing the number of waves if it's "sine-wave", etc.  
-![](https://daw.gridsound.com/_/help-synth-wave-edition-7.png)  
+4️⃣ ...
 
----
+5️⃣ ...
 
-After editing a wave and going back by clicking the top-left arrow, you will see this:  
-![](https://daw.gridsound.com/_/help-synth-wave-edition-6.png)  
-The oscillator has now a wave named `custom.s0.o0` (s0.o0 stands for synth-0 oscillator-0).  
-You still can select another wave and going back to the custom one later.  
+6️⃣ ...
+
+7️⃣ ...
