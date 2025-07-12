@@ -15,7 +15,7 @@ This section is composed of 6 parts:
 
 2️⃣ The 3d graphic shows a representation of the different waveform next to each other. It's interactive, you can rotate the cube to understand what's going on.
 
-3️⃣ ...
+3️⃣ This part is the **Wave Editor**, it's here that you can create your own waveform or drop a WAVE file (containing a waveform) directly.
 
 4️⃣ ...
 
