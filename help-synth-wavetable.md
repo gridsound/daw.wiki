@@ -17,7 +17,7 @@ This section is composed of 6 parts:
 
 3️⃣ This part is the **Wave Editor**, it's here that you can create your own waveform or drop a WAVE file (containing a waveform) directly.
 
-4️⃣ ...
+4️⃣ This is the wavelist, it's scrollable if there are many waves. You can reorder them by dragndrop, you can delete them and clone them. To create a new wave you need to clone one.
 
 5️⃣ ...
 
