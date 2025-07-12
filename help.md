@@ -1,16 +1,16 @@
 *This page is being written...*
 
 * **Synthesizer**
-  * [envelopes](https://github.com/gridsound/daw/wiki/help-synth-envelopes)
+  * [Envelopes](https://github.com/gridsound/daw/wiki/help-synth-envelopes)
   * [LFOs](https://github.com/gridsound/daw/wiki/help-synth-LFOs)
-  * [noise](https://github.com/gridsound/daw/wiki/help-synth-noise)
-  * [oscillator](https://github.com/gridsound/daw/wiki/help-synth-oscillator)
+  * [Noise](https://github.com/gridsound/daw/wiki/help-synth-noise)
+  * [Oscillator](https://github.com/gridsound/daw/wiki/help-synth-oscillator)
     * [Wavetable](https://github.com/gridsound/daw/wiki/help-synth-wavetable)
       * [🚧 WaveEditor](https://github.com/gridsound/daw/wiki/help-synth-waveeditor)
 * **Mixer**
-  * [channels](https://github.com/gridsound/daw/wiki/help-mixer-channels)
-  * [effects](https://github.com/gridsound/daw/wiki/help-mixer-effects)
-    * [delay](https://github.com/gridsound/daw/wiki/help-mixer-effects-delay)
-    * [filter](https://github.com/gridsound/daw/wiki/help-mixer-effects-filter)
-    * [reverb](https://github.com/gridsound/daw/wiki/help-mixer-effects-reverb)
-    * [waveshaper](https://github.com/gridsound/daw/wiki/help-mixer-effects-waveshaper)
+  * [Channels](https://github.com/gridsound/daw/wiki/help-mixer-channels)
+  * [Effects](https://github.com/gridsound/daw/wiki/help-mixer-effects)
+    * [Delay](https://github.com/gridsound/daw/wiki/help-mixer-effects-delay)
+    * [Filter](https://github.com/gridsound/daw/wiki/help-mixer-effects-filter)
+    * [Reverb](https://github.com/gridsound/daw/wiki/help-mixer-effects-reverb)
+    * [WaveShaper](https://github.com/gridsound/daw/wiki/help-mixer-effects-waveshaper)
