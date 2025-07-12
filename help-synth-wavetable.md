@@ -12,7 +12,7 @@ Then your oscillator will turn into:
 
 1️⃣ The little left arrow is to quit the wavetable (no need to save).
 
-The next 3 sections are the wavetable itself.
+**The next 3 sections are the wavetable itself.**
 
 2️⃣ The 3d graphic shows a representation of the different waveform next to each other. It's interactive, you can rotate the cube to understand what's going on.
 
@@ -20,7 +20,7 @@ The next 3 sections are the wavetable itself.
 
 4️⃣ This is the wavelist, it's scrollable if there are many waves. You can reorder them by dragndrop, you can delete them and clone them. To create a new wave you need to clone one.
 
-The last 3 sections are related to the wavetable **position index**.
+**The last 3 sections are related to the wavetable *position index*.**
 
 5️⃣ Here are 10 different patterns describing how the wavetable position index will move during a certain duration (6️⃣).
 
