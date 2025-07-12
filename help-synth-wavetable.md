@@ -8,10 +8,11 @@ Then your oscillator will turn into:
 
 ---
 
-This section is composed of 6 parts:  
 ![](https://daw.gridsound.com/_/help-synth-wavetable-3.png)
 
 1️⃣ The little left arrow is to quit the wavetable (no need to save).
+
+The next 3 sections are the wavetable itself.
 
 2️⃣ The 3d graphic shows a representation of the different waveform next to each other. It's interactive, you can rotate the cube to understand what's going on.
 
@@ -19,8 +20,10 @@ This section is composed of 6 parts:
 
 4️⃣ This is the wavelist, it's scrollable if there are many waves. You can reorder them by dragndrop, you can delete them and clone them. To create a new wave you need to clone one.
 
-5️⃣ ...
+The last 3 sections are related to the wavetable **position index**.
 
-6️⃣ ...
+5️⃣ Here are 10 different patterns describing how the wavetable position index will move during a certain duration (6️⃣).
 
-7️⃣ ...
+6️⃣ This is the duration of the selected *position index* pattern, it can goes from 1 beat to 8 beats.
+
+7️⃣ This is a line we can edit to make the position index moving how we want during the duration.
