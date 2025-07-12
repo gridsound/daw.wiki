@@ -13,4 +13,4 @@
     * [Delay](https://github.com/gridsound/daw/wiki/help-mixer-effects-delay)
     * [Filter](https://github.com/gridsound/daw/wiki/help-mixer-effects-filter)
     * [Reverb](https://github.com/gridsound/daw/wiki/help-mixer-effects-reverb)
-    * [WaveShaper](https://github.com/gridsound/daw/wiki/help-mixer-effects-waveshaper)
+    * [Waveshaper](https://github.com/gridsound/daw/wiki/help-mixer-effects-waveshaper)
