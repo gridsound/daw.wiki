@@ -1,4 +1,4 @@
-#### What the current version number `1.54.1` means?
+#### What the current version number `1.54.2` means?
 
 The `54` means we had 54 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
 The last number is for intermediate versions: fixing, optimisation or any non-audio changes.  
@@ -23,10 +23,16 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 🩹 Bug fix  
 📕 Help  
 ☁️ Cloud profile / saving / sharing  
+⚖️ Policy  
+🦊 Firefox  
 
 ------------------------------------------------
 
-#### 1.54.1 - 2025-07-11 (current version)
+#### 1.54.2 - 2025-07-27 (current version)
+* ⚖️ Policy: No need of the cookie check because PHP cookies are obvious and we have no analytics/tracking/ads/etc.
+* 🦊 Firefox: Add a message to warn that GridSound is not ready yet for Firefox.
+
+#### 1.54.1 - 2025-07-11
 * 🌊📐 **Synth: Oscillator's wavetable are now an array of 2048 float instead of a dot-line (this is way better for this exact purpose).**
 * 🌊 **Synth: Oscillator's wavetable, it's now possible to drop in the WaveEditor a WAVE file containing a raw waveform.**
 
