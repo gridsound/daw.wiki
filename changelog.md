@@ -29,7 +29,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 ------------------------------------------------
 
 #### next
-* 🪟 Windows: Popups are now using the dialog (HTML native element)[https://developer.mozilla.org/fr/docs/Web/HTML/Reference/Elements/dialog], this is way less CPU greedy.
+* 🪟 Windows: Popups are now using the dialog [HTML native element](https://developer.mozilla.org/fr/docs/Web/HTML/Reference/Elements/dialog), this is way less CPU greedy.
 
 #### 1.54.2 - 2025-07-27 (current version)
 * ⚖️ Policy: No need of the cookie check because PHP cookies are obvious and we have no analytics/tracking/ads/etc.
