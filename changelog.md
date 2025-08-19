@@ -28,12 +28,12 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 
-#### next
+#### 1.54.3 - 2025-08-20 (current version)
 * 🪟 Windows: Popups (settings, about, render) are now using the dialog [HTML native element](https://developer.mozilla.org/fr/docs/Web/HTML/Reference/Elements/dialog), this is way less CPU greedy.
 * 📐 UX: Double-clicking on composition's blocks will open and focus the respective pattern's window (even if the pattern was already open behind another window).
 * 🌊📐 Synth: the Wavetable params (grid's subdivisions, selected tool, symmetry) are now saved. So if we close the synth and reopen it, we will have the same values than before.
 
-#### 1.54.2 - 2025-07-27 (current version)
+#### 1.54.2 - 2025-07-27
 * ⚖️ Policy: No need of the cookie check because PHP cookies are obvious and we have no analytics/tracking/ads/etc.
 * 🦊 Firefox: Add a message to warn that GridSound is not ready yet for Firefox.
 
