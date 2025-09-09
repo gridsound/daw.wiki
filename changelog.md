@@ -28,6 +28,11 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 
+#### next
+* 🪟🩹 Windows: Fix, double-clicking on a window will maximize it or restore it.
+* 🩹 Fix: The vertical lines showing the steps/beats/measures are now in SVG instead of tricky gradient CSS, a little heavier but way more accurate.
+* 🩹 Fix: Each odd measure appears darker (before it was each odd beat).
+
 #### 1.54.4 - 2025-09-05 (current version)
 * 🎨 New logo, new favicon.
 
