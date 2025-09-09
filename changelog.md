@@ -1,4 +1,4 @@
-#### What the current version number `1.54.3` means?
+#### What the current version number `1.54.4` means?
 
 The `54` means we had 54 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
 The last number is for intermediate versions: fixing, optimisation or any non-audio changes.  
@@ -28,10 +28,10 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 
-#### next
+#### 1.54.4 - 2025-09-05 (current version)
 * 🎨 New logo, new favicon.
 
-#### 1.54.3 - 2025-08-20 (current version)
+#### 1.54.3 - 2025-08-20
 * 🪟 Windows: Popups (settings, about, render) are now using the dialog [HTML native element](https://developer.mozilla.org/fr/docs/Web/HTML/Reference/Elements/dialog), this is way less CPU greedy.
 * 📐 UX: Double-clicking on composition's blocks will open and focus the respective pattern's window (even if the pattern was already open behind another window).
 * 🌊📐 Synth: the Wavetable params (grid's subdivisions, selected tool, selected wave, symmetry) are now saved. So if we close the synth and reopen it, we will have the same values than before.
