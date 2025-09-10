@@ -30,16 +30,16 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 #### 1.54.5 - 2025-09-10 (current version)
 * 🪟🩹 Windows: Fix, double-clicking on a window's header will maximize it or restore it.
+* 🪟📐 Windows: Double-clicking on composition's blocks will open and focus the respective pattern's window (even if the composition is already playing).
 * 🩹 Fix: The vertical lines showing the steps/beats/measures are now in SVG instead of tricky gradient CSS, a little CPU heavier but way more accurate.
 * 🩹 Fix: Each odd measure appears darker (before it was each odd beat).
-* 🪟📐 UX: Double-clicking on composition's blocks will open and focus the respective pattern's window (even if the composition is already playing).
 
 #### 1.54.4 - 2025-09-05
 * 🎨 New logo, new favicon.
 
 #### 1.54.3 - 2025-08-20
 * 🪟 Windows: Popups (settings, about, render) are now using the dialog [HTML native element](https://developer.mozilla.org/fr/docs/Web/HTML/Reference/Elements/dialog), this is way less CPU greedy.
-* 🪟📐 UX: Double-clicking on composition's blocks will open and focus the respective pattern's window (even if the pattern was already open behind another window).
+* 🪟📐 Windows: Double-clicking on composition's blocks will open and focus the respective pattern's window (even if the pattern was already open behind another window).
 * 🌊📐 Synth: the Wavetable params (grid's subdivisions, selected tool, selected wave, symmetry) are now saved. So if we close the synth and reopen it, we will have the same values than before.
 
 #### 1.54.2 - 2025-07-27
