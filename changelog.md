@@ -28,6 +28,9 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 
+#### next
+* 🎹📐 Pianoroll+Composition: The grid-magnetism precision can now be "auto", meaning it will stay synchonized with the zoom-x.
+
 #### 1.54.5 - 2025-09-10 (current version)
 * 🪟🩹 Windows: Fix, double-clicking on a window's header will maximize it or restore it.
 * 🪟📐 Windows: Double-clicking on composition's blocks will open and focus the respective pattern's window (even if the composition is already playing).
