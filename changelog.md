@@ -1,4 +1,4 @@
-#### What the current version number `1.54.5` means?
+#### What does the current version number `1.54.5` mean?
 
 The `54` means we had 54 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
 The last number is for intermediate versions: fixing, optimisation or any non-audio changes.  
