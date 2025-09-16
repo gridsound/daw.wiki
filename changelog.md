@@ -19,7 +19,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 ⚙️ Settings (options)  
 📐 UX (User eXperience)  
 🎨 UI (User Interface)  
-🪟 UX related to the windows and popups (not the Microsoft OS)  
+🪟 UX related to the windows and popups
 🩹 Bug fix  
 📕 Help  
 ☁️ Cloud profile / saving / sharing  
