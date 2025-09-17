@@ -18,7 +18,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 ------------------------------------------------
 
 #### next
-* 🎹📐 Pianoroll+Composition: The grid-magnetism precision can now be "auto", meaning it will stay synchonized with the zoom-x.
+* 🎹📐 Pianoroll+Composition: The grid-magnetism precision can now be "auto", then it will stay sync with the horizontal zoom.
 * 🥚 **Render: The composition is now rendered in OPUS/OGG format (around 25 times lighter).**
 
 #### 1.54.5 - 2025-09-10 (current version)
