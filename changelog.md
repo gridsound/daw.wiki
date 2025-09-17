@@ -1,6 +1,6 @@
-#### What does the current version number `1.54.5` mean?
+#### What does the current version number `1.55.0` mean?
 
-The `54` means we had 54 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
+The `55` means we had 54 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
 The last number is for intermediate versions: fixing, optimisation or any non-audio changes.  
 The last number is reset after the 2nd one increases (the little fixes will not be listed here).  
 
@@ -17,11 +17,11 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 
-#### next
+#### 1.55.0 - 2025-09-17 (current version)
 * 🎹📐 Pianoroll+Composition: The grid-magnetism precision can now be "auto", then it will stay sync with the horizontal zoom.
 * 🥚 **Render: The composition is now rendered in OPUS/OGG format (around 25 times lighter).**
 
-#### 1.54.5 - 2025-09-10 (current version)
+#### 1.54.5 - 2025-09-10
 * 🪟🩹 Windows: Fix, double-clicking on a window's header will maximize it or restore it.
 * 🪟📐 Windows: Double-clicking on composition's blocks will open and focus the respective pattern's window (even if the composition is already playing).
 * 🩹 Fix: The vertical lines showing the steps/beats/measures are now in SVG instead of tricky gradient CSS, a little CPU heavier but way more accurate.
