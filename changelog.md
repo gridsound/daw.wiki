@@ -4,27 +4,14 @@ The `54` means we had 54 different versions of GridSound containing at least one
 The last number is for intermediate versions: fixing, optimisation or any non-audio changes.  
 The last number is reset after the 2nd one increases (the little fixes will not be listed here).  
 
-------------------------------------------------
+#### There are different emojies used in this changelog to quickly get what everything is about, here's the list:
 
-**There are different emojies used in this changelog to quickly get what everything is about, here's the list:**  
-🎚️ Mixer  
-💥 Effects (FX)  
-🌊 Synthesizer  
-🎹 Pianoroll  
-🥁 Drums (drum machine)  
-✂️ Slicer  
-🤖 MIDI files / MIDI inputs  
-📻 Sample library  
-📦 Audio patterns  
-⚙️ Settings (options)  
-📐 UX (User eXperience)  
-🎨 UI (User Interface)  
-🪟 UX related to the windows and popups  
-🩹 Bug fix  
-📕 Help  
-☁️ Cloud profile / saving / sharing  
-⚖️ Policy  
-🦊 Firefox  
+|                |                  |            |             |             |
+| -------------- | ---------------- | ---------- | ----------- | ----------- |
+| 🎚️ Mixer       | 💥 Effects (FX) | 🥁 Drums   | 🤖 MIDI    | 📦 patterns |
+| 🌊 Synthesizer | 🎹 Pianoroll    | ✂️ Slicer  | 📻 Samples | ⚙️ Settings |
+| 📐 UX          | 🎨 UI           | 🪟 Windows | 🩹 Bug fix | 📕 Help     |
+| ☁️ Cloud       | ⚖️ Policy       | 🦊 Firefox |            |              |
 
 ------------------------------------------------
 
