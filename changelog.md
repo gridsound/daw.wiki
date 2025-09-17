@@ -6,18 +6,20 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 #### There are different emojies used in this changelog to quickly get what everything is about, here's the list:
 
-|                |                  |            |             |             |
-| -------------- | ---------------- | ---------- | ----------- | ----------- |
+|                |                 |             |            |             |
+| -------------- | --------------- | ----------- | ---------- | ----------- |
 | 🎚️ Mixer       | 💥 Effects (FX) | 🥁 Drums   | 🤖 MIDI    | 📦 patterns |
 | 🌊 Synthesizer | 🎹 Pianoroll    | ✂️ Slicer  | 📻 Samples | ⚙️ Settings |
-| 📐 UX          | 🎨 UI           | 🪟 Windows | 🩹 Bug fix | 📕 Help     |
-| ☁️ Cloud       | ⚖️ Policy       | 🦊 Firefox |            |              |
+| 🥚 Render      | ☁️ Cloud        | 📐 UX      | 🎨 UI      | 🪟 Windows* |
+| 🩹 Bug fix     | 📕 Help         | ⚖️ Policy  | 🦊 Firefox |             |
+
+*: Meaning the different windows inside the app, not the Microsoft OS.
 
 ------------------------------------------------
 
 #### next
 * 🎹📐 Pianoroll+Composition: The grid-magnetism precision can now be "auto", meaning it will stay synchonized with the zoom-x.
-* **Render: The composition is now rendered in OPUS/OGG format.**
+* 🥚 **Render: The composition is now rendered in OPUS/OGG format.**
 
 #### 1.54.5 - 2025-09-10 (current version)
 * 🪟🩹 Windows: Fix, double-clicking on a window's header will maximize it or restore it.
@@ -350,10 +352,10 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 #### 0.17.1
 * CSS: adjust the min/max panels size.
-* 🩹 Fix: no more issue with offset while rendering.
+* 🥚🩹 Fix: no more issue with offset while rendering.
 
 #### 0.17.0
-* **Render popup: a popup to handle the rendering.**
+* 🥚 **Render popup: a popup to handle the rendering.**
 * ⌨️ Shortcut: `Ctrl+B` to copy-paste the current selection.
 * 🩹 Fix: several fix.
 
@@ -393,7 +395,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 #### 0.12.2
 * 🌊 Synth: Keep the oscillators order while undo/redoing.
 * Help: Add explications in the shortcuts popup.
-* 🩹 Fix: No more bug when we render a composition while playing it.
+* 🥚🩹 Fix: No more bug when we render a composition while playing it.
 
 #### 0.12.0
 * 🌊 **Synth: A new panel which contains the synthesizer.**
@@ -410,7 +412,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 #### 0.10.1
 * **Controls: Add a main volume slider to control the output gain tab feedback without impacting the rendering.**
-* 🩹 Fix: No more problem when rendering with the feedback loop enabled.
+* 🥚🩹 Fix: No more problem when rendering with the feedback loop enabled.
 
 <i>Feedback on [/r/webdev](https://www.reddit.com/r/webdev/comments/7a24wg/a_workinprogress_digital_audio_workstation_in/)</i>
 
