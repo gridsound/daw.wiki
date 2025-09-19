@@ -17,7 +17,10 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 
-#### 1.55.0 - 2025-09-17 (current version)
+#### 1.56.0 - 2025-09-19 (current version)
+* ☁️🥚 **Cloud: Each composition can be generated and now uploaded (in Opus format) to your public profile.**
+
+#### 1.55.0 - 2025-09-17
 * 🎹📐 Pianoroll+Composition: The grid-magnetism precision can now be "auto", then it will stay sync with the horizontal zoom.
 * 🥚 **Render: The composition is now rendered in OPUS/OGG format (around 25 times lighter).**
 
