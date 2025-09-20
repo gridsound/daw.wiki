@@ -13,7 +13,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 | 🥚 Render      | ☁️ Cloud        | 📐 UX      | 🎨 UI      | 🪟 Windows* |
 | 🩹 Bug fix     | 📕 Help         | ⚖️ Policy  | 🦊 Firefox |             |
 
-*: Meaning the different windows inside the app, not the Microsoft OS.
+*: Meaning the windows manager inside the app, not the Microsoft OS.
 
 ------------------------------------------------
 
