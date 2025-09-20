@@ -1,3 +1,5 @@
+This is the changelog related the digital audio workstation (DAW), if you want to read the changelog related to the website (gridsound.com) it's [this one](https://github.com/gridsound/gridsound.com/wiki/changelog).
+
 #### What does the current version number `1.56.0` mean?
 
 The `56` means we had 56 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
