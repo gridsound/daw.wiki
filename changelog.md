@@ -10,7 +10,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 |                |                 |             |            |             |
 | -------------- | --------------- | ----------- | ---------- | ----------- |
-| 🎚️ Mixer       | 💥 Effects (FX) | 🥁 Drums   | 🤖 MIDI    | 📦 patterns |
+| 🎚️ Mixer       | 💥 Effects      | 🥁 Drums   | 🤖 MIDI    | 📦 Patterns |
 | 🌊 Synthesizer | 🎹 Pianoroll    | ✂️ Slicer  | 📻 Samples | ⚙️ Settings |
 | 🥚 Render      | ☁️ Cloud        | 📐 UX      | 🎨 UI      | 🪟 Windows* |
 | 🩹 Bug fix     | 📕 Help         | ⚖️ Policy  | 🦊 Firefox |             |
