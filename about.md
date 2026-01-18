@@ -1,4 +1,11 @@
-### Credits & Thanks
+## The team
+
+The key people behind the story of GridSound are:
+
+* **Thomas Tortorini**
+* **Melanie Ducani**
+
+## Credits & Thanks
 
 This is the list of the amazing free softwares used to build and maintain GridSound.
 
