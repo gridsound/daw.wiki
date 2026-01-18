@@ -2,8 +2,8 @@
 
 The key people behind the story of GridSound are:
 
-* **Thomas Tortorini**
-* **Melanie Ducani**
+* **Thomas Tortorini** (🇫🇷)
+* **Melanie Ducani** (🇫🇷)
 
 ## Credits & Thanks
 
