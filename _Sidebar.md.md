@@ -1,6 +1,6 @@
 [**Home**](https://github.com/gridsound/daw/wiki)  
 [Changelog](https://github.com/gridsound/daw/wiki/changelog)  
-[Others](https://github.com/gridsound/daw/wiki/others)  
+[About](https://github.com/gridsound/daw/wiki/about)  
 
 ---
 
