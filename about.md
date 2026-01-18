@@ -1,4 +1,4 @@
-## The team
+## Team
 
 The key people behind the story of GridSound are:
 
