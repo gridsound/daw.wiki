@@ -1,4 +1,4 @@
-This is the changelog related the digital audio workstation (DAW), if you want to read the changelog related to the website (gridsound.com) it's [this one](https://github.com/gridsound/gridsound.com/wiki/changelog).
+This is the changelog related to the digital audio workstation (DAW), if you want to read the changelog related to the website (gridsound.com) it's [here](https://github.com/gridsound/gridsound.com/wiki/changelog).
 
 #### What does the current version number `1.56.0` mean?
 
