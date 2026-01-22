@@ -13,6 +13,7 @@ This is the list of the amazing **free** and **open-source** softwares used to b
 | ----------------------------------------------------------------------- | ------------------------------------------------ |
 | [Git](https://git-scm.com/)                                             | Keeping history of any GridSound's code changes. |
 | [FileZilla](https://filezilla-project.org/)                             | Transferring files on internet.                  |
+| [phpMyAdmin](https://phpmyadmin.net/)                                   | Managing the database local and online.          |
 | [Node.js](https://nodejs.org/)                                          | Executing JS outside of a browser.               |
 | [npm](https://npmjs.com/)                                               | Managing all the softwares below.                |
 | [ESLint](https://eslint.org/)                                           | Checking if the JS is correct.                   |
