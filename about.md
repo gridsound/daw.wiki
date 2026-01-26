@@ -23,7 +23,13 @@ This is the list of the amazing **free** and **open-source** softwares used to b
 | [Terser](https://terser.org/)                                           | Compacting the JS to reduce the app's weight.    |
 | [Lightning CSS](https://lightningcss.dev/)                              | Compacting the CSS to reduce the app's weight.   |
 
-We also use this private free software:
+The GridSound's applications use no code or assets dependencies, except this:
+
+| name                                       | used for                                          |
+| ------------------------------------------ | ------------------------------------------------- |
+| [Hero Patterns](https://heropatterns.com/) | Applying cute graphic texture to different areas. |
+
+We also use these non-free or private softwares:
 
 | name                                     | used for                           |
 | ---------------------------------------- | ---------------------------------- |
