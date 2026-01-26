@@ -23,7 +23,7 @@ This is the list of the amazing **free** and **open-source** softwares used to b
 | [Terser](https://terser.org/)                                           | Compacting the JS to reduce the app's weight.    |
 | [Lightning CSS](https://lightningcss.dev/)                              | Compacting the CSS to reduce the app's weight.   |
 
-We also use this:
+We also use this private free software:
 
 | name                                     | used for                           |
 | ---------------------------------------- | ---------------------------------- |
