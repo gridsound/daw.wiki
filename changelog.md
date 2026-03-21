@@ -1,6 +1,6 @@
 This is the changelog related to the digital audio workstation (DAW), if you want to read the changelog related to the website (gridsound.com) it's [here](https://github.com/gridsound/gridsound.com/wiki/changelog).
 
-#### What does the current version number `1.57.1` mean?
+#### What does the current version number `1.57.2` mean?
 
 The `57` means we had 57 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
 The last number is for intermediate versions: fixing, optimisation or any non-audio changes.  
@@ -19,7 +19,10 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 
-#### 1.57.1 - 2026-03-20 (current version)
+#### 1.57.2 - 2026-03-21 (current version)
+* 🌊🩹 Synthesizer: fix something related to the wave editor's browser.
+
+#### 1.57.1 - 2026-03-20
 * ✂️🩹 Slicer: fix a regression bug about the waveform drawing.
 
 #### 1.57.0 - 2026-03-08
