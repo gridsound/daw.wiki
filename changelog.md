@@ -8,16 +8,19 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 #### There are different emojies used in this changelog to quickly get what everything is about, here's the list:
 
-|                |                 |             |            |             |
-| -------------- | --------------- | ----------- | ---------- | ----------- |
-| 🎚️ Mixer       | 💥 Effects      | 🥁 Drums   | 🤖 MIDI    | 📦 Patterns |
-| 🌊 Synthesizer | 🎹 Pianoroll    | ✂️ Slicer  | 📻 Samples | ⚙️ Settings |
-| 🥚 Render      | ☁️ Cloud        | 📐 UX      | 🎨 UI      | 🪟 Windows* |
-| 🩹 Bug fix     | 📕 Help         | ⚖️ Policy  | 🦊 Firefox |             |
+|                |                  |            |                |             |
+| -------------- | ---------------- | ---------- | -------------- | ----------- |
+| 🎚️ Mixer       | 💥 Effects      | 🥁 Drums   | 🤖 MIDI       | 📦 Patterns |
+| 🌊 Synthesizer | 🎹 Pianoroll    | ✂️ Slicer  | 📉 Automation | 📻 Samples  |
+| ⚙️ Settings    | 🥚 Render       | ☁️ Cloud   | 📐 UX         | 🎨 UI       |
+| 🪟 Windows*    | 🩹 Bug fix      | 📕 Help    | ⚖️ Policy     | 🦊 Firefox  |
 
 *: The windows manager inside the app, not the Microsoft OS.
 
 ------------------------------------------------
+
+#### next
+* 📉 **Automations: it's now possible to automate any automatable audioParam from the mixer and its effects.**
 
 #### 1.57.2 - 2026-03-21 (current version)
 * 🌊🩹 Synthesizer: fix something related to the wave editor's browser.
