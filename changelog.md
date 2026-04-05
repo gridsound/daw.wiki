@@ -8,12 +8,13 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 #### There are different emojies used in this changelog to quickly get what everything is about, here's the list:
 
-|                |                  |            |                |             |
-| -------------- | ---------------- | ---------- | -------------- | ----------- |
-| 🎚️ Mixer       | 💥 Effects      | 🥁 Drums   | 🤖 MIDI       | 📦 Patterns |
-| 🌊 Synthesizer | 🎹 Pianoroll    | ✂️ Slicer  | 📉 Automation | 📻 Samples  |
-| ⚙️ Settings    | 🥚 Render       | ☁️ Cloud   | 📐 UX         | 🎨 UI       |
-| 🪟 Windows*    | 🩹 Bug fix      | 📕 Help    | ⚖️ Policy     | 🦊 Firefox  |
+|                |               |                |            |               |
+| -------------- | ------------- | -------------- | ---------- | ------------- |
+| 🎚️ Mixer       | 💥 Effects   | 🥁 Drums       | 🤖 MIDI    | 📦 Patterns   |
+| 🌊 Synthesizer | 🎹 Pianoroll | 🎼 Patternroll | ✂️ Slicer  | 📉 Automation |
+| 📻 Samples     | ⚙️ Settings  | 🥚 Render      | 📐 UX      | 🎨 UI         |
+| ☁️ Cloud       | 🪟 Windows*  | 📕 Help        | ⚖️ Policy  | 🦊 Firefox    |
+| 🩹 Bug fix     |
 
 *: The windows manager inside the app, not the Microsoft OS.
 
@@ -22,6 +23,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 #### next
 * 📉 **Automations: it's now possible to automate any automatable audioParam from the mixer and its effects.**
 * 🎚️ Mixer: each channel displays its own ID in addition of an optional name.
+* 🎼🩹 Patternroll: fix, the UI related to the blocks' resizing grip.
 
 #### 1.57.2 - 2026-03-21 (current version)
 * 🌊🩹 Synthesizer: fix something related to the wave editor's browser.
@@ -198,7 +200,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 * 🌊 Synth: fix, reformat the older composition with fine pitch ([#85](https://github.com/gridsound/daw/issues/85)).
 * 🌊 **Synth: fix, start the oscillators always in the same order.**
 * 🌊 Synth: fix, when an oscillator changes it will apply the change instantaneously in the pianoroll.
-* Patternroll: muting tracks is now applied instantaneously to the audio feedback.
+* 🎼 Patternroll: muting tracks is now applied instantaneously to the audio feedback.
 * 📻 Samples: show the used samples in blue.
 
 #### 0.39.0 - 2022-12-10
@@ -366,7 +368,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 #### 0.17.2
 * Possibility to load a composition via `.../daw/#cmp=https://.../file.gs`.
-* Patternroll: The loop selection is now savable and undo/redoable.
+* 🎼 Patternroll: The loop selection is now savable and undo/redoable.
 * 🎹 Pianoroll: fix, gain/pan/duration default value are reset when a pattern is open.
 
 #### 0.17.1
@@ -384,18 +386,18 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 * 🩹 Fix: handle old compositions.
 
 #### 0.15.2
-* **Piano/patternroll: able to change the grid-magnetism precision.**
-* Piano/patternroll: full rewrite, native scroll, better rect-selection behaviour.
+* 🎼 **Piano/patternroll: able to change the grid-magnetism precision.**
+* 🎼 Piano/patternroll: full rewrite, native scroll, better rect-selection behaviour.
 * Audio scheduler: full rewrite, a full inner streaming increase the performance.
-* Patterns list: clicking a pattern doesn't preview it anymore.
+* 📦 Patterns list: clicking a pattern doesn't preview it anymore.
 * 🌊 **Synth: add a tiny default gain envelope to avoid the _clicking_.**
-* About popup: the version-check is now done after clicking a specific link.
+* ⚙️ About: the version-check is now done after clicking a specific link.
 * 🩹 Fix: a bug related to the pattern selection has been fixed.
 
 #### 0.14.0
 * 🌊 **Synth: add 18 custom periodicWaves** (via [lukehorvat/web-audio-oscillators](https://github.com/lukehorvat/web-audio-oscillators)).
 * 🎹 Pianoroll: possibility to play keys directly with the keyboard (no record feature yet).
-* About: add a popup with all the GridSound's links (GitHub, Twitter, etc.).
+* ⚙️ About: add a popup with all the GridSound's links (GitHub, Twitter, etc.).
 * 🎨 UI: move the version number into the About's popup.
 
 #### 0.13.3
