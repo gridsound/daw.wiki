@@ -21,6 +21,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 #### next
 * 📉 **Automations: it's now possible to automate any automatable audioParam from the mixer and its effects.**
+* 🎚️ Mixer: each channel displays its own ID in addition of an optional name.
 
 #### 1.57.2 - 2026-03-21 (current version)
 * 🌊🩹 Synthesizer: fix something related to the wave editor's browser.
