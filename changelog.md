@@ -1,8 +1,8 @@
 This is the changelog related to the digital audio workstation (DAW), if you want to read the changelog related to the website (gridsound.com) it's [here](https://github.com/gridsound/gridsound.com/wiki/changelog).
 
-#### What does the current version number `1.57.2` mean?
+#### What does the current version number `1.58.0` mean?
 
-The `57` means we had 57 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
+The `58` means we had 58 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
 The last number is for intermediate versions: fixing, optimisation or any non-audio changes.  
 The last number is reset after the 2nd one increases (the little fixes will not be listed here).  
 
@@ -20,14 +20,14 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 
-#### next
+#### 1.58.0 - 2026-04-07 (current version)
 * 📉 **Automations: it's now possible to automate any automatable audioParam from the mixer and its effects.**
 * 🎚️ Mixer: each channel displays its own ID in addition of an optional name.
 * 🎼 Patternroll: no more possible to enlarge a block more than its respective pattern's duration.
 * 🎼 Patternroll: the data-missing blocks will appear differently.
 * 🎼🩹 Patternroll: fix, the UI related to the blocks' resizing grip.
 
-#### 1.57.2 - 2026-03-21 (current version)
+#### 1.57.2 - 2026-03-21
 * 🌊🩹 Synthesizer: fix something related to the wave editor's browser.
 
 #### 1.57.1 - 2026-03-20
