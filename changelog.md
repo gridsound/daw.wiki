@@ -23,6 +23,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 #### next
 * 📉 **Automations: it's now possible to automate any automatable audioParam from the mixer and its effects.**
 * 🎚️ Mixer: each channel displays its own ID in addition of an optional name.
+* 🎼 Patternroll: no more possible to enlarge a `block` more than its respective pattern's duration.
 * 🎼 Patternroll: the data-missing blocks will appear differently.
 * 🎼🩹 Patternroll: fix, the UI related to the blocks' resizing grip.
 
