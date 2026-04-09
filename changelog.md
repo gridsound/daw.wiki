@@ -23,7 +23,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 #### 1.58.1 - 2026-04-09 (current version)
 * 📉🩹 **Automations: fix, automations wasn't accurate when not starting from the beginning.**
 
-#### 1.58.0 - 2026-04-07 (current version)
+#### 1.58.0 - 2026-04-07
 * 📉 **Automations: it's now possible to automate any automatable audioParam from the mixer and its effects.**
 * 🎚️ Mixer: each channel displays its own ID in addition of an optional name.
 * 🎼 Patternroll: no more possible to enlarge a block more than its respective pattern's duration.
