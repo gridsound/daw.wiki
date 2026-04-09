@@ -20,7 +20,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 
-#### 1.58.1 - 2026-04-09 (current version)
+#### 1.58.1 - 2026-04-09 🔵
 * 📉🩹 **Automations: fix, automations wasn't accurate when not starting from the beginning.**
 
 #### 1.58.0 - 2026-04-07
