@@ -1,6 +1,6 @@
 This is the changelog related to the digital audio workstation (DAW), if you want to read the changelog related to the website (gridsound.com) it's [here](https://github.com/gridsound/gridsound.com/wiki/changelog).
 
-#### What does the current version number `1.58.1` mean?
+#### What does the current version number `1.58.2` mean?
 
 The `58` means we had 58 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
 The last number is for intermediate versions: fixing, optimisation or any non-audio changes.  
@@ -20,8 +20,11 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 
-#### 1.58.1 - 2026-04-09 🔵
-* 📉🩹 **Automations: fix, automations wasn't accurate when not starting from the beginning.**
+#### 1.58.2 - 2026-04-10 🔵
+* 📦📉🩹 Patterns: fix, automation patterns can be deleted.
+
+#### 1.58.1 - 2026-04-09
+* 📉🩹 Automations: fix, automations wasn't accurate when not starting from the beginning.
 
 #### 1.58.0 - 2026-04-07
 * 📉 **Automations: it's now possible to automate any automatable audioParam from the mixer and its effects.**
