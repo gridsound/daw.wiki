@@ -1,6 +1,6 @@
 This is the changelog related to the digital audio workstation (DAW), if you want to read the changelog related to the website (gridsound.com) it's [here](https://github.com/gridsound/gridsound.com/wiki/changelog).
 
-#### What does the current version number `1.58.2` mean?
+#### What does the current version number `1.58.3` mean?
 
 The `58` means we had 58 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
 The last number is for intermediate versions: fixing, optimisation or any non-audio changes.  
@@ -20,7 +20,12 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 
-#### 1.58.2 - 2026-04-10 🔵
+#### 1.58.3 - 2026-04-11 🔵
+* 🩹 Fix: closing a pattern while playing it will stop it.
+* 🥁🩹 Drums: fix, switching drums-pattern will not reset the currentTime.
+* 🎹🩹 Pianoroll: fix, switching keys-pattern will not reset the currentTime.
+
+#### 1.58.2 - 2026-04-10
 * 📦📉🩹 Patterns: fix, automation patterns can be deleted.
 
 #### 1.58.1 - 2026-04-09
