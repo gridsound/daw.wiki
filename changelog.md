@@ -40,6 +40,7 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 * 🎼 Patternroll: no more possible to enlarge a block more than its respective pattern's duration.
 * 🎼 Patternroll: the data-missing blocks will appear differently.
 * 🎼🩹 Patternroll: fix, the UI related to the blocks' resizing grip.
+* 🥁 Drums: the previews showing each drum playing is now a canvas and no more CSS animated elements.
 
 #### 1.57.2 - 2026-03-21
 * 🌊🩹 Synthesizer: fix something related to the wave editor's browser.
