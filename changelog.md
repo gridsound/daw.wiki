@@ -2,9 +2,7 @@ This is the changelog related to the digital audio workstation (DAW), if you wan
 
 #### What does the current version number `1.58.3` mean?
 
-The `58` means we had 58 different versions of GridSound containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset.  
-The last number is for intermediate versions: fixing, optimisation or any non-audio changes.  
-The last number is reset after the 2nd one increases (the little fixes will not be listed here).  
+The `58` means we had 58 different versions of the DAW containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset. The last number is for intermediate versions: fixing, optimisation or any non-audio changes. This number is reset after the 2nd one increases.  
 
 #### There are different emojies used in this changelog to quickly get what everything is about, here's the list:
 
