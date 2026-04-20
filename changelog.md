@@ -20,6 +20,9 @@ The last number is reset after the 2nd one increases (the little fixes will not 
 
 ------------------------------------------------
 
+#### Next
+* 🎨 UI: the interface has its own custom mouse cursors.
+
 #### 1.58.3 - 2026-04-11 🔵
 * 🩹 Fix: closing a pattern while playing it will stop it.
 * 🥁🩹 Drums: fix, switching drums-pattern will not reset the currentTime.
