@@ -1,6 +1,6 @@
 This is the changelog related to the digital audio workstation (DAW), if you want to read the changelog related to the website (gridsound.com) it's [here](https://github.com/gridsound/gridsound.com/wiki/changelog).
 
-#### What does the current version number `1.58.3` mean?
+#### What does the current version number `1.58.4` mean?
 
 The `58` means we had 58 different versions of the DAW containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset. The last number is for intermediate versions: fixing, optimisation or any non-audio changes. This number is reset after the 2nd one increases.  
 
@@ -18,10 +18,11 @@ The `58` means we had 58 different versions of the DAW containing at least one n
 
 ------------------------------------------------
 
-#### Next
+#### 1.58.4 - 2026-05-01 🔵
 * 🎨 UI: the interface has its own custom mouse cursors.
+* 🎼🩹 Patternroll: fix a possible fail due to the scheduler.
 
-#### 1.58.3 - 2026-04-11 🔵
+#### 1.58.3 - 2026-04-11
 * 🩹 Fix: closing a pattern while playing it will stop it.
 * 🥁🩹 Drums: fix, switching drums-pattern will not reset the currentTime.
 * 🎹🩹 Pianoroll: fix, switching keys-pattern will not reset the currentTime.
