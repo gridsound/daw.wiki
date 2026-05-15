@@ -19,7 +19,7 @@ The `58` means we had 58 different versions of the DAW containing at least one n
 ------------------------------------------------
 
 ### next
-* 🪟 Windows: All the Popover elements are now using the native Popover API.
+* 🪟 Windows: All the Popover elements are now using the native [Popover API](https://developer.mozilla.org/en-US/docs/Web/API/Popover_API).
 
 #### 1.58.4 - 2026-05-01 🔵
 * 🎨 UI: the interface has its own custom mouse cursors.
