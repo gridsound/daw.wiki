@@ -21,6 +21,7 @@ The `58` means we had 58 different versions of the DAW containing at least one n
 #### 1.58.5 - 2026-05-21 🔵
 * 🪟 Windows: All the Popover elements are now using the native [Popover API](https://developer.mozilla.org/en-US/docs/Web/API/Popover_API).
 * 📕 Help: More tooltips everywhere, they can be disable with the help button (in the top-right corner).
+* 🥚 Render: Encode in MP3 (no more in Opus).
 
 #### 1.58.4 - 2026-05-01
 * 🎨 UI: the interface has its own custom mouse cursors.
