@@ -1,6 +1,6 @@
 This is the changelog related to the digital audio workstation (DAW), if you want to read the changelog related to the website (gridsound.com) it's [here](https://github.com/gridsound/gridsound.com/wiki/changelog).
 
-#### What does the current version number `1.58.4` mean?
+#### What does the current version number `1.58.5` mean?
 
 The `58` means we had 58 different versions of the DAW containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset. The last number is for intermediate versions: fixing, optimisation or any non-audio changes. This number is reset after the 2nd one increases.  
 
@@ -18,11 +18,11 @@ The `58` means we had 58 different versions of the DAW containing at least one n
 
 ------------------------------------------------
 
-### next
+#### 1.58.5 - 2026-05-21 🔵
 * 🪟 Windows: All the Popover elements are now using the native [Popover API](https://developer.mozilla.org/en-US/docs/Web/API/Popover_API).
 * 📕 Help: More tooltips everywhere, they can be disable with the help button (in the top-right corner).
 
-#### 1.58.4 - 2026-05-01 🔵
+#### 1.58.4 - 2026-05-01
 * 🎨 UI: the interface has its own custom mouse cursors.
 * 🎼🩹 Patternroll: fix a possible fail due to the scheduler.
 
