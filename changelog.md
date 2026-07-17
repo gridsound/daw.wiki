@@ -22,6 +22,7 @@ The `58` means we had 58 different versions of the DAW containing at least one n
 * 🌊 **Synth: The synthesizer has been rewrite entirely. We now use big AudioWorkletNodes, this will lead to many new features and a huge optimisation. Browsers aren't able to handle dozen of node being created and destroy per second.**
 * 💀 **BreakingChange: The wavetable position automation will be be completely different.**
 * 🦊 Firefox: The app will works better on Firefox now 💖
+* 🥚 Render: Rendering a composition with many keys is a lot faster now.
 
 #### 1.58.5 - 2026-05-21 🔵
 * 🪟 Windows: All the Popover elements are now using the native [Popover API](https://developer.mozilla.org/en-US/docs/Web/API/Popover_API).
