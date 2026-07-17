@@ -6,15 +6,16 @@ The `58` means we had 58 different versions of the DAW containing at least one n
 
 #### There are different emojies used in this changelog to quickly get what everything is about, here's the list:
 
-|                |                |                |            |               |
-| -------------- | -------------- | -------------- | ---------- | ------------- |
-| 🎚️ Mixer       | 💥 Effects    | 🥁 Drums       | 🤖 MIDI    | 📦 Patterns   |
-| 🌊 Synthesizer | 🎹 Pianoroll  | 🎼 Patternroll | ✂️ Slicer  | 📉 Automation |
-| 📻 Samples     | ⚙️ Settings   | 🥚 Render      | 📐 UX      | 🎨 UI         |
-| ☁️ Cloud       | 🪟 Windows*   | 📕 Help        | ⚖️ Policy  | 🦊 Firefox    |
-| 🩹 Bug fix     | 💀 BreakingCh |
+|                |                  |                |             |               |
+| -------------- | ---------------- | -------------- | ----------- | ------------- |
+| 🎚️ Mixer       | 💥 Effects      | 🥁 Drums       | 🤖 MIDI    | 📦 Patterns   |
+| 🌊 Synthesizer | 🎹 Pianoroll    | 🎼 Patternroll | ✂️ Slicer  | 📉 Automation |
+| 📻 Samples     | ⚙️ Settings     | 🥚 Render      | 📐 UX      | 🎨 UI         |
+| ☁️ Cloud       | 🪟 Windows*     | 📕 Help        | ⚖️ Policy  | 🦊 Firefox    |
+| 🩹 Bug fix     | 💀 BreakingCh** |
 
-*: The windows manager inside the app, not the Microsoft OS.
+*: The windows manager inside the app, not the Microsoft OS.  
+**: Breaking changes are really rare, it's when a previous composition ends up having deprecated data in it.  
 
 ------------------------------------------------
 
