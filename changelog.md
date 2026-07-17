@@ -6,20 +6,21 @@ The `58` means we had 58 different versions of the DAW containing at least one n
 
 #### There are different emojies used in this changelog to quickly get what everything is about, here's the list:
 
-|                |               |                |            |               |
-| -------------- | ------------- | -------------- | ---------- | ------------- |
-| 🎚️ Mixer       | 💥 Effects   | 🥁 Drums       | 🤖 MIDI    | 📦 Patterns   |
-| 🌊 Synthesizer | 🎹 Pianoroll | 🎼 Patternroll | ✂️ Slicer  | 📉 Automation |
-| 📻 Samples     | ⚙️ Settings  | 🥚 Render      | 📐 UX      | 🎨 UI         |
-| ☁️ Cloud       | 🪟 Windows*  | 📕 Help        | ⚖️ Policy  | 🦊 Firefox    |
-| 🩹 Bug fix     |
+|                |                |                |            |               |
+| -------------- | -------------- | -------------- | ---------- | ------------- |
+| 🎚️ Mixer       | 💥 Effects    | 🥁 Drums       | 🤖 MIDI    | 📦 Patterns   |
+| 🌊 Synthesizer | 🎹 Pianoroll  | 🎼 Patternroll | ✂️ Slicer  | 📉 Automation |
+| 📻 Samples     | ⚙️ Settings   | 🥚 Render      | 📐 UX      | 🎨 UI         |
+| ☁️ Cloud       | 🪟 Windows*   | 📕 Help        | ⚖️ Policy  | 🦊 Firefox    |
+| 🩹 Bug fix     | 💀 BreakingCh |
 
 *: The windows manager inside the app, not the Microsoft OS.
 
 ------------------------------------------------
 
 #### next
-* 🌊 **Synth: The synthesizer has been rewrite entirely. We now use big AudioWorkletNodes, this will lead to many new features and a huge optimisation. Browsers aren't able to handle dozen of node being created and destroy per seconds.**
+* 🌊 **Synth: The synthesizer has been rewrite entirely. We now use big AudioWorkletNodes, this will lead to many new features and a huge optimisation. Browsers aren't able to handle dozen of node being created and destroy per second.**
+* 💀 **BreakingChange: The wavetable position automation will be be completely different.**
 * 🦊 Firefox: The app will works better on Firefox now 💖
 
 #### 1.58.5 - 2026-05-21 🔵
