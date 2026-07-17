@@ -19,7 +19,7 @@ The `58` means we had 58 different versions of the DAW containing at least one n
 ------------------------------------------------
 
 #### next
-* 🌊 Synth: The synthesizer has been rewrite entirely. We now use big AudioWorkletNodes, this will lead to many new features and a huge optimisation. Browsers aren't able to handle dozen of node being created and destroy per seconds.
+* 🌊 **Synth: The synthesizer has been rewrite entirely. We now use big AudioWorkletNodes, this will lead to many new features and a huge optimisation. Browsers aren't able to handle dozen of node being created and destroy per seconds.**
 * 🦊 Firefox: The app will works better on Firefox now 💖
 
 #### 1.58.5 - 2026-05-21 🔵
