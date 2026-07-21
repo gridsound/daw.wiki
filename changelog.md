@@ -22,9 +22,12 @@ The `58` means we had 58 different versions of the DAW containing at least one n
 #### next (major release)
 * 🌊 **Synth: The synthesizer has been rewrite entirely. We now use big AudioWorkletNodes, this will lead to many new features and a huge optimisation. Browsers aren't able to handle dozen of node being created and destroy per second.**
 * 🌊 **Synth: Envelopes and LFOs parameter changes are applied instantaneously.**
+* 🌊 **Synth: New `wavetable-position` envelope.**
 * 🦊 Firefox: The app will works better on Firefox now 💖
 * 🥚 Render: Rendering a composition with many keys is a lot faster now.
-* 💀 **BreakingChange: The wavetable position automation will be be completely different.**
+* 💀 **BreakingChange: The `wavetable-position-curve`s are no more.**
+
+------------------------------------------------
 
 #### 1.58.5 - 2026-05-21 🔵
 * 🪟 Windows: All the Popover elements are now using the native [Popover API](https://developer.mozilla.org/en-US/docs/Web/API/Popover_API).
@@ -94,7 +97,7 @@ The `58` means we had 58 different versions of the DAW containing at least one n
 * 🌊 **Synth: Oscillator's wavetable, it's now possible to drop in the WaveEditor a WAVE file containing a raw waveform.**
 
 #### 1.53.0 - 2025-06-21
-* 🌊 **Synth: Each oscillator can now has its own wavetable, with 10 editable wavetable-position curves.**
+* 🌊 **Synth: Each oscillator can now has its own wavetable, with 10 editable `wavetable-position-curve`s.**
 * 🎚️🩹 **Mixer: Reordering effects is now possible.**
 * 🤖🩹 **MIDI: Fix, handle multi-tracks MIDI files (it will still only display the 1st track containing keys).**
 * ✂️🩹 Slicer: Fix, dropping a buffer from the library into the slicer works (without the need to do any action in order to trigger the buffer writing).
