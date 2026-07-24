@@ -26,7 +26,8 @@ The `59` means we had 59 different versions of the DAW containing at least one n
 * 🌊 **Synth: New `pan`, `lowpass` and `wavetable-position` LFOs.**
 * 🦊 Firefox: The app will works better on Firefox now 💖
 * 🥚 Render: Rendering a composition with many keys is a lot faster now.
-* 💀 **BreakingChange: The `wavetable-position-curve`s are no more.**
+* 💀 **BreakingChange: The `wavetable-position-curve`s are no more.**  
+[More info on this release](https://github.com/gridsound/daw/wiki/2.59.0).
 
 ------------------------------------------------
 
