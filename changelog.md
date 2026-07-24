@@ -23,7 +23,7 @@ The `59` means we had 59 different versions of the DAW containing at least one n
 * 🌊 **Synth: The synthesizer has been rewrite entirely. We now use big AudioWorkletNodes, this will lead to many new features and a huge optimisation. Browsers aren't able to handle dozen of node being created and destroy per second.**
 * 🌊 **Synth: Envelopes and LFOs parameter changes are applied instantaneously.**
 * 🌊 **Synth: New `wavetable-position` envelope.**
-* 🌊 **Synth: New `pan`, `lowpass` and `wavetable-position` LFOs.**
+* 🌊 **Synth: New `pan`, `lowpass` and `wtpos` (WaveTable-POSition) LFOs.**
 * 🦊 Firefox: The app will works better on Firefox now 💖
 * 🥚 Render: Rendering a composition with many keys is a lot faster now.
 * 💀 **BreakingChange: The `wavetable-position-curve`s are no more.**  
