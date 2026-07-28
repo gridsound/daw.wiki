@@ -19,7 +19,10 @@ The `59` means we had 59 different versions of the DAW containing at least one n
 
 ------------------------------------------------
 
-#### 2.59.2 - 2026-07-25 🔵
+#### 2.59.3 - 2026-07-28 🔵
+* 🩹 Fix: Multiple fixes related to the 2.59.
+
+#### 2.59.0 - 2026-07-25
 * 🌊 **Synth: The synthesizer has been rewrite entirely. We now use big AudioWorkletNodes, this will lead to many new features and a huge optimisation. Browsers aren't able to handle dozen of node being created and destroy per second.**
 * 🌊 **Synth: Envelopes and LFOs parameter changes are applied instantaneously.**
 * 🌊 **Synth: New `wavetable-position` envelope.**
