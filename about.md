@@ -1,6 +1,6 @@
 ## Team
 
-The key people behind the story of GridSound are:
+The key people behind the GridSound project are:
 
 * **Thomas Tortorini** (🇫🇷)
 * **Melanie Ducani** (🇫🇷)
@@ -14,6 +14,7 @@ This is the list of the amazing **free** and **open-source** softwares used to b
 | [Git](https://git-scm.com/)                                             | Keeping history of any GridSound's code changes. |
 | [MySQL](https://en.wikipedia.org/wiki/MySQL)                            | Storing all the users' compositions online.      |
 | [FileZilla](https://filezilla-project.org/)                             | Transferring files on internet.                  |
+| [PHP](https://php.net/)                                                 | The code on the server to manage the database.   |
 | [phpMyAdmin](https://phpmyadmin.net/)                                   | Managing the database local and online.          |
 | [Node.js](https://nodejs.org/)                                          | Executing JS outside of a browser.               |
 | [npm](https://npmjs.com/)                                               | Managing all the softwares below.                |
