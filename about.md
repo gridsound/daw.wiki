@@ -11,6 +11,7 @@ This is the list of the amazing **free** and **open-source** softwares used to b
 
 | name                                                                    | used for                                          |
 | ----------------------------------------------------------------------- | ------------------------------------------------- |
+| [WebAudio](https://developer.mozilla.org/en/docs/Web/API/Web_Audio_API) | The API presents in each browser to make audio 🎵 |
 | [Git](https://git-scm.com/)                                             | Keeping history of any GridSound's code changes.  |
 | [MySQL](https://en.wikipedia.org/wiki/MySQL)                            | Storing all the users' compositions online.       |
 | [FileZilla](https://filezilla-project.org/)                             | Transferring files on internet.                   |
