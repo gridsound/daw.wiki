@@ -9,21 +9,21 @@ The key people behind the GridSound project are:
 
 This is the list of the amazing **free** and **open-source** softwares used to build and maintain GridSound.
 
-| name                                                                    | used for                                         |
-| ----------------------------------------------------------------------- | ------------------------------------------------ |
-| [Git](https://git-scm.com/)                                             | Keeping history of any GridSound's code changes. |
-| [MySQL](https://en.wikipedia.org/wiki/MySQL)                            | Storing all the users' compositions online.      |
-| [FileZilla](https://filezilla-project.org/)                             | Transferring files on internet.                  |
-| [PHP](https://php.net/)                                                 | The code on the server to manage the database.   |
-| [phpMyAdmin](https://phpmyadmin.net/)                                   | Managing the database local and online.          |
-| [Node.js](https://nodejs.org/)                                          | Executing JS outside of a browser.               |
-| [npm](https://npmjs.com/)                                               | Managing all the softwares below.                |
-| [ESLint](https://eslint.org/)                                           | Checking if the JS is correct.                   |
-| [ESLint Stylistic (plugin)](https://eslint.style/)                      | Checking if the JS looks the same everywhere.    |
-| [Stylelint](https://stylelint.io/)                                      | Checking if the CSS is correct.                  |
-| [Stylelint Stylistic (plugin)](https://github.com/stylelint-stylistic/) | Checking if the CSS looks the same everywhere.   |
-| [Terser](https://terser.org/)                                           | Compacting the JS to reduce the app's weight.    |
-| [Lightning CSS](https://lightningcss.dev/)                              | Compacting the CSS to reduce the app's weight.   |
+| name                                                                    | used for                                          |
+| ----------------------------------------------------------------------- | ------------------------------------------------- |
+| [Git](https://git-scm.com/)                                             | Keeping history of any GridSound's code changes.  |
+| [MySQL](https://en.wikipedia.org/wiki/MySQL)                            | Storing all the users' compositions online.       |
+| [FileZilla](https://filezilla-project.org/)                             | Transferring files on internet.                   |
+| [PHP](https://php.net/)                                                 | The code on the server to manage the database.    |
+| [phpMyAdmin](https://phpmyadmin.net/)                                   | Managing the database local and online.           |
+| [Node.js](https://nodejs.org/)                                          | Executing JS outside of a browser.                |
+| [npm](https://npmjs.com/)                                               | Managing all the softwares below.                 |
+| [ESLint](https://eslint.org/)                                           | Checking if the JS is correct.                    |
+| [ESLint Stylistic (plugin)](https://eslint.style/)                      | Checking if the JS looks the same everywhere.     |
+| [Stylelint](https://stylelint.io/)                                      | Checking if the CSS is correct.                   |
+| [Stylelint Stylistic (plugin)](https://github.com/stylelint-stylistic/) | Checking if the CSS looks the same everywhere.    |
+| [Terser](https://terser.org/)                                           | Compacting the JS to reduce the app's weight.     |
+| [Lightning CSS](https://lightningcss.dev/)                              | Compacting the CSS to reduce the app's weight.    |
 
 The GridSound's applications use no code or assets dependencies, except this few marvels:
 
