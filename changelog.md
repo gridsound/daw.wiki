@@ -19,6 +19,10 @@ The `59` means we had 59 different versions of the DAW containing at least one n
 
 ------------------------------------------------
 
+#### next
+* 🌊 **Synth: The LFOs has now a phase we can edit.**
+* 🎹🩹 Pianoroll: fix, sometimes we could have scroll down too much.
+
 #### 2.59.3 - 2026-07-28 🔵
 * 🩹 Fix: Multiple fixes related to the 2.59.
 
