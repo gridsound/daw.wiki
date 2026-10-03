@@ -1,3 +1,3 @@
 Hello 👋 welcome to the GridSound DAW's wiki.  
 
-It contains help pages and the changelog, check the table of contents on the right 👉
+It contains changelog, help pages and credits, check the links on the right 👉
