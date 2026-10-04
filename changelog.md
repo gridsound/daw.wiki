@@ -24,6 +24,7 @@ The `59` means we had 59 different versions of the DAW containing at least one n
 * 🎹🩹 Pianoroll: Fix, sometimes we could have scroll down too much.
 * 🎼🩹 Patternroll: Fix, moving a block to a muted track was not muting it.
 * 🩹 Fix: The dotline's right-click used in waveshaper and automation is now fix.
+* 🥚 Render: Load the MP3 encoder only when needed.
 
 #### 2.59.3 - 2026-07-28 🔵
 * 🩹 Fix: Multiple fixes related to the 2.59.
