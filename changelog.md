@@ -21,7 +21,9 @@ The `59` means we had 59 different versions of the DAW containing at least one n
 
 #### next
 * 🌊 **Synth: The LFOs has now a phase we can edit.**
-* 🎹🩹 Pianoroll: fix, sometimes we could have scroll down too much.
+* 🎹🩹 Pianoroll: Fix, sometimes we could have scroll down too much.
+* 🎼🩹 Patternroll: Fix, moving a block to a muted track was not muting it.
+* 🩹 Fix: The dotline's right-click used in waveshaper and automation is now fix.
 
 #### 2.59.3 - 2026-07-28 🔵
 * 🩹 Fix: Multiple fixes related to the 2.59.
@@ -44,33 +46,33 @@ The `59` means we had 59 different versions of the DAW containing at least one n
 * 🥚 Render: Encode in MP3 (no more in Opus).
 
 #### 1.58.4 - 2026-05-01
-* 🎨 UI: the interface has its own custom mouse cursors.
-* 🎼🩹 Patternroll: fix a possible fail due to the scheduler.
+* 🎨 UI: The interface has its own custom mouse cursors.
+* 🎼🩹 Patternroll: Fix a possible fail due to the scheduler.
 
 #### 1.58.3 - 2026-04-11
-* 🩹 Fix: closing a pattern while playing it will stop it.
-* 🥁🩹 Drums: fix, switching drums-pattern will not reset the currentTime.
-* 🎹🩹 Pianoroll: fix, switching keys-pattern will not reset the currentTime.
+* 🩹 Fix: Closing a pattern while playing it will stop it.
+* 🥁🩹 Drums: Fix, switching drums-pattern will not reset the currentTime.
+* 🎹🩹 Pianoroll: Fix, switching keys-pattern will not reset the currentTime.
 
 #### 1.58.2 - 2026-04-10
-* 📦📉🩹 Patterns: fix, automation patterns can be deleted.
+* 📦📉🩹 Patterns: Fix, automation patterns can be deleted.
 
 #### 1.58.1 - 2026-04-09
-* 📉🩹 Automations: fix, automations wasn't accurate when not starting from the beginning.
+* 📉🩹 Automations: Fix, automations wasn't accurate when not starting from the beginning.
 
 #### 1.58.0 - 2026-04-07
-* 📉 **Automations: it's now possible to automate any automatable audioParam from the mixer and its effects.**
-* 🎚️ Mixer: each channel displays its own ID in addition of an optional name.
-* 🎼 Patternroll: no more possible to enlarge a block more than its respective pattern's duration.
-* 🎼 Patternroll: the data-missing blocks will appear differently.
-* 🎼🩹 Patternroll: fix, the UI related to the blocks' resizing grip.
-* 🥁 Drums: the previews showing each drum playing is now a canvas and no more CSS animated elements.
+* 📉 **Automations: It's now possible to automate any automatable audioParam from the mixer and its effects.**
+* 🎚️ Mixer: Each channel displays its own ID in addition of an optional name.
+* 🎼 Patternroll: No more possible to enlarge a block more than its respective pattern's duration.
+* 🎼 Patternroll: The data-missing blocks will appear differently.
+* 🎼🩹 Patternroll: Fix, the UI related to the blocks' resizing grip.
+* 🥁 Drums: The previews showing each drum playing is now a canvas and no more CSS animated elements.
 
 #### 1.57.2 - 2026-03-21
-* 🌊🩹 Synthesizer: fix something related to the wave editor's browser.
+* 🌊🩹 Synthesizer: Fix something related to the wave editor's browser.
 
 #### 1.57.1 - 2026-03-20
-* ✂️🩹 Slicer: fix a regression bug about the waveform drawing.
+* ✂️🩹 Slicer: Fix a regression bug about the waveform drawing.
 
 #### 1.57.0 - 2026-03-08
 * 📐 UX: Better `autoscroll` behavior.
@@ -102,7 +104,7 @@ The `59` means we had 59 different versions of the DAW containing at least one n
 * 🦊 Firefox: Add a message to warn that GridSound is not ready yet for Firefox.
 
 #### 1.54.1 - 2025-07-11
-* 🌊📐 **Synth: Oscillator's wavetable are now an array of 2048 float instead of a dot-line (this is way better for this exact purpose).**
+* 🌊📐 **Synth: Oscillator's wavetable are now an array of 2048 float instead of a dotline (this is way better for this exact purpose).**
 * 🌊 **Synth: Oscillator's wavetable, it's now possible to drop in the WaveEditor a WAVE file containing a raw waveform.**
 
 #### 1.53.0 - 2025-06-21
