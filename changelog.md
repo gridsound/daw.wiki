@@ -19,14 +19,14 @@ The `59` means we had 59 different versions of the DAW containing at least one n
 
 ------------------------------------------------
 
-#### next
+#### 2.60.0 - 2026-10-04 🔵
 * 🌊 **Synth: The LFOs has now a phase we can edit.**
 * 🎹🩹 Pianoroll: Fix, sometimes we could have scroll down too much.
 * 🎼🩹 Patternroll: Fix, moving a block to a muted track was not muting it.
 * 🩹 Fix: The dotline's right-click used in waveshaper and automation is now fix.
 * 🥚 Render: Load the MP3 encoder only when needed.
 
-#### 2.59.3 - 2026-07-28 🔵
+#### 2.59.3 - 2026-07-28
 * 🩹 Fix: Multiple fixes related to the 2.59.
 
 #### 2.59.0 - 2026-07-25
