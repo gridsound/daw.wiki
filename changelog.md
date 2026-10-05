@@ -1,8 +1,8 @@
 This is the changelog related to the digital audio workstation (DAW), if you want to read the changelog related to the website (gridsound.com) it's [here](https://github.com/gridsound/gridsound.com/wiki/changelog).
 
-#### What does the current version number `2.59.1` mean?
+#### What does the current version number `2.60.0` mean?
 
-The `59` means we had 59 different versions of the DAW containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset. The last number is for intermediate versions: fixing, optimisation or any non-audio changes. This number is reset after the 2nd one increases.  
+The `60` means we had 60 different versions of the DAW containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset. The last number is for intermediate versions: fixing, optimisation or any non-audio changes. This number is reset after the 2nd one increases.  
 
 #### There are different emojies used in this changelog to quickly get what everything is about, here's the list:
 
