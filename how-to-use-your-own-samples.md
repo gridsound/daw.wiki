@@ -1,6 +1,6 @@
 Hello, this page will explains how we can use our own samples into the GridSound DAW.
 
-Since the `3.x.x` version of the DAW we can't drop any files anymore on the app again. What we can do however, is uploading our samples on this brand new ✨[**_sample-manager_**](https://gridsound.com/#/samples)✨ (it's tactil devices friendly and of course we need to be connected for that).
+Since the `3.x.x` version of the DAW we can't drop any files anymore on the app again. What we can do however, is uploading our samples on this brand new ✨[**_sample-manager_**](https://gridsound.com/#/samples)✨ (it's smartphone-friendly and of course we need to be connected for that).
 
 At the begining, we should see this page:  
 <img height="300" src="https://github.com/user-attachments/assets/cbb6665e-9223-4bab-99c6-14c21b26963a" />
