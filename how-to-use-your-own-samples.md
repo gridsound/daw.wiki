@@ -6,7 +6,7 @@ At the begining, we should see this page:
 <img height="300" src="https://github.com/user-attachments/assets/cbb6665e-9223-4bab-99c6-14c21b26963a" />
 
 Let's hit this blue button
-<img height="32" src="https://github.com/user-attachments/assets/ffe04d7c-0e6f-4831-a0c2-932efeb16ba7" />
+<img height="24" src="https://github.com/user-attachments/assets/128eb2ea-b407-4184-b3ba-e6d6601d4a76" />
 to create our first new folder in which we can upload samples.
 
 The empty folder appears:  
