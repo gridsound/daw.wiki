@@ -1,6 +1,6 @@
 Hello, this page will explains how we can use our own samples into the GridSound DAW.
 
-Since the `3.x.x` version of the DAW we can't drop any files anymore on the app again. What we can do however, is uploading our samples on this brand new ✨ [**_sample-manager_**](https://gridsound.com/#/samples) ✨ (of course we need to be connected for that).
+Since the `3.x.x` version of the DAW we can't drop any files anymore on the app again. What we can do however, is uploading our samples on this brand new ✨[**_sample-manager_**](https://gridsound.com/#/samples)✨ (it's tactil devices friendly and of course we need to be connected for that).
 
 At the begining, we should see this page:  
 <img height="300" src="https://github.com/user-attachments/assets/cbb6665e-9223-4bab-99c6-14c21b26963a" />
@@ -23,8 +23,9 @@ This time the 3-dots button on the right
 will display more options: **rename**, **delete**, **convert-to-mp3** AND **edit/trim** 🫨
 
 Here, have a look to our new very precise **_sample-editor_** 😍  
-<img height="388" src="https://github.com/user-attachments/assets/40ca6207-09ef-418b-a5d9-57c7252def31" />
-
+<img height="388" src="https://github.com/user-attachments/assets/40ca6207-09ef-418b-a5d9-57c7252def31" />  
+we can trim/cut/silent different parts and save the sample OR we can _save-as-copy_ a new selection into a new sample (with this button 
+<img height="24" src="https://github.com/user-attachments/assets/edb9858d-6780-4587-906c-8a3f5fe04adf" />) also if the editor is too small we can fullscreen it.
 
 
 ... 🚧 documentation to be continued
