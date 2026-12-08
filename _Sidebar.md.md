@@ -5,6 +5,7 @@
 ---
 
 [**Help**](https://github.com/gridsound/daw/wiki/help)  
+  * [Samples](https://github.com/gridsound/daw/wiki/how-to-use-your-own-samples)
   * [Synthesizer](https://github.com/gridsound/daw/wiki/help#synthesizer)
     * [Envelopes](https://github.com/gridsound/daw/wiki/help-synth-envelopes)
     * [LFOs](https://github.com/gridsound/daw/wiki/help-synth-LFOs)
