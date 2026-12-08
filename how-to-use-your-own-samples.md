@@ -12,5 +12,8 @@ to create our first new folder in which we can upload samples.
 The empty folder appears:  
 <img height="240" src="https://github.com/user-attachments/assets/fad9a29d-cca1-48f0-ab81-9f5471e46026" />
 
+The 3-dots button on the right 
+<img height="24" src="https://github.com/user-attachments/assets/198d9935-735d-4919-af1e-bf106471317c" />
+will display options to rename the folder and to delete it with all its content (shortcut to rename: double-clicking on the name).
 
 ... 🚧 documentation to be continued
