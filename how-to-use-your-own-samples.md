@@ -27,5 +27,7 @@ Here, have a look to our new very precise **_sample-editor_** 😍
 we can trim/cut/silent different parts and save the sample OR we can _save-as-copy_ a new selection into a new sample (with this button 
 <img height="24" src="https://github.com/user-attachments/assets/edb9858d-6780-4587-906c-8a3f5fe04adf" />) also if the editor is too small we can fullscreen it.
 
+For everyone who had some compositions using local samples, be reassured it's easy to replace a buffer by another, just drag'n'drop one into another.
 
-... 🚧 documentation to be continued
+
+Enjoy 💖
