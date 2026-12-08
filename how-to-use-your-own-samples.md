@@ -9,5 +9,8 @@ Let's hit this blue button
 <img height="32" src="https://github.com/user-attachments/assets/ffe04d7c-0e6f-4831-a0c2-932efeb16ba7" />
 to create our first new folder in which we can upload samples.
 
+The empty folder appears:  
+<img height="240" src="https://github.com/user-attachments/assets/fad9a29d-cca1-48f0-ab81-9f5471e46026" />
+
 
 ... 🚧 documentation to be continued
