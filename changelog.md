@@ -21,7 +21,7 @@ The `61` means we had 61 different versions of the DAW containing at least one n
 
 #### 3.61.0 - 2026-12-08 🔵
 * 📻 **Samples: We can finally upload our own samples to GridSound, no need to keep them with you anymore.**
-* 📻 Samples: The file dropping feature is no more 😭 (please read that [page](https://github.com/gridsound/daw/wiki/how-to-use-your-own-samples) for more info).
+* 💀 **BreakingChange: The file dropping feature is no more 😭 (please read this [page](https://github.com/gridsound/daw/wiki/how-to-use-your-own-samples) for more info).**
 * 📦 Patterns: We can replace the buffer of a pattern-buffer with any other sample from the libraries by dragging one on it.
 
 ------------------------------------------------
