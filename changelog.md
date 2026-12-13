@@ -1,6 +1,6 @@
 This is the changelog related to the digital audio workstation (DAW), if you want to read the changelog related to the website (gridsound.com) it's [here](https://github.com/gridsound/gridsound.com/wiki/changelog).
 
-#### What does the current version number `3.61.0` mean?
+#### What does the current version number `3.61.1` mean?
 
 The `61` means we had 61 different versions of the DAW containing at least one new audio feature, it could be a new effect or simply a new oscillator's param for example. This number doesn't get reset. The last number is for intermediate versions: fixing, optimisation or any non-audio changes. This number is reset after the 2nd one increases.  
 
@@ -19,7 +19,10 @@ The `61` means we had 61 different versions of the DAW containing at least one n
 
 ------------------------------------------------
 
-#### 3.61.0 - 2026-12-08 🔵
+#### 3.61.1 - 2026-12-13 🔵
+* 🩹 Fix: Fixes few regressions.
+
+#### 3.61.0 - 2026-12-08
 * 📻 **Samples: We can finally upload our own samples to GridSound, no need to keep them with you anymore.**
 * 💀 **BreakingChange: The file dropping feature is no more 😭 (please read this [page](https://github.com/gridsound/daw/wiki/how-to-use-your-own-samples) for more info).**
 * 📦 Patterns: We can replace the buffer of a pattern-buffer with any other sample from the libraries by dragging one on it.
